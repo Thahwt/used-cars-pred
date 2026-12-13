@@ -1,0 +1,1373 @@
+﻿brand,model,trim,status,odo,origin,style,transmission,engine,volume,exterior_color,interior_color,seats,doors,drive,age,province,log_price
+kia,sedona,2.2 dat luxury,used,0.0,domestic,van/minivan,automatic,diesel,2.2,white,cream,7,5,fwd,6,hồ chí minh,6.423246963533519
+honda,civic,rs 1.5 at,used,54000.0,imported,sedan,automatic,gasoline,1.5,red,black,5,4,fwd,7,hồ chí minh,6.396929655216146
+mini,cooper,s 5 door,new,0.0,imported,hatchback,automatic,gasoline,2.0,red,other,5,5,fwd,0,hà nội,7.696212639346407
+toyota,land cruiser,vx 4.6 v8,used,45000.0,imported,suv,automatic,gasoline,4.6,white,black,8,5,awd,9,hồ chí minh,8.183118079394745
+kia,seltos,premium 1.4 at,used,62000.0,domestic,crossover,automatic,gasoline,1.4,white,cream,5,5,fwd,5,hà nội,6.206575926724928
+vinfast,vf mpv 7,at,new,0.0,domestic,van/minivan,automatic,electric,0.0,gray,black,7,5,fwd,0,hà nội,6.505784060128229
+kia,carnival,signature 1.6 turbo hev 7s,new,0.0,domestic,van/minivan,automatic,hybrid,1.6,black,brown,7,5,fwd,0,thái nguyên,7.468513271496337
+mercedes benz,glc,200,used,51000.0,domestic,suv,automatic,gasoline,2.0,white,cream,5,5,rfd,5,hà nội,7.038783541388542
+ford,ranger,raptor 2.0l 4x4 at,used,71000.0,imported,bán tải / pickup,automatic,diesel,2.0,black,black,5,4,4wd,5,hồ chí minh,6.883462586413092
+honda,brio,rs,used,39000.0,imported,hatchback,automatic,gasoline,1.2,red,black,5,5,fwd,6,bình dương,5.755742213586912
+lexus,rx,350l,used,83000.0,imported,suv,automatic,gasoline,3.5,black,brown,7,5,awd,5,hà nội,8.02322468471667
+toyota,innova,2.0 venturer,used,109000.0,domestic,crossover,automatic,gasoline,2.0,red,black,8,5,rfd,7,hồ chí minh,6.194405391104672
+lexus,lx,570,used,0.0,imported,suv,automatic,gasoline,5.7,silver,black,7,5,awd,18,hà nội,7.1316985104669115
+toyota,vios,e 1.5 mt,new,0.0,domestic,sedan,số tay,gasoline,1.5,beige,black,5,4,fwd,0,hồ chí minh,6.008813185442595
+vinfast,vf3,plus,used,5000.0,domestic,hatchback,automatic,electric,0.0,gray,silver_gray,4,3,rfd,1,hà nội,5.598421958998375
+hyundai,palisade,prestige 2.2 at htrac,new,0.0,domestic,suv,automatic,diesel,2.2,white,brown,6,5,awd,0,hà nội,7.1785454837637
+mercedes benz,e class,e180,used,42000.0,domestic,sedan,automatic,gasoline,1.5,black,brown,5,4,rfd,4,hồ chí minh,7.07326971745971
+vinfast,vf5,plus,used,79000.0,domestic,suv,automatic,electric,0.0,blue,black,5,5,fwd,2,hà nội,5.87493073085203
+hyundai,santafe,cao cấp 2.5l htrac,used,47000.0,domestic,suv,automatic,gasoline,2.5,red,brown,7,5,awd,5,hà nội,6.763884908562435
+mazda,3,1.6 at,used,15000.0,imported,hatchback,automatic,gasoline,1.6,white,other,5,5,fwd,15,hà nội,5.298317366548036
+mazda,3,1.5l luxury,used,48000.0,domestic,sedan,automatic,gasoline,1.5,gray,black,5,4,fwd,3,hà nội,6.253828811575473
+lexus,ls,500,used,68000.0,imported,sedan,automatic,gasoline,3.4,black,red,5,4,rfd,7,hà nội,8.25608813381491
+bmw,3 series,320i,used,73000.0,imported,sedan,automatic,gasoline,2.0,black,black,5,4,rfd,10,hồ chí minh,6.338594078203183
+mercedes benz,glc,200,used,42000.0,domestic,suv,automatic,gasoline,2.0,black,black,5,5,rfd,5,hồ chí minh,7.07326971745971
+toyota,land cruiser,vx.r 3.5 v6 hev,new,0.0,imported,suv,automatic,hybrid,3.4,black,black,7,5,awd,0,hà nội,8.45765547870004
+ford,everest,platinum 2.0l 4x4 at,new,0.0,imported,suv,automatic,diesel,2.0,blue,black,7,5,4wd,0,hà nội,7.123672785204607
+kia,seltos,premium 1.4 at,used,42000.0,domestic,crossover,automatic,gasoline,1.4,red,cream,5,5,fwd,5,hà nội,6.206575926724928
+kia,carens,1.4t signature 7s,used,15500.0,domestic,suv,automatic,gasoline,1.4,white,black,7,5,fwd,2,đắk lắk,6.423246963533519
+ford,explorer,limited 2.3l ecoboost,used,70000.0,imported,suv,automatic,gasoline,2.3,white,black,7,5,awd,4,hà nội,7.299797366758161
+mitsubishi,xpander,premium 1.5 at,used,65000.0,imported,suv,automatic,gasoline,1.5,white,black,7,5,fwd,3,đắk lắk,6.175867270105761
+mitsubishi,xpander,premium 1.5 at,used,13000.0,imported,suv,automatic,gasoline,1.5,red,red,7,5,fwd,1,hồ chí minh,6.272877006546167
+toyota,fortuner,2.5g,used,180000.0,domestic,suv,số tay,diesel,2.5,silver,cream,7,5,rfd,16,hà nội,5.817111159963204
+lexus,lx,600 urban,new,0.0,imported,suv,automatic,gasoline,3.4,black,brown,7,5,awd,0,hà nội,9.058470422638056
+hyundai,accent,1.4 at đặc biệt,used,23190.0,domestic,sedan,automatic,gasoline,1.4,red,cream,5,4,fwd,2,đắk lắk,6.104793232414985
+kia,carnival,signature 2.2d,used,37000.0,domestic,van/minivan,automatic,diesel,2.2,white,brown,7,5,fwd,2,long an,7.208600337960199
+mazda,cx8,luxury,used,50000.0,domestic,suv,automatic,gasoline,2.5,white,black,7,5,fwd,2,hà nội,6.679599185844383
+mercedes benz,e class,e200 avantgarde,new,0.0,domestic,sedan,automatic,hybrid,2.0,white,brown,5,4,rfd,0,hồ chí minh,7.644440761556566
+mercedes benz,glc,300 4matic,used,95000.0,imported,suv,automatic,gasoline,2.0,white,cream,5,5,awd,7,hà nội,6.85751406254539
+mercedes benz,glc,200,used,120000.0,domestic,suv,automatic,gasoline,2.0,black,cream,5,5,rfd,6,hà nội,6.84587987526405
+rolls royce,wraith,6.6 v12,used,40000.0,imported,coupe,automatic,gasoline,6.6,blue,red,4,2,awd,11,hà nội,8.974744612722734
+kia,picanto,1.25 at,used,0.0,domestic,hatchback,automatic,gasoline,1.25,red,black,5,5,fwd,13,lâm đồng,5.017279836814924
+mercedes benz,glc,250 4matic,used,107000.0,domestic,suv,automatic,gasoline,2.0,red,black,5,5,awd,9,hà nội,6.551080335043404
+lexus,rx,350 luxury,used,30000.0,imported,suv,automatic,gasoline,2.4,white,black,5,5,awd,3,hà nội,8.11701408773731
+mazda,cx3,1.5 at,new,0.0,domestic,crossover,automatic,gasoline,1.5,red,other,5,5,fwd,0,thanh hóa,6.29156913955832
+toyota,hilux,pro 2.8l 4x2 at,new,0.0,imported,bán tải / pickup,automatic,diesel,2.8,white,black,5,4,rfd,0,hồ chí minh,6.523562306149512
+hyundai,tucson,1.6 at turbo đặc biệt,used,0.0,domestic,crossover,automatic,gasoline,1.6,red,cream,5,5,fwd,5,hà nội,6.364750756851911
+mercedes benz,v class,v250 amg,new,0.0,imported,van/minivan,automatic,gasoline,2.0,black,black,6,5,rfd,2,hà nội,8.160518247477505
+toyota,corolla altis,1.8g at,used,118268.0,domestic,sedan,automatic,gasoline,1.8,silver,beige,5,4,fwd,14,khánh hòa,5.707110264748875
+toyota,hilux,2.4l 4x2 at,used,45000.0,imported,bán tải / pickup,automatic,diesel,2.4,black,black,5,4,rfd,2,bình phước,6.423246963533519
+hyundai,santafe,cao cấp 2.5l htrac,used,68000.0,domestic,suv,automatic,gasoline,2.5,white,brown,7,5,awd,4,hồ chí minh,6.7912214627261855
+toyota,alphard,luxury executive lounge,used,30000.0,imported,van/minivan,automatic,gasoline,3.5,black,black,7,5,fwd,4,hà nội,7.901377353792616
+ford,territory,titanium x 1.5 at,new,0.0,domestic,suv,automatic,gasoline,1.5,blue,black,5,5,fwd,0,hà nội,6.573680166960646
+toyota,innova,cross hev 2.0 cvt,new,0.0,imported,crossover,automatic,hybrid,2.0,silver,multicolor,7,5,fwd,0,hồ chí minh,6.8679744089702925
+hummer,h2,6.2 v8 7s,used,72425.0,imported,suv,automatic,gasoline,6.2,black,black,7,5,awd,18,hồ chí minh,7.8636512654486515
+toyota,corolla cross,1.8v,used,52000.0,imported,suv,automatic,gasoline,1.8,white,black,5,5,fwd,2,hà nội,6.608000625296087
+mercedes benz,c class,c43 amg 4matic,used,5555.0,domestic,sedan,automatic,gasoline,2.0,white,brown,5,4,awd,3,hồ chí minh,7.544861068658458
+hyundai,creta,cao cấp 1.5 at,used,3000.0,domestic,suv,automatic,gasoline,1.5,white,black,5,5,fwd,1,hà nội,6.46302945692067
+mercedes benz,s class,s450l,used,46000.0,domestic,sedan,automatic,gasoline,3.0,white,brown,5,4,rfd,7,hồ chí minh,7.495541943884256
+vinfast,vf3,plus,used,0.0,domestic,hatchback,automatic,electric,0.0,pink,pink,4,3,rfd,0,hà nội,5.598421958998375
+kia,carnival,signature 2.2d,used,23000.0,domestic,van/minivan,automatic,diesel,2.2,blue,brown,7,5,fwd,2,hồ chí minh,7.16703787691222
+chevrolet,cruze,lt 1.6l,used,34500.0,domestic,sedan,số tay,gasoline,1.6,white,black,5,4,fwd,9,đà nẵng,5.293304824724492
+lexus,rx,350h premium,new,0.0,imported,suv,automatic,hybrid,2.5,blue,brown,5,5,awd,0,hà nội,8.11701408773731
+mitsubishi,xpander,cross 1.5 at,used,0.0,imported,suv,automatic,gasoline,1.5,orange,black,7,5,fwd,4,đắk lắk,6.111467339502679
+hyundai,accent,1.4 mt base,used,0.0,domestic,sedan,số tay,gasoline,1.4,white,multicolor,5,4,fwd,7,hải phòng,5.537334267018537
+mercedes benz,glc,300 4matic,used,29000.0,domestic,suv,automatic,gasoline,2.0,red,black,5,5,awd,5,hồ chí minh,7.272398392570047
+bmw,5 series,530i m sport,new,0.0,domestic,sedan,automatic,gasoline,2.0,white,black,5,4,rfd,0,hà nội,7.951559331155252
+hyundai,accent,cao cấp 1.5 at,new,0.0,domestic,sedan,automatic,gasoline,1.5,red,black,5,4,fwd,0,đà nẵng,6.284134161070802
+mercedes benz,glk class,300 4matic,used,120000.0,domestic,suv,automatic,gasoline,3.0,silver,cream,5,5,awd,17,hà nội,5.5053315359323625
+ford,ecosport,titanium 1.5l at,used,54000.0,domestic,suv,automatic,gasoline,1.5,silver,silver_gray,5,5,fwd,9,hà nội,5.739792912179234
+toyota,corolla cross,1.8v,used,56556.0,imported,suv,automatic,gasoline,1.8,white,red,5,5,fwd,1,bắc ninh,6.650279048587422
+mercedes benz,e class,e300 amg,used,150.0,domestic,sedan,automatic,hybrid,2.0,black,black,5,4,rfd,1,hồ chí minh,8.089482474360754
+hyundai,tucson,1.6 at turbo htrac đặc biệt,new,0.0,domestic,crossover,automatic,gasoline,1.6,black,black,5,5,awd,0,hải phòng,6.78332520060396
+mercedes benz,g class,g63 amg,new,0.0,imported,suv,automatic,gasoline,4.0,black,brown,5,5,awd,0,hồ chí minh,9.371693622333941
+byd,m9,premium,new,0.0,imported,van/minivan,automatic,hybrid,1.5,black,multicolor,7,5,fwd,0,hà nội,7.765993079407675
+vinfast,vf5,plus,new,0.0,domestic,suv,automatic,electric,0.0,gray,black,5,5,fwd,0,hồ chí minh,6.045005314036012
+hyundai,tucson,2.0 at tiêu chuẩn,new,0.0,domestic,crossover,automatic,gasoline,2.0,black,black,5,5,fwd,0,hà nội,6.52649485957079
+morgan,plus four,2.0 at,new,0.0,imported,convertible/cabriolet,automatic,gasoline,2.0,black,other,2,2,rfd,3,hà nội,8.824824939175638
+bmw,x5,xdrive40i xline plus,used,36000.0,imported,suv,automatic,gasoline,3.0,black,black,7,5,awd,4,hà nội,7.90100705199242
+toyota,corolla cross,1.8v,used,35000.0,imported,suv,automatic,gasoline,1.8,black,brown,5,5,fwd,4,hà nội,6.478509642208569
+volvo,xc60,ultra b5 awd,new,0.0,imported,suv,automatic,hybrid,2.0,yellow,black,5,5,awd,1,hồ chí minh,7.649692623711514
+mercedes benz,glc,200,used,36000.0,domestic,suv,automatic,gasoline,2.0,black,cream,5,5,rfd,4,hồ chí minh,7.072421900537371
+mercedes benz,gls,480 4matic maybach,used,18888.0,imported,suv,automatic,gasoline,3.0,black,brown,4,5,awd,4,hà nội,8.73052880173936
+hyundai,santafe,premium 2.2l htrac,used,63000.0,domestic,suv,automatic,diesel,2.2,black,brown,7,5,awd,6,hà nội,6.666956792429207
+kia,soluto,1.4 at deluxe,used,90000.0,domestic,sedan,automatic,gasoline,1.4,white,multicolor,5,4,fwd,6,hà nội,5.680172609017068
+vinfast,vf mpv 7,at,new,0.0,domestic,van/minivan,automatic,electric,0.0,gray,multicolor,7,5,fwd,0,hà nội,6.461468176353717
+mercedes benz,c class,c300 amg,used,20000.0,domestic,sedan,automatic,gasoline,2.0,black,brown,5,4,rfd,5,hà nội,6.907755278982137
+vinfast,vf6,plus,new,0.0,domestic,suv,automatic,electric,0.0,gray,brown,5,5,fwd,0,hồ chí minh,6.408528791059498
+mazda,cx5,2.5 at awd,used,52000.0,domestic,suv,automatic,gasoline,2.5,black,black,5,5,awd,7,hồ chí minh,6.3473892096560105
+vinfast,vf8,plus awd,used,19000.0,domestic,suv,automatic,electric,0.0,blue,cream,5,5,awd,4,thái nguyên,6.493753839851686
+ford,ranger,xls 2.0l 4x2 at,used,26000.0,domestic,bán tải / pickup,automatic,diesel,2.0,black,black,5,4,rfd,0,hồ chí minh,6.520621127558696
+mercedes benz,c class,c200 exclusive,used,63000.0,domestic,sedan,automatic,gasoline,2.0,black,cream,5,4,rfd,5,hồ chí minh,6.792344427470809
+mercedes benz,gla class,gla 250 4matic,used,88000.0,imported,suv,automatic,gasoline,2.0,brown,black,5,5,awd,11,hồ chí minh,6.194405391104672
+honda,crv,l,used,65000.0,imported,suv,automatic,gasoline,1.5,white,black,7,5,fwd,8,hà nội,6.486160788944089
+honda,civic,e:hev rs 2.0 at,new,0.0,imported,sedan,automatic,hybrid,2.0,blue,black,5,4,fwd,0,hà nội,6.7912214627261855
+toyota,corolla cross,1.8v,new,0.0,imported,suv,automatic,gasoline,1.8,black,brown,5,5,fwd,0,hồ chí minh,6.641182169740591
+ford,transit,van,used,0.0,domestic,van/minivan,số tay,diesel,2.4,silver,cream,6,4,rfd,10,hà nội,5.583496308781699
+mazda,cx5,deluxe 2.0 at,used,70000.0,domestic,suv,automatic,gasoline,2.0,white,black,5,5,fwd,4,hà nội,6.423246963533519
+toyota,innova,cross hev 2.0 cvt,used,11000.0,imported,crossover,automatic,hybrid,2.0,black,multicolor,7,5,fwd,0,bắc ninh,6.829793737512425
+bmw,5 series,530i luxury line,used,86000.0,imported,sedan,automatic,gasoline,2.0,black,black,5,4,rfd,7,hà nội,6.898714534329988
+landrover,range rover evoque,hse dynamic,used,75000.0,imported,suv,automatic,gasoline,2.0,white,brown,5,5,awd,10,hồ chí minh,6.535241271013659
+mercedes benz,glc,300 4matic,new,0.0,domestic,suv,automatic,hybrid,2.0,white,multicolor,5,5,awd,0,hà nội,7.749322464660356
+toyota,yaris cross,1.5 d-cvt,new,0.0,imported,suv,automatic,gasoline,1.5,white,black,5,5,fwd,0,hà nội,6.490723534502507
+vinfast,vf3,plus,used,5000.0,domestic,hatchback,automatic,electric,0.0,pink,pink,4,3,rfd,1,hà nội,5.560681631015528
+nissan,navara,vl 2.5 at 4wd,used,140000.0,imported,bán tải / pickup,automatic,diesel,2.5,copper,cream,5,4,4wd,11,hà nội,5.902633333401366
+toyota,vios,e cvt,new,0.0,domestic,sedan,automatic,gasoline,1.5,silver,black,5,4,fwd,0,hồ chí minh,6.061456918928017
+hyundai,santafe,premium 2.4l htrac,used,60000.0,domestic,suv,automatic,gasoline,2.4,black,brown,7,5,awd,6,hà nội,6.634633357861686
+toyota,fortuner,legender 2.4l 4x2 at,used,32000.0,domestic,suv,automatic,diesel,2.4,white,multicolor,7,5,rfd,2,hà nội,7.003065458786462
+mitsubishi,xpander,1.5 at,used,95000.0,imported,suv,automatic,gasoline,1.5,black,black,7,5,fwd,5,hà nội,6.030685260261263
+mazda,cx5,deluxe 2.0 at,new,0.0,domestic,suv,automatic,gasoline,2.0,red,black,5,5,fwd,0,thái nguyên,6.51025834052315
+toyota,camry,3.5q,used,0.0,domestic,sedan,automatic,gasoline,3.5,black,black,5,4,fwd,20,hồ chí minh,5.602118820879701
+ford,ranger,raptor 2.0l 4x4 at,used,110000.0,imported,bán tải / pickup,automatic,diesel,2.0,gray,black,5,4,4wd,7,đồng nai,6.704414354964107
+vinfast,ec van,nâng cao cửa trượt,new,0.0,domestic,van/minivan,automatic,electric,0.0,yellow,black,2,4,fwd,0,hà nội,5.6937321388027
+mazda,cx8,premium 2.5 at,used,12000.0,domestic,suv,automatic,gasoline,2.5,white,brown,7,5,fwd,1,hà nội,6.8308742346461795
+ford,focus,sport 1.5l,used,0.0,domestic,hatchback,automatic,gasoline,1.5,red,black,5,5,fwd,8,hà nội,5.846438775057725
+toyota,vios,1.5g,used,16000.0,domestic,sedan,automatic,gasoline,1.5,blue,silver_gray,5,4,fwd,16,phú thọ,5.327876168789581
+hyundai,santafe,2.2l,used,0.0,domestic,suv,automatic,diesel,2.2,white,black,7,5,fwd,6,hồ chí minh,6.551080335043404
+hyundai,santafe,2.4l 4wd,used,100257.0,domestic,suv,automatic,gasoline,2.4,white,cream,7,5,4wd,10,ninh bình,6.274762021241939
+landrover,range rover evoque,hse dynamic,used,75000.0,imported,suv,automatic,gasoline,2.0,white,brown,5,5,awd,10,hồ chí minh,6.523562306149512
+chevrolet,cruze,ltz 1.8 at,used,68000.0,domestic,sedan,automatic,gasoline,1.8,white,black,5,4,fwd,10,bình dương,5.438079308923196
+mercedes benz,glc,200 4matic,new,0.0,domestic,suv,automatic,hybrid,2.0,white,brown,5,5,awd,1,hà nội,7.7406644019172415
+volkswagen,id era 9x,erev awd,new,0.0,imported,suv,automatic,electric,0.0,gray,white,6,5,awd,0,hà nội,8.006700845440367
+chevrolet,colorado,high country 2.5l 4x4 at,used,12000.0,imported,bán tải / pickup,automatic,diesel,2.5,red,brown,5,4,4wd,7,hà nội,6.030685260261263
+mazda,cx8,premium,used,20000.0,domestic,suv,automatic,gasoline,2.5,white,brown,7,5,fwd,2,hà nội,6.802394763324311
+kia,carens,sx 2.0 at,used,110000.0,domestic,crossover,automatic,gasoline,2.0,black,black,7,5,fwd,17,hồ chí minh,5.111987788356544
+vinfast,vf mpv 7,at,new,0.0,domestic,van/minivan,automatic,electric,0.0,white,white,7,5,fwd,0,hà nội,6.461468176353717
+ford,transit,van,used,49000.0,domestic,van/minivan,số tay,diesel,2.4,silver,cream,3,4,rfd,5,hồ chí minh,6.212606095751519
+toyota,land cruiser,vx.r 3.5 v6 hev,new,0.0,imported,suv,automatic,hybrid,3.4,white,cream,7,5,awd,0,hà nội,8.461891875631148
+vinfast,limo green,at,used,20000.0,domestic,suv,automatic,electric,0.0,yellow,brown,7,5,fwd,0,hà nội,6.396929655216146
+mercedes benz,c class,c300 amg,used,43000.0,domestic,sedan,automatic,gasoline,2.0,black,black,5,4,rfd,5,hồ chí minh,7.200424892944957
+mazda,cx5,luxury 2.0 at,used,0.0,domestic,suv,automatic,gasoline,2.0,red,black,5,5,fwd,3,hải phòng,6.536691597591305
+vinfast,lux a 2.0,tiêu chuẩn,used,29000.0,domestic,sedan,automatic,gasoline,2.0,white,brown,5,4,rfd,4,hà nội,6.284134161070802
+bmw,x4,xdrive20i,used,80484.0,imported,suv,automatic,gasoline,2.0,blue,brown,5,5,awd,7,hà nội,7.048386408721883
+lexus,lx,600 urban,used,30000.0,imported,suv,automatic,gasoline,3.4,black,red,7,5,awd,1,hà nội,8.968396191198256
+vinfast,vf mpv 7,at,new,0.0,domestic,van/minivan,automatic,electric,0.0,blue,black,7,5,fwd,0,hồ chí minh,6.489204931325317
+mercedes benz,c class,c300 amg,used,68000.0,domestic,sedan,automatic,gasoline,2.0,red,black,5,4,rfd,7,thừa thiên huế,6.79794041297493
+toyota,raize,g 1.0 cvt,used,70000.0,imported,suv,automatic,gasoline,1.0,blue,black,5,5,fwd,2,hà nội,6.100318952020064
+mitsubishi,attrage,1.2 mt,used,110000.0,imported,sedan,số tay,gasoline,1.2,white,black,5,4,fwd,3,đà nẵng,5.564520407322694
+ford,ranger,xlt 2.5l 4x4 mt,used,0.0,imported,bán tải / pickup,số tay,diesel,2.5,black,other,5,4,4wd,15,lâm đồng,5.3471075307174685
+mazda,cx8,premium,used,50000.0,domestic,suv,automatic,gasoline,2.5,red,black,7,5,fwd,3,quảng ninh,6.710523109452428
+bmw,x1,sdrive20i,used,70000.0,imported,suv,automatic,gasoline,2.0,black,cream,5,5,rfd,10,bà rịa vũng tàu,6.343880434126331
+mitsubishi,triton,athlete 4x4 at mivec,used,40836.0,imported,bán tải / pickup,automatic,diesel,2.4,white,brown,5,4,4wd,5,đắk lắk,6.423246963533519
+ford,ecosport,titanium 1.5l at,used,56000.0,domestic,suv,automatic,gasoline,1.5,red,black,5,5,fwd,7,hồ chí minh,5.916202062607435
+toyota,innova,2.0g,used,96000.0,domestic,crossover,automatic,gasoline,2.0,copper,brown,8,5,rfd,6,hồ chí minh,6.289715570908998
+toyota,veloz,cross 1.5 cvt,used,50000.0,domestic,suv,automatic,gasoline,1.5,red,black,7,5,fwd,2,bình dương,6.1070228877422545
+audi,s6,sportback e-tron quattro,new,0.0,imported,sedan,automatic,electric,0.0,white,other,5,4,awd,0,hà nội,8.34283980427146
+hyundai,accent,1.4 at đặc biệt,used,60000.0,domestic,sedan,automatic,gasoline,1.4,white,multicolor,5,4,fwd,5,hà nội,5.991464547107982
+mercedes benz,glc,200,used,77000.0,domestic,suv,automatic,gasoline,2.0,black,black,5,5,rfd,6,hà nội,6.877296071497429
+maserati,levante,3.0 v6,used,50000.0,imported,suv,automatic,gasoline,3.0,black,red,5,5,awd,9,hồ chí minh,7.200424892944957
+hyundai,santafe,premium 2.2l htrac,used,96000.0,domestic,suv,automatic,diesel,2.2,white,brown,7,5,awd,6,hà nội,6.654152520183219
+mitsubishi,attrage,1.2 mt,new,0.0,imported,sedan,số tay,gasoline,1.2,white,black,5,4,fwd,0,hà nội,5.799092654460526
+toyota,veloz,cross top 1.5 cvt,new,0.0,domestic,suv,automatic,gasoline,1.5,black,black,7,5,fwd,0,hà nội,6.274762021241939
+mercedes benz,v class,v250 amg,used,34100.0,imported,van/minivan,automatic,gasoline,2.0,white,black,6,5,rfd,3,hồ chí minh,7.570443252057374
+kia,rondo,gmt,used,0.0,domestic,suv,số tay,gasoline,2.0,white,cream,7,5,fwd,8,gia lai,5.755742213586912
+vinfast,vf7,eco,used,17000.0,domestic,suv,automatic,electric,0.0,white,black,5,5,fwd,0,hà nội,6.522092798170152
+toyota,innova,cross hev 2.0 cvt,used,11000.0,imported,crossover,automatic,hybrid,2.0,black,multicolor,7,5,fwd,0,bắc ninh,6.8308742346461795
+toyota,camry,2.5q,used,88000.0,domestic,sedan,automatic,gasoline,2.5,black,brown,5,4,fwd,8,đồng nai,6.507277712385012
+toyota,camry,2.0e,used,110000.0,domestic,sedan,automatic,gasoline,2.0,black,cream,5,4,fwd,13,hà nội,5.991464547107982
+hyundai,accent,cao cấp 1.5 at,used,113446.0,domestic,sedan,automatic,gasoline,1.5,white,black,5,4,fwd,2,đắk lắk,6.030685260261263
+ford,everest,active 2.0l 4x2 at,new,0.0,imported,suv,automatic,diesel,2.0,black,black,7,5,rfd,0,hồ chí minh,6.932447891572509
+chevrolet,captiva,revv ltz 2.4 at,used,110000.0,domestic,suv,automatic,gasoline,2.4,white,black,7,5,fwd,10,hà nội,5.655991810819852
+toyota,fortuner,2.7l 4x2 at,used,89000.0,imported,suv,automatic,gasoline,2.7,white,black,7,5,rfd,2,hà nội,6.8885724595653635
+hyundai,accent,1.5 mt,used,78000.0,domestic,sedan,số tay,gasoline,1.5,white,other,5,4,fwd,2,bình dương,5.8289456176102075
+toyota,rush,1.5s at,used,81000.0,imported,suv,automatic,gasoline,1.5,white,black,7,5,rfd,7,hà nội,5.963579343618446
+mercedes benz,gls,450 4matic,new,0.0,imported,suv,automatic,gasoline,3.0,white,brown,7,5,awd,0,hà nội,8.517193191416238
+mercedes benz,glc,200 4matic,used,65000.0,domestic,suv,automatic,gasoline,2.0,white,cream,5,5,awd,5,hà nội,7.151485463904735
+lexus,rx,450h,used,85000.0,imported,suv,automatic,hybrid,3.5,white,brown,5,5,awd,7,hà nội,7.969357742016346
+vinfast,limo green,at,new,0.0,domestic,suv,automatic,electric,0.0,silver,black,7,5,fwd,0,hà nội,6.363028103540465
+vinfast,vf7,eco,new,0.0,domestic,suv,automatic,electric,0.0,white,black,5,5,fwd,0,hà nội,6.493753839851686
+mercedes benz,glc,200 4matic,used,30000.0,domestic,suv,automatic,gasoline,2.0,black,other,5,5,awd,5,hà nội,6.976348070447749
+mitsubishi,xpander,premium 1.5 at,used,54000.0,imported,suv,automatic,gasoline,1.5,white,black,7,5,fwd,1,hà nội,6.236369590203704
+vinfast,fadil,tiêu chuẩn 1.4 at,used,54000.0,domestic,hatchback,automatic,gasoline,1.4,red,black,5,5,fwd,4,hải phòng,5.673323267171493
+toyota,vios,g 1.5 cvt,new,0.0,domestic,sedan,automatic,gasoline,1.5,white,black,5,4,fwd,0,hồ chí minh,6.192362489474872
+hyundai,santafe,2.4l 4wd,used,130000.0,domestic,suv,automatic,gasoline,2.4,cream,cream,7,5,4wd,9,nghệ an,6.246106765481563
+mazda,cx8,luxury,used,0.0,domestic,suv,automatic,gasoline,2.5,white,black,7,5,fwd,7,hà nội,6.406879986069314
+suzuki,xl7,hybrid 1.5 at,used,58000.0,imported,suv,automatic,hybrid,1.5,white,black,7,5,fwd,1,hồ chí minh,6.154858094016418
+peugeot,5008,gt 1.6 at,used,39000.0,domestic,suv,automatic,gasoline,1.6,black,brown,7,5,fwd,4,hà nội,6.660575149839686
+hyundai,santafe,2.2l 4wd,used,110000.0,domestic,suv,automatic,diesel,2.2,white,cream,7,5,4wd,9,hà nội,6.302618975744905
+mercedes benz,glc,250 4matic,used,0.0,domestic,suv,automatic,gasoline,2.0,black,black,5,5,awd,9,hồ chí minh,6.551080335043404
+vinfast,vf6,plus,new,0.0,domestic,suv,automatic,electric,0.0,gray,black,5,5,fwd,0,hà nội,6.411818267709897
+toyota,hilux,2.5e 4x2 mt,used,140000.0,imported,bán tải / pickup,số tay,diesel,2.5,gray,silver_gray,5,4,rfd,11,lào cai,5.966146739123692
+mercedes benz,glc,300 4matic coupe,used,70000.0,imported,suv,automatic,gasoline,2.0,white,brown,5,5,awd,5,hà nội,7.489970898834801
+vinfast,fadil,tiêu chuẩn 1.4 at,used,49800.0,domestic,hatchback,automatic,gasoline,1.4,red,black,5,5,fwd,4,hà nội,5.631211781821365
+toyota,yaris cross,1.5 d-cvt,new,0.0,imported,suv,automatic,gasoline,1.5,white,black,5,5,fwd,0,hà nội,6.364750756851911
+mercedes benz,e class,e300 amg,used,41000.0,domestic,sedan,automatic,gasoline,2.0,black,brown,5,4,rfd,5,hà nội,7.285506548522785
+ford,mustang,mach-e premium awd,new,0.0,imported,suv,automatic,electric,0.0,red,black,5,5,awd,1,hồ chí minh,7.438383530044307
+toyota,corolla cross,1.8v,new,0.0,imported,suv,automatic,gasoline,1.8,gray,red,5,5,fwd,0,hải phòng,6.637258031284457
+vinfast,fadil,1.4 at,used,0.0,domestic,hatchback,automatic,gasoline,1.4,red,black,5,5,fwd,6,hà nội,5.480638923341991
+mercedes benz,s class,s450 4matic luxury,used,29000.0,imported,sedan,automatic,gasoline,3.0,white,brown,5,4,awd,3,hà nội,8.291797105048733
+mazda,cx5,deluxe 2.0 at,used,700.0,domestic,suv,automatic,gasoline,2.0,blue,black,5,5,fwd,0,hà nội,6.535241271013659
+landrover,range rover evoque,hse,used,63000.0,imported,suv,automatic,gasoline,2.0,white,black,5,5,awd,9,hà nội,6.8679744089702925
+toyota,land cruiser,vx 4.6 v8,used,150000.0,imported,suv,automatic,gasoline,4.6,black,cream,8,5,awd,10,hà nội,7.95892649305011
+kia,seltos,premium 1.4 at,used,62000.0,domestic,crossover,automatic,gasoline,1.4,white,cream,5,5,fwd,5,hà nội,6.206575926724928
+lexus,rx,350 premium,used,12000.0,imported,suv,automatic,gasoline,2.4,blue,brown,5,5,awd,2,hà nội,8.058643712215618
+hyundai,stargazer,tiêu chuẩn 1.5 at,new,0.0,imported,van/minivan,automatic,gasoline,1.5,white,black,7,5,fwd,0,hồ chí minh,6.1224928095143865
+ford,everest,titanium 2.0l 4x2 at,used,69000.0,imported,suv,automatic,diesel,2.0,gray,black,7,5,rfd,7,hồ chí minh,6.522092798170152
+porsche,cayenne,coupe platinum edition,used,39000.0,imported,suv,automatic,gasoline,3.0,white,brown,5,5,awd,4,hồ chí minh,8.294049640102028
+vinfast,vf3,eco,new,0.0,domestic,hatchback,automatic,electric,0.0,yellow,other,4,3,rfd,0,hồ chí minh,5.627621113690637
+mercedes benz,s class,s450l luxury,used,64000.0,domestic,sedan,automatic,gasoline,3.0,brown,cream,5,4,rfd,6,hà nội,7.591357046698551
+toyota,corolla altis,2.0v,used,59000.0,domestic,sedan,automatic,gasoline,2.0,black,cream,5,4,fwd,13,hà nội,5.846438775057725
+mercedes benz,c class,c200,used,130000.0,domestic,sedan,automatic,gasoline,2.0,blue,black,5,4,rfd,9,hà nội,6.175867270105761
+vinfast,vf3,eco,new,0.0,domestic,hatchback,automatic,electric,0.0,red,black,4,3,rfd,0,hồ chí minh,5.6240175061873385
+lexus,gx,470,used,100000.0,imported,suv,automatic,gasoline,4.7,silver_gray,black,7,5,awd,17,hà nội,6.792344427470809
+mercedes benz,glc,200 4matic,new,0.0,domestic,suv,automatic,hybrid,2.0,black,other,5,5,awd,1,hà nội,7.523481312573497
+ford,everest,titanium plus 2.0l 4x4 at,used,36000.0,imported,suv,automatic,diesel,2.0,brown,black,7,5,4wd,4,hà nội,6.99117688712121
+bmw,3 series,330i m sport,used,60000.0,domestic,sedan,automatic,gasoline,2.0,white,black,5,4,rfd,4,hà nội,7.122866658599083
+kia,sportage,signature 1.6t awd,new,0.0,domestic,crossover,automatic,gasoline,1.6,white,brown,5,5,awd,0,hồ chí minh,6.879355804460439
+mazda,6,premium 2.5 at,used,100000.0,domestic,sedan,automatic,gasoline,2.5,blue,black,5,4,fwd,8,hà nội,6.07993319509559
+ford,everest,titanium 2.0l 4x4 at,used,100000.0,imported,suv,automatic,diesel,2.0,black,black,7,5,4wd,6,hà nội,6.601230118728877
+toyota,hilux,2.4l 4x2 at,used,90000.0,imported,bán tải / pickup,automatic,diesel,2.4,red,black,5,4,rfd,5,nghệ an,6.361302477572996
+vinfast,vf8,lux plus awd,used,15000.0,domestic,suv,automatic,electric,0.0,white,black,5,5,awd,2,hà nội,6.704414354964107
+toyota,camry,2.5q,used,80000.0,imported,sedan,automatic,gasoline,2.5,white,black,5,4,fwd,6,hà nội,6.698268054115413
+mazda,2,luxury,used,35000.0,imported,sedan,automatic,gasoline,1.5,white,multicolor,5,4,fwd,4,hà nội,5.981414211254481
+vinfast,vf8,plus,new,0.0,domestic,suv,automatic,electric,0.0,red,black,5,5,fwd,0,hà nội,6.664409020350408
+lotus,emeya,600,new,0.0,imported,sedan,automatic,electric,0.0,silver_gray,black,5,4,awd,0,hà nội,8.514188682395938
+kia,morning,si mt,used,0.0,domestic,hatchback,số tay,gasoline,1.25,silver,silver_gray,5,5,fwd,10,hồ chí minh,5.225746673713202
+vinfast,vf3,plus,used,20000.0,domestic,hatchback,automatic,electric,0.0,gray,multicolor,4,3,rfd,2,hà nội,5.420534999272286
+ford,ranger,xls 2.0l 4x2 at,new,0.0,domestic,bán tải / pickup,automatic,diesel,2.0,white,other,5,4,rfd,0,hà nội,6.398594934535208
+bmw,x3,xdrive20i,new,0.0,domestic,suv,automatic,hybrid,2.0,black,black,5,5,awd,0,hà nội,7.530479995245536
+kia,sorento,signature 2.5 at awd,used,92000.0,domestic,suv,automatic,gasoline,2.5,black,black,7,5,awd,4,hà nội,6.755768921984255
+volkswagen,teramont,president 2.0 at,used,10000.0,imported,suv,automatic,gasoline,2.0,white,black,6,5,awd,1,hà nội,7.6760099320288875
+lexus,es,250,used,6300.0,imported,sedan,automatic,gasoline,2.5,black,brown,5,4,fwd,3,hồ chí minh,7.67368812926773
+bmw,5 series,520i,used,54000.0,imported,sedan,automatic,gasoline,1.6,white,cream,5,4,rfd,7,hồ chí minh,6.7650389767805414
+ford,ranger,xls 2.0l 4x2 at,new,0.0,domestic,bán tải / pickup,automatic,diesel,2.0,white,other,5,4,rfd,0,cần thơ,6.588926477533519
+vinfast,limo green,at,new,0.0,domestic,suv,automatic,electric,0.0,blue,other,7,5,fwd,0,thanh hóa,6.431331081933479
+vinfast,vf9,plus 6s,used,41000.0,domestic,suv,automatic,electric,0.0,white,cream,6,5,awd,3,phú thọ,6.740519359606223
+ford,everest,platinum 2.0l 4x4 at,new,0.0,imported,suv,automatic,diesel,2.0,black,black,7,5,4wd,0,hà nội,7.174724309836376
+smart,fortwo,1.0 at,used,20000.0,imported,hatchback,automatic,gasoline,1.0,white,black,2,2,rfd,10,hà nội,6.621405651764134
+kia,carnival,signature 2.2d,used,80000.0,domestic,van/minivan,automatic,diesel,2.2,black,brown,7,5,fwd,4,hà nội,6.792344427470809
+volvo,xc90,recharge t8 awd,used,67000.0,imported,suv,automatic,hybrid,2.0,gray,brown,7,5,awd,5,hồ chí minh,7.965545573129992
+bmw,x3,xdrive20i,used,4000.0,domestic,suv,automatic,hybrid,2.0,white,brown,5,5,awd,1,hà nội,7.576097340623111
+landrover,range rover,autobiography 5.0 scv8,used,100000.0,imported,suv,automatic,gasoline,5.0,blue,brown,4,5,awd,13,hà nội,7.523481312573497
+hyundai,santafe,prestige 2.5l htrac,new,0.0,domestic,suv,automatic,gasoline,2.5,white,black,7,5,awd,1,hà nội,6.97166860472579
+kia,carnival,signature 2.2d,used,0.0,domestic,van/minivan,automatic,diesel,2.2,black,brown,7,5,fwd,2,hà nội,7.135687347028144
+hyundai,accent,1.4 mt,used,40000.0,domestic,sedan,số tay,gasoline,1.4,red,multicolor,5,4,fwd,7,đồng nai,5.393627546352362
+hyundai,creta,tiêu chuẩn 1.5 at,used,35000.0,imported,suv,automatic,gasoline,1.5,blue,black,5,5,fwd,4,long an,6.175867270105761
+vinfast,limo green,at,new,0.0,domestic,suv,automatic,electric,0.0,red,black,7,5,fwd,0,thanh hóa,6.431331081933479
+nissan,navara,xe 2.5at 4wd,used,158000.0,imported,bán tải / pickup,automatic,diesel,2.5,silver,cream,5,4,4wd,12,phú thọ,5.5053315359323625
+toyota,veloz,cross top 1.5 cvt,used,59000.0,domestic,suv,automatic,gasoline,1.5,white,black,7,5,fwd,2,hà nội,6.171700597410915
+toyota,yaris,1.5g,used,36000.0,imported,hatchback,automatic,gasoline,1.5,red,cream,5,5,fwd,6,hà nội,6.061456918928017
+toyota,yaris,g 1.5 at,used,0.0,imported,hatchback,automatic,gasoline,1.5,red,cream,5,5,fwd,5,hà nội,6.186208623900494
+toyota,camry,xli 2.2,used,0.0,domestic,sedan,số tay,gasoline,2.2,blue,cream,5,4,fwd,28,vĩnh phúc,4.330733340286331
+ford,transit,svp,used,250000.0,domestic,van/minivan,số tay,diesel,2.4,silver,cream,16,4,rfd,7,hồ chí minh,5.707110264748875
+mercedes benz,c class,c200 avantgarde,used,30000.0,domestic,sedan,automatic,gasoline,1.5,white,brown,5,4,rfd,4,hồ chí minh,6.984716320118266
+hyundai,tucson,n line 1.6 at turbo htrac,new,0.0,domestic,crossover,automatic,gasoline,1.6,white,black,5,5,awd,0,cần thơ,6.826545223556594
+mercedes benz,s class,s450 4matic luxury,new,0.0,imported,sedan,automatic,gasoline,3.0,white,brown,5,4,awd,0,hà nội,8.34283980427146
+mercedes benz,s class,s450l,used,69000.0,domestic,sedan,automatic,gasoline,3.0,white,cream,5,4,rfd,6,hà nội,7.600902459542082
+porsche,macan,2.0,used,87800.0,imported,suv,automatic,gasoline,2.0,gray,brown,5,5,awd,11,hồ chí minh,6.836259277277067
+landrover,range rover,autobiography lwb 3.0 i6,used,80000.0,imported,suv,automatic,gasoline,3.0,white,brown,5,5,awd,6,hà nội,8.55468163582723
+ford,everest,titanium 2.0l 4x2 at,used,73000.0,imported,suv,automatic,diesel,2.0,black,black,7,5,rfd,6,an giang,6.710523109452428
+bmw,3 series,320i sport line,used,61000.0,domestic,sedan,automatic,gasoline,2.0,white,black,5,4,rfd,3,hồ chí minh,6.984716320118266
+mitsubishi,triton,4x4 mt,used,210000.0,imported,bán tải / pickup,số tay,diesel,2.5,white,black,5,4,4wd,11,sơn la,5.831882477283517
+vinfast,lux a 2.0,base 2.0 at,used,92000.0,domestic,sedan,automatic,gasoline,2.0,red,multicolor,5,4,rfd,5,hà nội,6.061456918928017
+peugeot,3008,allure,new,0.0,domestic,crossover,automatic,gasoline,1.6,red,black,5,5,fwd,0,hồ chí minh,6.672032945461067
+porsche,panamera,2.9 v6,used,70000.0,imported,sedan,automatic,gasoline,2.9,white,red,4,4,rfd,6,hà nội,8.213652703029998
+kia,carnival,signature 2.2d,used,27000.0,domestic,van/minivan,automatic,diesel,2.2,blue,brown,7,5,fwd,1,đắk lắk,7.208600337960199
+mitsubishi,xpander,1.5 at,used,43500.0,imported,suv,automatic,gasoline,1.5,white,black,7,5,fwd,4,lâm đồng,5.981414211254481
+mazda,3,1.5l luxury,used,13000.0,domestic,sedan,automatic,gasoline,1.5,blue,black,5,4,fwd,1,hà nội,6.338594078203183
+lexus,lx,570,used,120000.0,imported,suv,automatic,gasoline,5.7,black,orange,7,5,awd,10,phú thọ,8.400884069015854
+ford,ranger,wildtrak 3.0l 4x4 at,new,0.0,domestic,bán tải / pickup,automatic,diesel,3.0,gray,black,5,4,4wd,0,hà nội,6.950814768442584
+mitsubishi,xpander,1.5 mt,used,110000.0,imported,suv,số tay,gasoline,1.5,white,white,7,5,fwd,7,thừa thiên huế,5.638354669333745
+mazda,cx8,luxury 2.5 at,used,29000.0,domestic,suv,automatic,gasoline,2.5,white,red,7,5,fwd,1,hồ chí minh,6.740519359606223
+kia,soluto,1.4 mt deluxe,used,8000.0,domestic,sedan,số tay,gasoline,1.4,white,silver_gray,5,4,fwd,2,đắk lắk,5.703782474656201
+toyota,raize,g 1.0 cvt,new,0.0,imported,suv,automatic,gasoline,1.0,red,black,5,5,fwd,0,hà nội,6.19644412779452
+toyota,corolla cross,1.8v,used,28000.0,imported,suv,automatic,gasoline,1.8,red,black,5,5,fwd,4,hà nội,6.490723534502507
+vinfast,vf8,plus awd,used,32000.0,domestic,suv,automatic,electric,0.0,red,brown,5,5,awd,2,hồ chí minh,6.621405651764134
+vinfast,limo green,at,new,0.0,domestic,suv,automatic,electric,0.0,white,black,7,5,fwd,1,hồ chí minh,6.364750756851911
+mazda,cx3,premium 1.5 at,used,80000.0,imported,crossover,automatic,gasoline,1.5,white,black,5,5,fwd,4,hà nội,6.100318952020064
+ford,ranger,wildtrak 3.0l 4x4 at,new,0.0,domestic,bán tải / pickup,automatic,diesel,3.0,orange,black,5,4,4wd,0,hà nội,6.911747300251674
+vinfast,vf3,plus,new,0.0,domestic,hatchback,automatic,electric,0.0,yellow,gray,4,3,rfd,1,hà nội,5.484796933490655
+ford,ranger,wildtrak 2.0l 4x4 at,used,45000.0,domestic,bán tải / pickup,automatic,diesel,2.0,black,black,5,4,4wd,1,hà nội,6.672032945461067
+vinfast,vf8,lux plus awd,used,5000.0,domestic,suv,automatic,electric,0.0,red,brown,5,5,awd,2,hà nội,6.704414354964107
+vinfast,vf7,eco,new,0.0,domestic,suv,automatic,electric,0.0,gray,other,5,5,fwd,0,hà nội,6.492239835020471
+lexus,rx,350h premium,new,0.0,imported,suv,automatic,hybrid,2.5,black,other,5,5,awd,0,hà nội,8.11701408773731
+toyota,veloz,cross top 1.5 cvt,new,0.0,domestic,suv,automatic,gasoline,1.5,gray,black,7,5,fwd,0,hà nội,6.302618975744905
+vinfast,fadil,tiêu chuẩn 1.4 at,used,65000.0,domestic,hatchback,automatic,gasoline,1.4,blue,black,5,5,fwd,4,hà nội,5.60947179518496
+bmw,z4,sdrive30i m sport,used,80000.0,imported,convertible/cabriolet,automatic,gasoline,2.0,white,red,2,2,rfd,5,hà nội,7.496097345175956
+byd,sealion 6,premium,new,0.0,imported,crossover,automatic,hybrid,1.5,white,brown,5,5,fwd,0,hà nội,6.842683282238422
+mazda,3,1.5l luxury,used,28000.0,domestic,sedan,automatic,gasoline,1.5,red,black,5,4,fwd,4,hồ chí minh,6.214608098422191
+mercedes benz,s class,s450 4matic luxury,used,5000.0,imported,sedan,automatic,gasoline,3.0,blue,brown,5,4,awd,3,hà nội,8.210668031162976
+hyundai,santafe,prestige 2.5l htrac,new,0.0,domestic,suv,automatic,gasoline,2.5,white,black,7,5,awd,1,hà nội,6.990256500493881
+hyundai,creta,n line 1.5 at,new,0.0,domestic,suv,automatic,gasoline,1.5,red,black,5,5,fwd,0,hà nội,6.440946540632921
+toyota,innova,2.0 venturer,used,102600.0,domestic,crossover,automatic,gasoline,2.0,black,multicolor,8,5,rfd,8,bình dương,6.154858094016418
+ford,territory,trend 1.5 at,new,0.0,domestic,suv,automatic,gasoline,1.5,white,black,5,5,fwd,0,hà nội,6.413458957167357
+mercedes benz,glc,300 4matic,new,0.0,domestic,suv,automatic,hybrid,2.0,white,brown,5,5,awd,1,cần thơ,7.7102051944325325
+peugeot,3008,premium,used,13000.0,domestic,crossover,automatic,gasoline,1.6,blue,black,5,5,fwd,2,hồ chí minh,6.628041376179533
+toyota,innova,2.0e,used,100000.0,domestic,crossover,số tay,gasoline,2.0,white,black,8,5,rfd,6,hà nội,6.042632833682381
+toyota,fortuner,2.4l 4x2 at,used,80000.0,domestic,suv,automatic,diesel,2.4,white,black,7,5,rfd,4,hải dương,6.710523109452428
+bmw,5 series,520i,used,105000.0,imported,sedan,automatic,gasoline,2.0,black,red,5,4,rfd,10,bà rịa vũng tàu,6.284134161070802
+mazda,3,1.5 at,used,97000.0,domestic,sedan,automatic,gasoline,1.5,white,black,5,4,fwd,8,hà nội,5.968707559985366
+mitsubishi,xpander,premium 1.5 at,used,60000.0,imported,suv,automatic,gasoline,1.5,white,black,7,5,fwd,2,hồ chí minh,6.206575926724928
+lexus,lx,570,used,95000.0,imported,suv,automatic,gasoline,5.7,white,red,7,5,awd,9,hà nội,8.444837529224097
+mini,cooper,s 3 door,new,0.0,imported,hatchback,automatic,gasoline,2.0,blue,cream,4,3,fwd,1,hà nội,7.635303886259415
+ford,focus,trend 1.6 at,used,12000.0,domestic,hatchback,automatic,gasoline,1.6,white,cream,5,5,fwd,12,hải phòng,5.170483995038151
+mitsubishi,triton,athlete 4x4 at,used,86000.0,imported,bán tải / pickup,automatic,diesel,2.4,black,multicolor,5,4,4wd,4,hà nội,6.455198563340122
+kia,sonet,premium 1.5 at,used,39000.0,domestic,crossover,automatic,gasoline,1.5,yellow,black,5,5,fwd,3,hà nội,6.152732694704104
+kia,morning,slx 1.0 at,used,120000.0,imported,hatchback,automatic,gasoline,1.0,white,black,5,5,fwd,16,hà nội,4.912654885736052
+mercedes benz,glc,200 4matic,used,40000.0,domestic,suv,automatic,gasoline,2.0,white,black,5,5,awd,4,hà nội,7.222566018822171
+honda,crv,2.4 at - tg,used,90000.0,domestic,suv,automatic,gasoline,2.4,gray,black,5,5,fwd,9,hà nội,6.206575926724928
+hyundai,i10,1.2 at,used,62000.0,domestic,hatchback,automatic,gasoline,1.2,blue,black,5,5,fwd,4,hà nội,5.802118375377063
+toyota,fortuner,2.4g 4x2 at,used,70000.0,domestic,suv,automatic,diesel,2.4,white,black,7,5,rfd,5,hà nội,6.7464121285733745
+toyota,yaris cross,1.5 d-cvt,new,0.0,imported,suv,automatic,gasoline,1.5,white,black,5,5,fwd,0,hà nội,6.364750756851911
+mercedes benz,glc,200 4matic,new,0.0,domestic,suv,automatic,hybrid,2.0,black,brown,5,5,awd,1,hà nội,7.489970898834801
+vinfast,limo green,at,new,0.0,domestic,suv,automatic,electric,0.0,red,black,7,5,fwd,0,hà nội,6.456769655572163
+ford,everest,platinum+ 2.3l 4x4 at,new,0.0,imported,suv,automatic,gasoline,2.3,blue,black,7,5,4wd,0,hồ chí minh,7.3783837129967145
+kia,carens,1.5g luxury,used,30000.0,domestic,suv,automatic,gasoline,1.5,gray,black,7,5,fwd,1,hà nội,6.311734809152915
+porsche,panamera,4 executive,used,45000.0,imported,sedan,automatic,gasoline,2.9,brown,cream,4,4,rfd,4,hồ chí minh,8.68270762989381
+mazda,cx 30,luxury 2.0 at,new,0.0,imported,crossover,automatic,gasoline,2.0,white,black,5,5,fwd,0,hồ chí minh,6.481577129276431
+lexus,lm,500h 6s,new,0.0,imported,van/minivan,automatic,hybrid,2.4,red,cream,6,5,awd,0,hà nội,8.88336291691676
+mazda,cx5,premium 2.0 at,used,23000.0,domestic,suv,automatic,gasoline,2.0,red,black,5,5,fwd,1,hải phòng,6.628041376179533
+ford,everest,sport 2.0l 4x2 at,used,27000.0,imported,suv,automatic,diesel,2.0,black,black,7,5,rfd,3,hồ chí minh,6.957497370876951
+mitsubishi,attrage,1.2 mt,used,110000.0,imported,sedan,số tay,gasoline,1.2,white,black,5,4,fwd,3,hà nội,5.4638318050256105
+volkswagen,teramont,president 2.0 at,new,0.0,imported,suv,automatic,gasoline,2.0,white,black,6,5,awd,1,hồ chí minh,7.819636302367592
+kia,carnival,signature 2.2d,used,36000.0,domestic,van/minivan,automatic,diesel,2.2,black,brown,7,5,fwd,2,hà nội,7.13966033596492
+toyota,corolla cross,1.8v,used,34436.0,imported,suv,automatic,gasoline,1.8,silver,black,5,5,fwd,5,hồ chí minh,6.398594934535208
+mercedes benz,glc,200 4matic,used,32890.0,domestic,suv,automatic,gasoline,2.0,red,black,5,5,awd,4,hồ chí minh,7.143617602704121
+landrover,range rover,autobiography lwb 3.0 i6,new,0.0,imported,suv,automatic,gasoline,3.0,white,brown,5,5,awd,5,hồ chí minh,9.358846580275406
+mercedes benz,glc,250 4matic,used,0.0,domestic,suv,automatic,gasoline,2.0,white,black,5,5,awd,7,hồ chí minh,6.802394763324311
+mercedes benz,glc,200,used,99000.0,domestic,suv,automatic,gasoline,2.0,black,cream,5,5,rfd,5,hà nội,6.825460036255307
+kia,carnival,premium 2.2d 8s,used,19000.0,domestic,van/minivan,automatic,diesel,2.2,white,brown,8,5,fwd,2,hồ chí minh,7.1316985104669115
+toyota,prado,txl 2.7l,used,0.0,imported,suv,automatic,gasoline,2.7,black,red,7,5,4wd,12,hà nội,6.7226297948554485
+mg,5,standard 1. at,used,9000.0,imported,sedan,automatic,gasoline,1.5,white,black,5,4,fwd,2,hà nội,5.940171252720432
+bmw,3 series,320i m sport,used,39600.0,domestic,sedan,automatic,gasoline,2.0,white,black,5,4,rfd,4,hồ chí minh,7.089243155027514
+mazda,cx5,2.0 at,used,200000.0,domestic,suv,automatic,gasoline,2.0,white,white,5,5,fwd,9,đồng nai,6.089044875446846
+toyota,innova,2.0e,used,0.0,domestic,crossover,số tay,gasoline,2.0,silver,brown,8,5,rfd,6,hưng yên,6.018593214496234
+hyundai,tucson,2.0 at đặc biệt,used,60000.0,domestic,crossover,automatic,gasoline,2.0,black,cream,5,5,fwd,5,hà nội,6.406879986069314
+mercedes benz,c class,c300 amg,used,80000.0,domestic,sedan,automatic,gasoline,2.0,white,red,5,4,rfd,10,hà nội,6.456769655572163
+toyota,fortuner,2.4g 4x2 at,used,16000.0,imported,suv,automatic,diesel,2.4,white,brown,7,5,rfd,8,hà nội,6.523562306149512
+mazda,3,1.6 at,used,110000.0,domestic,sedan,automatic,gasoline,1.6,white,black,5,4,fwd,14,hà nội,5.480638923341991
+kia,frontier,k250 thùng kín,used,70000.0,domestic,truck,số tay,diesel,2.5,red,silver_gray,3,2,rfd,5,bắc ninh,5.831882477283517
+mazda,cx8,premium awd 6s,used,50000.0,domestic,suv,automatic,gasoline,2.5,white,brown,6,5,awd,4,hà nội,6.684611727667927
+vinfast,vf3,plus,used,0.0,domestic,hatchback,automatic,electric,0.0,white,silver_gray,4,3,rfd,0,hải phòng,5.594711379601839
+toyota,fortuner,2.5g,used,109042.0,domestic,suv,số tay,diesel,2.5,white,cream,7,5,rfd,10,hồ chí minh,6.236369590203704
+chevrolet,captiva,revv ltz 2.4 at,used,0.0,domestic,suv,automatic,gasoline,2.4,red,black,7,5,fwd,10,lâm đồng,5.771441123130016
+lexus,rx,350,used,69000.0,imported,suv,automatic,gasoline,3.5,black,brown,5,5,awd,7,hà nội,7.692113339595466
+kia,morning,si at,used,70000.0,domestic,hatchback,automatic,gasoline,1.25,white,cream,5,5,fwd,7,ninh bình,5.545177444479562
+kia,morning,sx 1.1 at sportpack,used,86000.0,domestic,hatchback,automatic,gasoline,1.1,red,black,5,5,fwd,16,hồ chí minh,5.111987788356544
+volkswagen,viloran,luxury,new,0.0,imported,van/minivan,automatic,gasoline,2.0,silver,brown,7,5,fwd,1,hà nội,7.735870319952567
+hyundai,tucson,2.0 at đặc biệt,new,0.0,domestic,crossover,automatic,gasoline,2.0,red,black,5,5,fwd,0,hà nội,6.638567789166521
+peugeot,408,allure 1.6 at,new,0.0,domestic,crossover,automatic,gasoline,1.6,gray,black,5,5,fwd,1,hồ chí minh,6.86171134048073
+mercedes benz,g class,g63 amg,new,0.0,imported,suv,automatic,gasoline,4.0,white,red,5,5,awd,0,hà nội,9.405989388981
+mercedes benz,c class,c250 exclusive,used,88000.0,domestic,sedan,automatic,gasoline,2.0,silver,black,5,4,rfd,11,hồ chí minh,6.173786103901937
+foton,aumark,s70 thùng bạt,new,0.0,domestic,truck,số tay,diesel,3.8,white,silver_gray,3,2,rfd,0,thanh hóa,6.498282149476434
+hyundai,i10,grand 1.2 at,used,40000.0,domestic,hatchback,automatic,gasoline,1.2,brown,multicolor,5,5,fwd,6,hồ chí minh,5.739792912179234
+toyota,hilux,2.8l 4x4 at,used,59000.0,imported,bán tải / pickup,automatic,diesel,2.8,black,black,5,4,4wd,5,hà nội,6.673297967767654
+mercedes benz,c class,c250 exclusive,used,136000.0,domestic,sedan,automatic,gasoline,2.0,red,black,5,4,rfd,10,hà nội,6.272877006546167
+mg,zs,standard 1.5 at 2wd,used,24000.0,imported,crossover,automatic,gasoline,1.5,red,black,5,5,fwd,2,hà nội,5.916202062607435
+vinfast,vf6,eco,new,0.0,domestic,suv,automatic,electric,0.0,white,black,5,5,fwd,0,hà nội,6.439350371100098
+lexus,rx,450h,used,83000.0,imported,suv,automatic,hybrid,3.5,white,brown,5,5,awd,8,cần thơ,7.844240718141811
+toyota,innova,g,used,100000.0,domestic,crossover,số tay,gasoline,2.0,beige,brown,8,5,rfd,20,hồ chí minh,5.017279836814924
+hyundai,i10,1.2 at,used,70000.0,domestic,hatchback,automatic,gasoline,1.2,white,black,5,5,fwd,5,nghệ an,5.786897381366708
+toyota,vios,1.5e mt,used,100000.0,domestic,sedan,số tay,gasoline,1.5,white,black,5,4,fwd,7,hà nội,5.69035945432406
+volkswagen,teramont,president 2.0 at,new,0.0,imported,suv,automatic,gasoline,2.0,white,black,6,5,awd,1,hà nội,7.819636302367592
+vinfast,limo green,at,new,0.0,domestic,suv,automatic,electric,0.0,black,black,7,5,fwd,0,hồ chí minh,6.437751649736401
+kia,carens,1.5g luxury,used,46000.0,domestic,suv,automatic,gasoline,1.5,white,black,7,5,fwd,3,tiền giang,6.161207321695077
+hyundai,elantra,1.6 mt,used,69000.0,domestic,sedan,số tay,gasoline,1.6,white,orange,5,4,fwd,5,bình phước,5.8888779583328805
+vinfast,vf8,plus awd,used,62000.0,domestic,suv,automatic,electric,0.0,blue,black,5,5,awd,3,hà nội,6.46302945692067
+lexus,rx,350,used,100000.0,imported,suv,automatic,gasoline,3.5,white,black,5,5,awd,10,hà nội,7.484368643286131
+bmw,7 series,730li m sport,used,15555.0,imported,sedan,automatic,gasoline,2.0,gray,brown,5,4,rfd,6,hồ chí minh,7.668093709082406
+hyundai,santafe,premium 2.2l htrac,used,44000.0,domestic,suv,automatic,diesel,2.2,white,brown,7,5,awd,6,hà nội,6.628041376179533
+mazda,cx5,deluxe 2.0 at,used,72000.0,domestic,suv,automatic,gasoline,2.0,red,black,5,5,fwd,4,hà nội,6.423246963533519
+vinfast,lux a 2.0,base 2.0 at,used,80000.0,domestic,sedan,automatic,gasoline,2.0,red,brown,5,4,rfd,7,hà nội,5.981414211254481
+toyota,corolla cross,1.8v,used,40000.0,imported,suv,automatic,gasoline,1.8,gray,black,5,5,fwd,4,hà nội,6.470799503782602
+suzuki,ertiga,hybrid 1.5 at,used,0.0,imported,suv,automatic,hybrid,1.5,white,black,7,5,fwd,3,hà nội,5.87493073085203
+hyundai,accent,1.4 at đặc biệt,used,68000.0,domestic,sedan,automatic,gasoline,1.4,white,cream,5,4,fwd,4,phú thọ,6.008813185442595
+vinfast,vf7,plus,used,4200.0,domestic,suv,automatic,electric,0.0,white,brown,5,5,fwd,0,hà nội,6.579251212010101
+mitsubishi,xpander,1.5 at,used,68000.0,imported,suv,automatic,gasoline,1.5,white,black,7,5,fwd,3,hà nội,5.988961416889864
+vinfast,vf3,plus,new,0.0,domestic,hatchback,automatic,electric,0.0,gray,gray,4,3,rfd,0,hà nội,5.583496308781699
+rolls royce,ghost,series ii,used,4000.0,imported,sedan,automatic,gasoline,6.7,gray,multicolor,4,4,awd,2,hồ chí minh,9.728538750071586
+toyota,fortuner,2.7v 4x4 at,used,91000.0,domestic,suv,automatic,gasoline,2.7,silver_gray,cream,7,5,4wd,15,hà nội,5.765191102784844
+kia,morning,lx 1.0 mt,used,0.0,imported,hatchback,số tay,gasoline,1.0,silver,black,5,5,fwd,19,trà vinh,4.290459441148391
+mazda,6,premium 2.5 at,used,100000.0,domestic,sedan,automatic,gasoline,2.5,white,black,5,4,fwd,8,hà nội,6.0867747269123065
+mercedes benz,glc,200 4matic,used,32848.0,domestic,suv,automatic,hybrid,2.0,white,black,5,5,awd,2,hà nội,7.3777589082278725
+mercedes benz,c class,c200 elegance,used,0.0,domestic,sedan,automatic,gasoline,1.8,black,black,5,4,rfd,18,hồ chí minh,5.375278407684165
+mercedes benz,a class,a200,used,70000.0,imported,hatchback,automatic,gasoline,1.6,white,black,5,5,fwd,13,hà nội,5.860786223465865
+kia,sorento,signature 2.2 at awd 7s,used,130000.0,domestic,suv,automatic,diesel,2.2,black,white,7,5,awd,5,hà nội,6.668228248417403
+toyota,corolla cross,1.8g,used,82000.0,imported,suv,automatic,gasoline,1.8,red,black,5,5,fwd,4,hà nội,6.311734809152915
+toyota,land cruiser,3.5 v6,new,0.0,imported,suv,automatic,gasoline,3.4,white,black,7,5,awd,1,hà nội,8.429672593886743
+lexus,nx,300,used,42000.0,imported,suv,automatic,gasoline,2.0,white,brown,5,5,awd,6,hà nội,7.438383530044307
+hyundai,creta,đặc biệt 1.5 at,used,36000.0,domestic,suv,automatic,gasoline,1.5,black,black,5,5,fwd,2,nghệ an,6.311734809152915
+ford,transit,van,used,35000.0,domestic,van/minivan,số tay,diesel,2.2,white,other,6,4,rfd,4,hồ chí minh,6.2324480165505225
+mitsubishi,triton,glx 2wd at,new,0.0,imported,bán tải / pickup,automatic,diesel,2.4,gray,black,5,4,rfd,0,hà nội,6.3818160174060985
+mercedes benz,glc,200 4matic,used,7000.0,domestic,suv,automatic,hybrid,2.0,white,brown,5,5,awd,1,hà nội,7.495541943884256
+kia,cerato,2.0 at,used,80000.0,domestic,sedan,automatic,gasoline,2.0,white,multicolor,5,4,fwd,8,hà nội,5.963579343618446
+mercedes benz,c class,c200 avantgarde plus,used,14000.0,domestic,sedan,automatic,gasoline,1.5,black,brown,5,4,rfd,3,hồ chí minh,7.24422751560335
+mercedes benz,glc,200 4matic,new,0.0,domestic,suv,automatic,hybrid,2.0,white,black,5,5,awd,1,hà nội,7.543802867501509
+mercedes benz,c class,c200 avantgarde plus,new,0.0,domestic,sedan,automatic,gasoline,1.5,blue,brown,5,4,rfd,1,hà nội,7.3395376954076745
+mercedes benz,e class,e180,used,58000.0,domestic,sedan,automatic,gasoline,1.5,white,black,5,4,rfd,5,hà nội,7.048386408721883
+porsche,panamera,2.9 v6,used,112000.0,imported,sedan,automatic,gasoline,2.9,white,red,4,4,rfd,6,hà nội,8.213652703029998
+mitsubishi,xpander,1.5 at,used,66000.0,imported,suv,automatic,gasoline,1.5,white,black,7,5,fwd,4,đắk lắk,6.054439346269371
+kia,k3,premium 2.0 at,used,68000.0,domestic,sedan,automatic,gasoline,2.0,white,brown,5,4,fwd,4,hà nội,6.192362489474872
+toyota,vios,1.5e mt,used,0.0,domestic,sedan,số tay,gasoline,1.5,silver,cream,5,4,fwd,8,cần thơ,5.583496308781699
+toyota,innova,e 2.0 mt,used,46404.0,domestic,crossover,số tay,gasoline,2.0,brown,brown,8,5,rfd,2,hồ chí minh,6.29156913955832
+mercedes benz,gl,450 4matic,used,1020.0,imported,suv,automatic,gasoline,4.7,black,cream,7,5,awd,18,hồ chí minh,5.638354669333745
+ford,transit,trend,new,0.0,domestic,van/minivan,số tay,diesel,2.3,brown,cream,16,4,rfd,0,hà nội,6.68586094706836
+bentley,flying spur,w12 s,used,80000.0,imported,sedan,automatic,gasoline,6.0,blue,brown,5,4,rfd,10,hà nội,8.497194544909547
+audi,a6,1.8 tfsi,used,80000.0,imported,sedan,automatic,gasoline,1.8,black,brown,5,4,fwd,11,hồ chí minh,6.327936783729195
+vinfast,vf6,eco,used,46000.0,domestic,suv,automatic,electric,0.0,white,black,5,5,fwd,1,hồ chí minh,6.214608098422191
+toyota,corolla cross,1.8v,used,25000.0,imported,suv,automatic,gasoline,1.8,white,black,5,5,fwd,4,hà nội,6.522092798170152
+toyota,fortuner,trd sportivo 4x2 at,used,122000.0,domestic,suv,automatic,gasoline,2.7,white,black,7,5,rfd,10,lâm đồng,6.100318952020064
+lexus,gx,550 luxury,new,0.0,imported,suv,automatic,gasoline,3.4,gray,brown,7,5,awd,0,hà nội,8.764209507142004
+mercedes benz,glc,300 4matic,used,120000.0,domestic,suv,automatic,gasoline,2.0,white,brown,5,5,awd,10,hà nội,6.530877627725885
+mercedes benz,c class,c250 exclusive,used,60000.0,domestic,sedan,automatic,gasoline,2.0,white,black,5,4,rfd,9,hà nội,6.3818160174060985
+kia,carnival,signature 2.2d,used,62000.0,domestic,van/minivan,automatic,diesel,2.2,white,cream,7,5,fwd,2,hồ chí minh,7.003065458786462
+volkswagen,viloran,luxury,new,0.0,imported,van/minivan,automatic,gasoline,2.0,cream,cream,7,5,fwd,1,hà nội,7.735870319952567
+toyota,vios,e 1.5 mt,used,61000.0,domestic,sedan,số tay,gasoline,1.5,yellow,black,5,4,fwd,4,hà nội,5.817111159963204
+hyundai,mobistar,p 34s,new,0.0,domestic,van/minivan,số tay,diesel,12.7,white,brown,36,1,rfd,2,ninh bình,7.884576510596324
+toyota,camry,2.5hv,used,45000.0,imported,sedan,automatic,hybrid,2.5,white,cream,5,4,fwd,3,hà nội,7.057036981697891
+mini,cooper,jcw 3 door,used,6888.0,imported,hatchback,automatic,gasoline,2.0,other,other,4,3,fwd,1,hồ chí minh,7.727094484779841
+mercedes benz,glc,200 4matic,used,42000.0,domestic,suv,automatic,gasoline,2.0,white,cream,5,5,awd,5,hồ chí minh,7.003065458786462
+lexus,rx,350 premium,used,42000.0,imported,suv,automatic,gasoline,2.4,black,black,5,5,awd,3,hà nội,7.955425088912672
+hyundai,tucson,1.6 at turbo htrac đặc biệt,used,27000.0,domestic,crossover,automatic,gasoline,1.6,white,black,5,5,awd,2,hà nội,6.728628613084702
+mercedes benz,e class,e200 avantgarde,used,6000.0,domestic,sedan,automatic,hybrid,2.0,white,brown,5,4,rfd,1,hà nội,7.67368812926773
+mazda,cx8,premium 2.5 at,used,1600.0,domestic,suv,automatic,gasoline,2.5,white,red,7,5,fwd,0,hà nội,6.907755278982137
+mercedes benz,v class,v250 luxury,used,78000.0,imported,van/minivan,automatic,gasoline,2.0,black,black,7,5,rfd,6,hồ chí minh,7.05617528410041
+mercedes benz,glc,300 4matic,used,1500.0,domestic,suv,automatic,gasoline,2.0,black,brown,5,5,awd,3,hà nội,7.630461261783627
+mazda,cx5,deluxe 2.0 at,new,0.0,domestic,suv,automatic,gasoline,2.0,white,black,5,5,fwd,0,hồ chí minh,6.498282149476434
+kia,sonet,premium 1.5 at,used,40000.0,domestic,crossover,automatic,gasoline,1.5,other,other,5,5,fwd,4,hà nội,6.1224928095143865
+mg,5,1. mt,used,20000.0,imported,sedan,số tay,gasoline,1.5,white,black,5,4,fwd,2,hà nội,5.5254529391317835
+byd,atto 2,at,new,0.0,imported,suv,automatic,electric,0.0,blue,cream,5,5,fwd,0,hà nội,6.507277712385012
+ssangyong,xlv,1.6 at,used,106000.0,imported,suv,automatic,gasoline,1.6,blue,black,5,5,fwd,10,hồ chí minh,5.860786223465865
+nissan,grand livina,1.8 at,used,140000.0,imported,crossover,automatic,gasoline,1.8,silver,black,7,5,fwd,17,hà nội,4.912654885736052
+suzuki,swift,rs,used,90000.0,domestic,hatchback,automatic,gasoline,1.4,white,black,5,5,fwd,9,hà nội,5.655991810819852
+mercedes benz,glc,250 4matic,used,80000.0,domestic,suv,automatic,gasoline,2.0,red,brown,5,5,awd,9,hà nội,6.551080335043404
+mercedes benz,s class,s450 4matic maybach,used,55000.0,imported,sedan,automatic,gasoline,3.0,white,cream,4,4,awd,6,hà nội,8.268731832117737
+kia,carnival,signature 2.2d,used,0.0,domestic,van/minivan,automatic,diesel,2.2,black,brown,7,5,fwd,3,hà nội,6.976348070447749
+ford,ranger,raptor 3.0l 4x4 at,new,0.0,imported,bán tải / pickup,automatic,gasoline,3.0,white,black,5,4,4wd,0,hà nội,7.161622002939187
+mazda,cx5,2.0 premium,used,88000.0,domestic,suv,automatic,gasoline,2.0,red,black,5,5,fwd,6,gia lai,6.39024066706535
+toyota,fortuner,2.7v 4x2 at,used,0.0,imported,suv,automatic,gasoline,2.7,white,brown,7,5,rfd,8,hà nội,6.493753839851686
+toyota,land cruiser,4.6 v8,used,190000.0,imported,suv,automatic,gasoline,4.6,black,black,8,5,awd,7,hà nội,8.160518247477505
+hyundai,creta,tiêu chuẩn 1.5 at,used,56000.0,imported,suv,automatic,gasoline,1.5,white,black,5,5,fwd,3,đắk lắk,6.16541785423142
+hyundai,santafe,cao cấp 2.5l htrac,used,26000.0,domestic,suv,automatic,gasoline,2.5,white,multicolor,7,5,awd,2,hà nội,7.017506142941256
+ford,ranger,raptor 2.0l 4x4 at,used,88000.0,imported,bán tải / pickup,automatic,diesel,2.0,white,silver_gray,5,4,4wd,3,hồ chí minh,6.79794041297493
+hyundai,santafe,2.2l 4wd,used,74000.0,domestic,suv,automatic,diesel,2.2,brown,cream,7,5,4wd,8,hà nội,6.329720905522696
+hyundai,i10,1.2 at,used,30000.0,domestic,hatchback,automatic,gasoline,1.2,blue,black,5,5,fwd,4,hà nội,5.87493073085203
+mazda,cx8,premium,used,80000.0,domestic,suv,automatic,gasoline,2.5,white,black,7,5,fwd,5,hà nội,6.508769136971682
+lexus,rx,300,used,52000.0,imported,suv,automatic,gasoline,2.0,blue,brown,5,5,awd,4,hà nội,7.85979918056211
+mazda,cx5,2.0 at,used,60000.0,domestic,suv,automatic,gasoline,2.0,red,black,5,5,fwd,7,đắk lắk,6.311734809152915
+lexus,rx,450h,used,85000.0,imported,suv,automatic,hybrid,3.5,white,brown,5,5,awd,7,hà nội,7.969357742016346
+mercedes benz,amg gt,53 4matic,used,12000.0,imported,coupe,automatic,hybrid,3.0,white,black,5,4,awd,4,hà nội,8.15478757276852
+toyota,prado,vx 2.7l,used,130000.0,imported,suv,automatic,gasoline,2.7,black,black,7,5,awd,8,hà nội,7.430114138561801
+toyota,fortuner,legender 2.7l 4x4 at,used,7000.0,imported,suv,automatic,gasoline,2.7,black,multicolor,7,5,4wd,1,hồ chí minh,7.0825485693553
+bmw,4 series,430i gran coupe m sport,new,0.0,imported,coupe,automatic,gasoline,2.0,blue,black,4,4,rfd,3,hồ chí minh,7.723120092266331
+volvo,xc60,t6 awd inscription,used,42000.0,imported,suv,automatic,gasoline,2.0,blue,brown,5,5,awd,5,hà nội,7.074116816197362
+vinfast,vf5,plus,new,0.0,domestic,suv,automatic,electric,0.0,red,black,5,5,fwd,0,hà nội,6.018593214496234
+mazda,2,1.5 at,used,110.0,domestic,sedan,automatic,gasoline,1.5,white,black,5,4,fwd,8,hà nội,5.739792912179234
+isuzu,qkr,qmr77he5 cool express,new,0.0,domestic,truck,số tay,diesel,3.0,white,black,3,2,rfd,0,đồng nai,6.803505257608338
+toyota,corolla altis,1.8g at,used,86000.0,domestic,sedan,automatic,gasoline,1.8,white,cream,5,4,fwd,5,hồ chí minh,6.326149473155099
+toyota,yaris cross,hev 1.5 cvt,new,0.0,imported,suv,automatic,hybrid,1.5,white,black,5,5,fwd,0,hà nội,6.467698726104354
+bmw,x5,xdrive40i xline,new,0.0,domestic,suv,automatic,gasoline,3.0,black,brown,7,5,awd,1,hà nội,8.387084506069217
+lexus,es,250,used,80000.0,imported,sedan,automatic,gasoline,2.5,white,brown,5,4,fwd,5,bắc ninh,7.507141079727608
+ford,everest,sport 2.0l 4x2 at,used,62000.0,imported,suv,automatic,diesel,2.0,white,black,7,5,rfd,2,hà nội,6.907755278982137
+nissan,almera,1.0 mt,used,73000.0,imported,sedan,số tay,gasoline,1.0,white,black,5,4,fwd,5,hồ chí minh,5.66988092298052
+mercedes benz,glb,35 4matic,used,23000.0,imported,suv,automatic,gasoline,2.0,black,black,7,5,awd,5,hà nội,7.122866658599083
+vinfast,limo green,at,used,5000.0,domestic,suv,automatic,electric,0.0,black,black,7,5,fwd,1,hà nội,6.345636360828596
+toyota,hilux,trailhunter 2.8l 4x4 at,new,0.0,imported,bán tải / pickup,automatic,diesel,2.8,black,black,5,4,4wd,0,hà nội,6.74993119378857
+vinfast,vf5,plus,new,0.0,domestic,suv,automatic,electric,0.0,gray,black,5,5,fwd,0,hà nội,6.091309882077698
+peugeot,3008,gt,used,30000.0,domestic,crossover,automatic,gasoline,1.6,white,brown,5,5,fwd,2,hà nội,6.721425700790643
+mercedes benz,e class,e300 amg,used,1500.0,domestic,sedan,automatic,hybrid,2.0,black,black,5,4,rfd,0,hồ chí minh,8.03947991910045
+mercedes benz,cla class,cla 200,used,120000.0,imported,sedan,automatic,gasoline,1.6,white,black,5,4,fwd,12,hà nội,5.958424693029782
+honda,city,rs 1.5 at,used,87000.0,domestic,sedan,automatic,gasoline,1.5,blue,black,5,4,fwd,4,hà nội,6.063785208687608
+lexus,rx,350,used,42000.0,imported,suv,automatic,gasoline,3.5,white,cream,5,5,awd,9,hồ chí minh,7.67368812926773
+mercedes benz,s class,s450l luxury,used,90000.0,domestic,sedan,automatic,gasoline,3.0,black,cream,5,4,rfd,8,hà nội,7.507141079727608
+ford,ranger,wildtrak 3.2l 4x4 at,used,78000.0,imported,bán tải / pickup,automatic,diesel,3.2,orange,other,5,4,4wd,10,hồ chí minh,6.175867270105761
+vinfast,vf9,plus 7s,new,0.0,domestic,suv,automatic,electric,0.0,white,brown,7,5,awd,0,hồ chí minh,7.261927092702751
+bmw,x4,xdrive20i m sport,used,89000.0,imported,suv,automatic,gasoline,2.0,white,black,5,5,awd,5,hà nội,7.467942332285852
+toyota,vios,1.5g,used,106000.0,domestic,sedan,automatic,gasoline,1.5,black,cream,5,4,fwd,9,hà nội,5.799092654460526
+mazda,3,luxury,used,40000.0,domestic,sedan,automatic,gasoline,1.5,red,black,5,4,fwd,6,hà nội,6.054439346269371
+ford,everest,platinum+ 2.3l 4x4 at,new,0.0,imported,suv,automatic,gasoline,2.3,white,black,7,5,4wd,0,hà nội,7.365180126021013
+vinfast,vf mpv 7,at,new,0.0,domestic,van/minivan,automatic,electric,0.0,red,multicolor,7,5,fwd,0,hồ chí minh,6.522092798170152
+mazda,6,2.0 at,used,130000.0,domestic,sedan,automatic,gasoline,2.0,blue,black,5,4,fwd,12,đà nẵng,5.707110264748875
+hyundai,tucson,2.0 at đặc biệt,used,77000.0,domestic,crossover,automatic,gasoline,2.0,red,cream,5,5,fwd,5,hà nội,6.423246963533519
+ford,territory,trend 1.5 at,used,62351.0,domestic,suv,automatic,gasoline,1.5,red,cream,5,5,fwd,3,hà nội,6.338594078203183
+mercedes benz,s class,s450 4matic maybach,used,36000.0,imported,sedan,automatic,gasoline,3.0,blue,brown,4,4,awd,8,hồ chí minh,8.006367567650246
+vinfast,vf8,eco awd,used,59000.0,domestic,suv,automatic,electric,0.0,gray,black,5,5,awd,3,vĩnh phúc,6.461468176353717
+honda,brio,rs,used,58000.0,imported,hatchback,automatic,gasoline,1.2,white,black,5,5,fwd,5,ninh bình,5.802118375377063
+honda,civic,2.0 at,used,125000.0,domestic,sedan,automatic,gasoline,2.0,silver,black,5,4,fwd,19,trà vinh,5.375278407684165
+mercedes benz,glc,300 4matic,used,30.0,domestic,suv,automatic,hybrid,2.0,white,black,5,5,awd,1,hà nội,7.7406644019172415
+hyundai,i10,grand 1.0 mt,used,0.0,imported,hatchback,số tay,gasoline,1.0,silver,multicolor,5,5,fwd,12,hà nội,5.049856007249537
+toyota,innova,cross hev 2.0 cvt,used,60000.0,imported,crossover,automatic,hybrid,2.0,white,multicolor,7,5,fwd,2,bình dương,6.7580945044277305
+hyundai,tucson,2.0 at crdi,used,80000.0,domestic,crossover,automatic,diesel,2.0,black,cream,5,5,fwd,7,hà nội,6.246106765481563
+hyundai,i10,grand 1.2 at,used,39000.0,domestic,hatchback,automatic,gasoline,1.2,white,multicolor,5,5,fwd,6,hồ chí minh,5.817111159963204
+toyota,hilux,standard 2.8l 4x2 mt,new,0.0,imported,bán tải / pickup,số tay,diesel,2.8,white,black,5,4,rfd,0,hồ chí minh,6.385194398997726
+vinfast,vf2,eco,new,0.0,domestic,hatchback,automatic,electric,0.0,white,gray,4,3,rfd,0,hà nội,5.176149732573829
+ford,ranger,wildtrak 3.0l 4x4 at,new,0.0,domestic,bán tải / pickup,automatic,diesel,3.0,orange,black,5,4,4wd,0,hà nội,6.950814768442584
+vinfast,vf8,plus,new,0.0,domestic,suv,automatic,electric,0.0,red,black,5,5,fwd,0,hà nội,6.61472560020376
+toyota,corolla cross,1.8g,used,36000.0,imported,suv,automatic,gasoline,1.8,red,brown,5,5,fwd,5,hà nội,6.3561076606958915
+mercedes benz,e class,e300 amg,used,98000.0,domestic,sedan,automatic,gasoline,2.0,white,brown,5,4,rfd,10,hà nội,6.732210706467206
+suzuki,fronx,glx,new,0.0,imported,suv,automatic,hybrid,1.5,white,silver_gray,5,5,fwd,1,hà nội,6.22455842927536
+hyundai,accent,đặc biệt 1.5 at,used,46000.0,domestic,sedan,automatic,gasoline,1.5,white,black,5,4,fwd,2,hải phòng,6.100318952020064
+lexus,rx,350l,used,74077.0,imported,suv,automatic,gasoline,3.5,white,brown,7,5,awd,6,hà nội,7.955425088912672
+mazda,cx5,2.5 at 2wd,used,133000.0,domestic,suv,automatic,gasoline,2.5,brown,brown,5,5,fwd,9,đồng nai,6.186208623900494
+honda,crv,2.0 at,used,70000.0,domestic,suv,automatic,gasoline,2.0,white,cream,5,5,fwd,11,hà nội,6.0844994130751715
+vinfast,vf6,plus,used,0.0,domestic,suv,automatic,electric,0.0,gray,brown,5,5,fwd,2,hà nội,6.272877006546167
+kia,sorento,2.2 dat premium,used,0.0,domestic,suv,automatic,diesel,2.2,white,cream,7,5,fwd,7,hồ chí minh,6.206575926724928
+landrover,range rover,autobiography lwb 3.0 i6 p360,used,10000.0,imported,suv,automatic,hybrid,3.0,black,brown,5,5,awd,2,hà nội,9.259225769705994
+kia,seltos,premium 1.4 at,used,31000.0,domestic,crossover,automatic,gasoline,1.4,red,cream,5,5,fwd,5,đắk lắk,6.2166061010848646
+mitsubishi,triton,gl 4x4 mt,used,0.0,imported,bán tải / pickup,số tay,gasoline,2.4,gray,multicolor,5,4,4wd,15,bình dương,5.19295685089021
+ford,everest,titanium 2.0l 4x2 at,used,25000.0,imported,suv,automatic,diesel,2.0,black,black,7,5,rfd,2,hà nội,7.02197642307216
+hyundai,santafe,premium 2.2l htrac,used,63000.0,domestic,suv,automatic,diesel,2.2,black,red,7,5,awd,6,hà nội,6.666956792429207
+peugeot,2008,gt line 1.2 at,used,60000.0,domestic,crossover,automatic,gasoline,1.2,black,black,5,5,fwd,5,hồ chí minh,6.144185634125646
+mercedes benz,glc,300 4matic,used,0.0,domestic,suv,automatic,gasoline,2.0,black,black,5,5,awd,6,hồ chí minh,6.984716320118266
+kia,carnival,signature 2.2d,used,67000.0,domestic,van/minivan,automatic,diesel,2.2,gray,brown,7,5,fwd,3,hồ chí minh,6.933423025730715
+lexus,lx,570 super sport,used,110000.0,imported,suv,automatic,gasoline,5.7,black,red,7,5,awd,6,hà nội,8.682877107057168
+vinfast,vf8,plus awd,used,26000.0,domestic,suv,automatic,electric,0.0,blue,cream,5,5,awd,4,thái nguyên,6.431331081933479
+mitsubishi,xpander,premium 1.5 at,used,86000.0,imported,suv,automatic,gasoline,1.5,white,black,7,5,fwd,4,đắk lắk,6.018593214496234
+mercedes benz,glc,300 4matic,used,51000.0,domestic,suv,automatic,gasoline,2.0,white,brown,5,5,awd,9,hà nội,6.7226297948554485
+volkswagen,teramont,2.0 at,new,0.0,imported,suv,automatic,gasoline,2.0,gray,black,7,5,awd,3,hồ chí minh,7.489412083508719
+mazda,cx5,premium sport 2.0 at,used,38000.0,domestic,suv,automatic,gasoline,2.0,red,black,5,5,fwd,3,hồ chí minh,6.522092798170152
+mazda,3,1.5l luxury,used,20000.0,domestic,sedan,automatic,gasoline,1.5,red,black,5,4,fwd,1,đà nẵng,6.3561076606958915
+kia,carnival,signature 2.2d,used,70000.0,domestic,van/minivan,automatic,diesel,2.2,black,brown,7,5,fwd,3,hồ chí minh,6.957497370876951
+landrover,range rover,vogue 3.0,used,61000.0,imported,suv,automatic,gasoline,3.0,black,black,5,5,awd,8,hà nội,8.229777750081887
+toyota,alphard,2.4 at,used,70000.0,imported,van/minivan,automatic,gasoline,2.4,yellow,cream,7,5,fwd,3,hà nội,8.11102783819368
+vinfast,lux a 2.0,tiêu chuẩn,used,60000.0,domestic,sedan,automatic,gasoline,2.0,black,brown,5,4,rfd,4,hải phòng,6.0330862217988015
+mg,5,standard 1. at,used,240000.0,imported,sedan,automatic,gasoline,1.5,red,black,5,4,fwd,4,hải phòng,5.442417710521793
+hyundai,i10,grand 1.2 at,used,84000.0,domestic,hatchback,automatic,gasoline,1.2,silver,red,5,5,fwd,7,hà nội,5.673323267171493
+mitsubishi,triton,athlete 4x4 at,used,16000.0,imported,bán tải / pickup,automatic,diesel,2.4,orange,multicolor,5,4,4wd,4,hà nội,6.455198563340122
+toyota,wigo,1.2g at,used,12000.0,imported,hatchback,automatic,gasoline,1.2,orange,black,5,5,fwd,6,hà nội,5.655991810819852
+toyota,innova,2.0e,used,100000.0,domestic,crossover,số tay,gasoline,2.0,brown,gray,8,5,rfd,10,hồ chí minh,5.707110264748875
+ford,ranger,wildtrak 3.2l 4x4 at,used,12000.0,imported,bán tải / pickup,automatic,diesel,3.2,black,black,5,4,4wd,9,lào cai,6.16541785423142
+toyota,fortuner,2.7v 4x2 at,used,89800.0,imported,suv,automatic,gasoline,2.7,white,brown,7,5,rfd,9,hồ chí minh,6.398594934535208
+chevrolet,aveo,lt 1.4 mt,used,86000.0,domestic,sedan,số tay,gasoline,1.4,white,black,5,4,fwd,8,hồ chí minh,5.017279836814924
+lexus,gx,460,used,90000.0,imported,suv,automatic,gasoline,4.6,white,black,7,5,awd,5,hà nội,8.25608813381491
+porsche,macan,2.0,used,40000.0,imported,suv,automatic,gasoline,2.0,white,cream,5,5,awd,4,hà nội,7.934155233536322
+mercedes benz,v class,v250 luxury,used,45000.0,imported,van/minivan,automatic,gasoline,2.0,black,black,7,5,rfd,7,hà nội,7.0909098220799835
+lexus,es,250,used,59000.0,imported,sedan,automatic,gasoline,2.5,black,brown,5,4,fwd,3,hà nội,7.635303886259415
+kia,morning,van 1.0 at,used,0.0,imported,van/minivan,automatic,gasoline,1.0,white,cream,2,5,fwd,12,nam định,5.049856007249537
+hyundai,avante,1.6 at,used,0.0,domestic,sedan,automatic,gasoline,1.6,white,brown,5,4,fwd,15,gia lai,5.442417710521793
+toyota,fortuner,2.4g 4x2 mt,used,80000.0,domestic,suv,số tay,diesel,2.4,silver,brown,7,5,rfd,7,hà nội,6.364750756851911
+mercedes benz,glc,200,used,60000.0,domestic,suv,automatic,gasoline,2.0,white,black,5,5,rfd,7,hồ chí minh,6.684611727667927
+kia,k5,premium 2.0 at,used,14000.0,domestic,sedan,automatic,gasoline,2.0,red,black,5,4,fwd,2,hà nội,6.660575149839686
+mercedes benz,glc,300 4matic,used,54000.0,domestic,suv,automatic,gasoline,2.0,black,brown,5,5,awd,4,hà nội,7.272398392570047
+kia,cerato,1.6 at luxury,used,80000.0,domestic,sedan,automatic,gasoline,1.6,red,cream,5,4,fwd,7,vĩnh phúc,6.0063531596017325
+audi,a4,1.8 tfsi,used,84000.0,imported,sedan,automatic,gasoline,1.8,white,gray,5,4,fwd,14,lâm đồng,5.902633333401366
+mitsubishi,attrage,premium 1.2 cvt,used,80000.0,imported,sedan,automatic,gasoline,1.2,red,black,5,4,fwd,4,hồ chí minh,5.802118375377063
+porsche,macan,2.0,used,50000.0,imported,suv,automatic,gasoline,2.0,gray,cream,5,5,awd,4,hà nội,7.912423121473705
+nissan,terra,v 2.5 at 4wd,used,110000.0,imported,suv,automatic,gasoline,2.5,black,brown,7,5,4wd,7,hà nội,6.302618975744905
+toyota,prado,lc250 2.4l,new,0.0,imported,suv,automatic,gasoline,2.4,black,other,7,5,4wd,0,hồ chí minh,8.137688184977605
+ford,everest,titanium 2.0l 4x4 at,used,70000.0,imported,suv,automatic,diesel,2.0,white,black,7,5,4wd,7,hà nội,6.633318433280377
+hyundai,tucson,2.0 at crdi đặc biệt,used,70000.0,domestic,crossover,automatic,diesel,2.0,white,black,5,5,fwd,4,lào cai,6.530877627725885
+peugeot,3008,gt,used,44000.0,domestic,crossover,automatic,gasoline,1.6,white,cream,5,5,fwd,4,hồ chí minh,6.551080335043404
+nissan,teana,2.0 at,used,155678.0,imported,sedan,automatic,gasoline,2.0,black,black,5,4,fwd,15,hà nội,5.493061443340548
+kia,sonet,premium 1.5 at,used,38000.0,domestic,crossover,automatic,gasoline,1.5,white,black,5,5,fwd,3,hà nội,6.206575926724928
+porsche,cayenne,3.0 v6,used,48000.0,imported,suv,automatic,gasoline,3.0,black,red,5,5,awd,5,hà nội,8.34283980427146
+mitsubishi,xpander,cross 1.5 at,used,61000.0,imported,suv,automatic,gasoline,1.5,orange,black,7,5,fwd,3,cần thơ,6.311734809152915
+mercedes benz,s class,s450l,used,57000.0,domestic,sedan,automatic,gasoline,3.0,black,cream,5,4,rfd,7,hà nội,7.539027055823995
+ford,ranger,raptor 2.0l 4x4 at,used,100000.0,imported,bán tải / pickup,automatic,diesel,2.0,gray,black,5,4,4wd,6,đồng nai,6.732210706467206
+mazda,cx5,deluxe 2.0 at,used,20000.0,domestic,suv,automatic,gasoline,2.0,white,black,5,5,fwd,2,hải phòng,6.507277712385012
+toyota,vios,1.5g,used,0.0,domestic,sedan,automatic,gasoline,1.5,beige,cream,5,4,fwd,7,hồ chí minh,5.831882477283517
+kia,sportage,premium 2.0g,used,16000.0,domestic,crossover,automatic,gasoline,2.0,blue,black,5,5,fwd,1,hà nội,6.646390514847729
+toyota,fortuner,2.7v 4x4 at,used,62000.0,imported,suv,automatic,gasoline,2.7,silver,black,7,5,4wd,5,hà nội,6.763884908562435
+vinfast,vf3,eco,new,0.0,domestic,hatchback,automatic,electric,0.0,white,gray,4,3,rfd,0,hồ chí minh,5.5254529391317835
+isuzu,dmax,prestige 1.9l 4x2 at,new,0.0,imported,bán tải / pickup,automatic,diesel,1.9,black,other,5,4,rfd,1,hà nội,6.415096959171596
+honda,hrv,g,used,120000.0,imported,crossover,automatic,gasoline,1.8,white,black,5,5,fwd,8,hà nội,6.037870919922137
+mazda,2,1.5 at,used,80000.0,domestic,sedan,automatic,gasoline,1.5,red,black,5,4,fwd,11,hà nội,5.583496308781699
+ford,ranger,xls 2.0l 4x2 at,used,75000.0,domestic,bán tải / pickup,automatic,diesel,2.0,white,black,5,4,rfd,2,hà nội,6.3561076606958915
+vinfast,vf8,plus,new,0.0,domestic,suv,automatic,electric,0.0,red,black,5,5,fwd,0,hà nội,6.727431724850855
+kia,pride,cd5,used,150000.0,domestic,hatchback,số tay,gasoline,1.1,red,gray,5,5,fwd,23,hồ chí minh,4.04305126783455
+mazda,cx5,luxury 2.0 at,used,40080.0,domestic,suv,automatic,gasoline,2.0,yellow,black,5,5,fwd,3,đắk lắk,6.508769136971682
+mitsubishi,triton,glx 2wd at,used,19000.0,imported,bán tải / pickup,automatic,diesel,2.4,white,black,5,4,rfd,1,hà nội,6.326149473155099
+toyota,innova,cross 2.0 cvt,used,32000.0,imported,crossover,automatic,gasoline,2.0,white,black,8,5,fwd,2,hồ chí minh,6.566672429803241
+toyota,prado,lc250 2.4l,used,18000.0,imported,suv,automatic,gasoline,2.4,black,black,7,5,4wd,1,hà nội,8.078067881815437
+mitsubishi,xpander,cross 1.5 at,new,0.0,imported,suv,automatic,gasoline,1.5,silver_gray,multicolor,7,5,fwd,0,hồ chí minh,6.371611847231857
+ram,1500,rho 3.0l 4x4 at,new,0.0,imported,bán tải / pickup,automatic,gasoline,3.0,black,black,5,4,4wd,0,hồ chí minh,8.612503371220562
+hyundai,accent,1.4 ath,used,105000.0,domestic,sedan,automatic,gasoline,1.4,black,cream,5,4,fwd,7,hà nội,5.799092654460526
+jeep,wrangler,rubicon 2.0 4x4 at,new,0.0,imported,suv,automatic,gasoline,2.0,blue,black,5,5,4wd,0,hồ chí minh,8.160518247477505
+hyundai,santafe,premium 2.2l htrac,used,100000.0,domestic,suv,automatic,diesel,2.2,black,brown,7,5,awd,6,nam định,6.580639137284949
+chevrolet,spark,ls 1.0 mt,used,0.0,domestic,hatchback,số tay,gasoline,1.0,white,silver_gray,5,5,fwd,13,đắk lắk,4.709530201312334
+mercedes benz,e class,e300 amg,used,48000.0,domestic,sedan,automatic,gasoline,2.0,white,brown,5,4,rfd,4,hà nội,7.402451520818244
+vinfast,lux a 2.0,plus 2.0 at,used,100000.0,domestic,sedan,automatic,gasoline,2.0,red,brown,5,4,rfd,7,vĩnh phúc,6.042632833682381
+ford,everest,titanium 2.0l 4x2 at,used,80000.0,imported,suv,automatic,diesel,2.0,black,black,7,5,rfd,7,hà nội,6.551080335043404
+honda,brio,rs,used,33000.0,imported,hatchback,automatic,gasoline,1.2,red,black,5,5,fwd,5,hồ chí minh,5.8289456176102075
+mercedes benz,c class,c200 avantgarde plus,used,6400.0,domestic,sedan,automatic,gasoline,1.5,gray,black,5,4,rfd,3,hà nội,7.300472814267799
+toyota,prado,lc250 2.4l,used,5000.0,imported,suv,automatic,gasoline,2.4,white,black,7,5,4wd,1,hồ chí minh,8.15478757276852
+ford,territory,titanium x 1.5 at,new,0.0,domestic,suv,automatic,gasoline,1.5,white,black,5,5,fwd,0,hồ chí minh,6.775366090936392
+vinfast,fadil,1.4 at,used,39000.0,domestic,hatchback,automatic,gasoline,1.4,white,black,5,5,fwd,5,hà nội,5.598421958998375
+ford,ranger,xls 2.0l 4x2 at,used,17000.0,domestic,bán tải / pickup,automatic,diesel,2.0,white,black,5,4,rfd,1,hà nội,6.39024066706535
+chevrolet,spark,lt 1.0 mt,used,105000.0,domestic,hatchback,số tay,gasoline,1.0,white,silver_gray,5,5,fwd,10,bình dương,4.709530201312334
+mercedes benz,s class,s680 4matic maybach,new,0.0,imported,sedan,automatic,gasoline,6.0,white,cream,4,4,awd,4,nghệ an,9.472704636443673
+mitsubishi,xpander,1.5 at,used,0.0,imported,suv,automatic,gasoline,1.5,black,black,7,5,fwd,2,thừa thiên huế,5.981414211254481
+ford,ranger,xls 2.0l 4x2 at,used,36000.0,domestic,bán tải / pickup,automatic,diesel,2.0,black,black,5,4,rfd,2,tây ninh,6.406879986069314
+mitsubishi,xpander,premium 1.5 at,used,49500.0,imported,suv,automatic,gasoline,1.5,black,black,7,5,fwd,2,hải phòng,6.175867270105761
+mercedes benz,gl,550 4matic,used,130000.0,imported,suv,automatic,gasoline,5.5,beige,cream,7,5,awd,19,hải phòng,5.666426688112432
+bmw,5 series,520i luxury,used,58000.0,imported,sedan,automatic,gasoline,2.0,blue,brown,5,4,rfd,5,hồ chí minh,7.122866658599083
+vinfast,limo green,at,new,0.0,domestic,suv,automatic,electric,0.0,black,black,7,5,fwd,0,hà nội,6.439350371100098
+toyota,fortuner,2.4g 4x2 mt,used,110000.0,domestic,suv,số tay,diesel,2.4,black,brown,7,5,rfd,7,hà nội,6.493753839851686
+mazda,cx5,deluxe 2.0 at,new,0.0,domestic,suv,automatic,gasoline,2.0,white,black,5,5,fwd,0,hồ chí minh,6.51025834052315
+honda,accord,3.5 at,used,67000.0,imported,sedan,automatic,gasoline,3.5,gray,black,5,4,fwd,14,hà nội,5.831882477283517
+toyota,innova,e 2.0 mt,used,68000.0,domestic,crossover,số tay,gasoline,2.0,white,brown,8,5,rfd,4,hà nội,5.991464547107982
+kia,cerato,1.6 mt,used,0.0,domestic,sedan,số tay,gasoline,1.6,white,black,5,4,fwd,7,gia lai,5.831882477283517
+ford,territory,titanium 1.5 at,new,0.0,domestic,suv,automatic,gasoline,1.5,white,black,5,5,fwd,0,hà nội,6.522092798170152
+toyota,fortuner,2.7v 4x2 at trd,used,76000.0,domestic,suv,automatic,gasoline,2.7,white,brown,7,5,rfd,7,hà nội,6.535241271013659
+toyota,land cruiser,3.5 v6,used,52000.0,imported,suv,automatic,gasoline,3.4,white,cream,7,5,awd,3,hà nội,8.387312270561717
+lexus,gx,460,used,50000.0,imported,suv,automatic,gasoline,4.6,black,red,7,5,awd,7,hà nội,8.11701408773731
+toyota,fortuner,2.4g 4x2 at,used,50000.0,domestic,suv,automatic,diesel,2.4,silver,black,7,5,rfd,6,bình dương,6.628041376179533
+mercedes benz,e class,e200 exclusive,new,0.0,domestic,sedan,automatic,hybrid,2.0,white,black,5,4,rfd,1,cần thơ,7.77779262633883
+hyundai,tucson,2.0 at đặc biệt,new,0.0,domestic,crossover,automatic,gasoline,2.0,black,black,5,5,fwd,0,hà nội,6.638567789166521
+toyota,corolla cross,1.8hev,new,0.0,imported,suv,automatic,hybrid,1.8,red,other,5,5,fwd,0,hà nội,6.683360945766275
+honda,city,1.5top,used,60000.0,domestic,sedan,automatic,gasoline,1.5,blue,black,5,4,fwd,7,bình dương,5.905361848054571
+mercedes benz,c class,c300 amg,used,0.0,domestic,sedan,automatic,gasoline,2.0,white,multicolor,5,4,rfd,1,đà nẵng,7.576097340623111
+ford,everest,titanium 2.0l 4x2 at,new,0.0,imported,suv,automatic,diesel,2.0,brown,black,7,5,rfd,1,hồ chí minh,7.05617528410041
+lincoln,navigator,black label,used,90000.0,imported,suv,automatic,gasoline,3.5,black,brown,7,5,4wd,7,hà nội,8.188966863648876
+mercedes benz,glc,300 4matic,used,110000.0,domestic,suv,automatic,gasoline,2.0,red,black,5,5,awd,7,hà nội,6.672032945461067
+lexus,rx,350 awd,used,0.0,imported,suv,automatic,gasoline,3.5,black,black,5,5,awd,16,hà nội,6.311734809152915
+toyota,yaris cross,1.5 d-cvt,new,0.0,imported,suv,automatic,gasoline,1.5,white,black,5,5,fwd,0,hà nội,6.364750756851911
+toyota,innova,2.0e,used,159000.0,domestic,crossover,số tay,gasoline,2.0,white,brown,8,5,rfd,7,hồ chí minh,5.886104031450156
+ford,everest,platinum 2.0l 4x2 at,new,0.0,imported,suv,automatic,diesel,2.0,black,black,7,5,rfd,0,hà nội,7.057036981697891
+mini,cooper,s 3 door,used,13000.0,imported,hatchback,automatic,gasoline,2.0,silver,brown,4,3,fwd,4,hồ chí minh,7.170119543449628
+toyota,avanza,premio 1.5 at,used,8800.0,domestic,suv,automatic,gasoline,1.5,white,black,7,5,fwd,2,tây ninh,6.131226489483141
+porsche,cayenne,coupe platinum edition,used,40000.0,imported,suv,automatic,gasoline,3.0,white,gray,5,5,awd,3,hồ chí minh,8.294049640102028
+mercedes benz,e class,e200,used,0.0,domestic,sedan,automatic,gasoline,2.0,black,black,5,4,rfd,11,hồ chí minh,6.173786103901937
+toyota,vios,e cvt,used,1800.0,domestic,sedan,automatic,gasoline,1.5,yellow,black,5,4,fwd,0,tây ninh,6.111467339502679
+toyota,raize,g 1.0 cvt,used,0.0,imported,suv,automatic,gasoline,1.0,white,black,5,5,fwd,2,đắk lắk,6.100318952020064
+vinfast,president,6.2 v8,used,62000.0,domestic,suv,automatic,gasoline,6.2,gray,brown,7,5,awd,6,hồ chí minh,6.684611727667927
+dongfeng,box,e3 430,new,0.0,imported,hatchback,automatic,electric,0.0,pink,black,5,5,fwd,1,hồ chí minh,6.4457198193855785
+lexus,rx,350 premium,used,52000.0,imported,suv,automatic,gasoline,2.4,black,brown,5,5,awd,2,hà nội,7.993282328101591
+vinfast,lux sa 2.0,premium 2.0 at,used,70000.0,domestic,suv,automatic,gasoline,2.0,gray,black,7,5,awd,6,hà nội,6.284134161070802
+subaru,forester,2.5i-s eyesight,new,0.0,imported,suv,automatic,gasoline,2.5,yellow,brown,5,5,fwd,0,hà nội,7.24422751560335
+toyota,innova,2.0e,used,0.0,domestic,crossover,số tay,gasoline,2.0,silver,brown,8,5,rfd,9,hải phòng,5.87493073085203
+toyota,vios,e cvt,new,0.0,domestic,sedan,automatic,gasoline,1.5,white,black,5,4,fwd,0,hồ chí minh,6.030685260261263
+mitsubishi,xpander,cross 1.5 at,new,0.0,imported,suv,automatic,gasoline,1.5,white,multicolor,7,5,fwd,0,hà nội,6.352629396319567
+vinfast,vf7,plus,new,0.0,domestic,suv,automatic,electric,0.0,white,brown,5,5,fwd,0,hà nội,6.55250788703459
+toyota,prado,vx 2.7l,used,65000.0,imported,suv,automatic,gasoline,2.7,white,cream,7,5,awd,5,hồ chí minh,7.77863014732581
+toyota,land cruiser,4.6 v8,used,80000.0,imported,suv,automatic,gasoline,4.6,red,brown,8,5,awd,6,hà nội,8.242756345714477
+kia,sorento,signature 2.5 at awd,used,66000.0,domestic,suv,automatic,gasoline,2.5,white,black,7,5,awd,4,hồ chí minh,6.709304340258298
+mercedes benz,c class,c300 amg,used,4500.0,domestic,sedan,automatic,gasoline,2.0,white,brown,5,4,rfd,1,hồ chí minh,7.517520850603031
+kia,k3,premium 2.0 at,used,20000.0,domestic,sedan,automatic,gasoline,2.0,blue,multicolor,5,4,fwd,2,đà nẵng,6.284134161070802
+vinfast,vf2,eco,used,9800.0,domestic,hatchback,automatic,electric,0.0,white,black,4,3,rfd,0,hà nội,4.976733742420574
+mazda,3,1.5l luxury,used,48000.0,domestic,sedan,automatic,gasoline,1.5,red,black,5,4,fwd,3,đắk lắk,6.175867270105761
+kia,k3,1.6 mt,used,0.0,domestic,sedan,số tay,gasoline,1.6,black,cream,5,4,fwd,11,đồng nai,5.220355825078324
+audi,tt,2.0 tfsi,used,90000.0,imported,coupe,automatic,gasoline,2.0,silver_gray,red,4,2,fwd,10,hồ chí minh,6.767343125265392
+hyundai,accent,đặc biệt 1.5 at,used,40000.0,domestic,sedan,automatic,gasoline,1.5,white,black,5,4,fwd,2,hà nội,6.111467339502679
+toyota,camry,2.5q,used,45000.0,imported,sedan,automatic,gasoline,2.5,red,cream,5,4,fwd,4,hồ chí minh,6.8966943316227125
+mercedes benz,c class,c200 exclusive,used,65000.0,domestic,sedan,automatic,gasoline,2.0,black,black,5,4,rfd,6,hồ chí minh,6.779921907472252
+hyundai,santafe,cao cấp 2.2l htrac,used,88000.0,domestic,suv,automatic,diesel,2.2,blue,brown,7,5,awd,4,hà nội,6.852242569051878
+byd,sealion 6,premium,new,0.0,imported,crossover,automatic,hybrid,1.5,gray,brown,5,5,fwd,0,hà nội,6.792344427470809
+ford,explorer,limited 2.3l ecoboost,used,80000.0,imported,suv,automatic,gasoline,2.3,white,black,7,5,awd,5,hà nội,7.1316985104669115
+toyota,veloz,cross top 1.5 cvt,used,65000.0,domestic,suv,automatic,gasoline,1.5,white,multicolor,7,5,fwd,2,hồ chí minh,6.259581464064923
+vinfast,vf6,plus,new,0.0,domestic,suv,automatic,electric,0.0,white,brown,5,5,fwd,0,hà nội,6.373319789577012
+toyota,corolla altis,1.8g at,used,0.0,domestic,sedan,automatic,gasoline,1.8,copper,black,5,4,fwd,11,hồ chí minh,5.857933154483459
+mazda,cx 60,3.3 turbo hev awd,new,0.0,imported,suv,automatic,hybrid,3.3,white,black,5,5,awd,0,hà nội,7.438383530044307
+toyota,land cruiser,4.6 v8,used,80000.0,imported,suv,automatic,gasoline,4.6,red,brown,8,5,awd,6,hà nội,8.24301946898925
+hyundai,tucson,2.0 at,used,60000.0,domestic,crossover,automatic,gasoline,2.0,white,cream,5,5,fwd,6,hà nội,6.3080984415095305
+mazda,cx8,luxury,used,100000.0,domestic,suv,automatic,gasoline,2.5,white,brown,7,5,fwd,6,hà nội,6.47543271670409
+ford,everest,titanium plus 2.0l 4x4 at,used,32000.0,imported,suv,automatic,diesel,2.0,white,black,7,5,4wd,2,hà nội,7.138866999945524
+lexus,nx,300,used,0.0,imported,suv,automatic,gasoline,2.0,white,brown,5,5,awd,7,hà nội,7.300472814267799
+kia,carnival,signature 2.2d,used,80549.0,domestic,van/minivan,automatic,diesel,2.2,blue,multicolor,7,5,fwd,5,hà giang,6.78105762593618
+ford,everest,titanium 2.0l 4x2 at,used,10000.0,imported,suv,automatic,diesel,2.0,black,black,7,5,rfd,1,hà nội,7.069874128458572
+haval,jolion,hev,new,0.0,imported,suv,automatic,hybrid,1.5,silver,black,5,5,fwd,1,hà nội,6.345636360828596
+bmw,5 series,530i m sport,new,0.0,imported,sedan,automatic,gasoline,2.0,white,black,5,4,rfd,4,hồ chí minh,7.577121930876679
+mercedes benz,s class,s450 4matic maybach,new,0.0,imported,sedan,automatic,gasoline,3.0,black,black,4,4,awd,1,hà nội,8.922658299524402
+mercedes benz,g class,g63 amg,used,48000.0,imported,suv,automatic,gasoline,4.0,black,red,5,5,awd,5,hà nội,8.83927669058535
+volvo,xc60,recharge ultimate t8 awd,new,0.0,imported,suv,automatic,hybrid,2.0,white,brown,5,5,awd,1,hà nội,7.919719760924575
+bmw,x7,xdrive40i,new,0.0,imported,suv,automatic,hybrid,3.0,blue,cream,7,5,awd,1,hồ chí minh,8.738735461363474
+toyota,innova,v,used,100000.0,domestic,crossover,automatic,gasoline,2.0,beige,cream,8,5,rfd,16,hồ chí minh,5.484796933490655
+vinfast,fadil,1.4 at,used,55000.0,domestic,hatchback,automatic,gasoline,1.4,white,black,5,5,fwd,5,hà nội,5.598421958998375
+mercedes benz,gls,400 4matic,used,62000.0,imported,suv,automatic,gasoline,3.0,black,cream,7,5,awd,9,hồ chí minh,7.003065458786462
+lexus,rx,300,used,60000.0,imported,suv,automatic,gasoline,2.0,blue,brown,5,5,awd,4,hà nội,7.8826922062890254
+toyota,corolla cross,1.8v,used,20000.0,imported,suv,automatic,gasoline,1.8,red,brown,5,5,fwd,5,hà nội,6.439350371100098
+mercedes benz,c class,c200,used,0.0,domestic,sedan,automatic,gasoline,2.0,black,black,5,4,rfd,10,đắk lắk,6.171700597410915
+vinfast,lux sa 2.0,plus 2.0 at,used,76000.0,domestic,suv,automatic,gasoline,2.0,black,brown,7,5,rfd,7,hà nội,6.175867270105761
+lexus,rx,350 awd,used,98900.0,imported,suv,automatic,gasoline,3.5,black,black,5,5,awd,15,hồ chí minh,6.455198563340122
+hyundai,santafe,gls 2.4l mt 4wd 5s,used,880000.0,imported,suv,số tay,gasoline,2.4,gray,brown,5,5,4wd,16,phú thọ,5.278114659230517
+toyota,prado,txl 2.7l,used,130000.0,imported,suv,automatic,gasoline,2.7,black,black,7,5,awd,10,hà nội,7.061334366910438
+lexus,rx,350h premium,new,0.0,imported,suv,automatic,hybrid,2.5,white,yellow,5,5,awd,0,hà nội,8.11701408773731
+kia,morning,si at,used,100000.0,domestic,hatchback,automatic,gasoline,1.25,white,silver_gray,5,5,fwd,8,hà nội,5.480638923341991
+toyota,veloz,cross top 1.5 cvt,used,45000.0,domestic,suv,automatic,gasoline,1.5,white,cream,7,5,fwd,3,hà nội,6.210600077024653
+vinfast,vf9,plus 6s,used,33000.0,domestic,suv,automatic,electric,0.0,red,black,6,5,awd,3,phú thọ,6.947937068614969
+ford,everest,platinum+ 2.3l 4x4 at,new,0.0,imported,suv,automatic,gasoline,2.3,blue,black,7,5,4wd,0,hà nội,7.3395376954076745
+mitsubishi,destinator,premium,new,0.0,imported,suv,automatic,gasoline,1.5,white,black,7,5,fwd,0,hồ chí minh,6.53813982376767
+vinfast,fadil,1.4 at plus,used,50000.0,domestic,hatchback,automatic,gasoline,1.4,blue,black,5,5,fwd,5,hà nội,5.62040086571715
+mini,cooper,s 5 door,used,6000.0,imported,hatchback,automatic,gasoline,2.0,black,black,5,5,fwd,3,hồ chí minh,7.377133712833954
+bmw,5 series,528i gt,used,0.0,imported,sedan,automatic,gasoline,2.0,white,black,5,4,rfd,9,hà nội,6.501289670540389
+toyota,camry,2.5q,used,48000.0,imported,sedan,automatic,gasoline,2.5,white,cream,5,4,fwd,3,hà nội,6.994849985833071
+peugeot,3008,1.6 at,used,115000.0,domestic,crossover,automatic,gasoline,1.6,white,black,5,5,fwd,11,hà nội,5.739792912179234
+mercedes benz,glc,200 4matic,used,80000.0,domestic,suv,automatic,gasoline,2.0,white,cream,5,5,awd,6,hà nội,6.957497370876951
+hyundai,custin,cao cấp 2.0t,used,40000.0,domestic,van/minivan,automatic,gasoline,2.0,white,black,7,5,fwd,2,hà nội,6.670766320845874
+mazda,3,2.0l signature premium,used,0.0,domestic,sedan,automatic,gasoline,2.0,red,black,5,4,fwd,5,đồng nai,6.144185634125646
+toyota,corolla cross,1.8hev,new,0.0,imported,suv,automatic,hybrid,1.8,white,brown,5,5,fwd,0,hà nội,6.673297967767654
+suzuki,swift,glx 1.2 at,used,48000.0,imported,hatchback,automatic,gasoline,1.2,white,black,5,5,fwd,5,hà nội,6.0867747269123065
+lexus,lx,570,used,121000.0,imported,suv,automatic,gasoline,5.7,gray,brown,7,5,awd,18,hồ chí minh,7.421177528595393
+hyundai,accent,1.4 at,used,45000.0,domestic,sedan,automatic,gasoline,1.4,black,multicolor,5,4,fwd,8,bình định,5.723585101952381
+mg,5,standard 1. at,used,35000.0,imported,sedan,automatic,gasoline,1.5,black,black,5,4,fwd,2,hà nội,5.87493073085203
+volkswagen,golf,2.0 tsi gti performance,new,0.0,imported,hatchback,automatic,gasoline,2.0,gray,gray,5,5,fwd,1,nghệ an,7.292337176173877
+ford,everest,titanium 2.0l 4x2 at,used,100000.0,imported,suv,automatic,diesel,2.0,blue,black,7,5,rfd,5,hà nội,6.621405651764134
+mercedes benz,s class,s450l,used,80000.0,domestic,sedan,automatic,gasoline,3.0,black,cream,5,4,rfd,6,hồ chí minh,7.543802867501509
+kia,morning,luxury,used,0.0,domestic,hatchback,automatic,gasoline,1.25,gray,multicolor,5,5,fwd,7,đắk lắk,5.484796933490655
+honda,crv,l,used,100000.0,imported,suv,automatic,gasoline,1.5,white,black,7,5,fwd,7,hà nội,6.530877627725885
+honda,hrv,rs,used,20000.0,imported,crossover,automatic,gasoline,1.5,black,black,5,5,fwd,2,bình dương,6.551080335043404
+ford,ranger,xls 2.0l 4x2 at,used,36000.0,domestic,bán tải / pickup,automatic,diesel,2.0,gray,black,5,4,rfd,2,tây ninh,6.406879986069314
+ford,ranger,raptor 3.0l 4x4 at,new,0.0,imported,bán tải / pickup,automatic,gasoline,3.0,white,black,5,4,4wd,0,lâm đồng,7.278628942320682
+kia,carnival,signature 2.2d,used,100000.0,domestic,van/minivan,automatic,diesel,2.2,blue,brown,7,5,fwd,4,hà nội,6.836259277277067
+ford,everest,platinum 2.0l 4x2 at,new,0.0,imported,suv,automatic,diesel,2.0,gray,black,7,5,rfd,0,hà nội,7.057036981697891
+ford,territory,platinum 1.5 at,new,0.0,domestic,suv,automatic,gasoline,1.5,white,cream,5,5,fwd,0,hồ chí minh,6.75343791859778
+audi,a6,1.8 tfsi,used,145000.0,imported,sedan,automatic,gasoline,1.8,white,brown,5,4,fwd,11,bình dương,6.302618975744905
+toyota,land cruiser,vx 4.6 v8,used,180000.0,imported,suv,automatic,gasoline,4.6,black,black,8,5,awd,13,hà nội,7.409136443920128
+porsche,macan,2.0,used,100000.0,imported,suv,automatic,gasoline,2.0,red,black,5,5,awd,9,hà nội,7.1631723908466425
+ford,ranger,xls 2.0l 4x2 at,new,0.0,domestic,bán tải / pickup,automatic,diesel,2.0,white,black,5,4,rfd,0,hồ chí minh,6.396929655216146
+kia,k5,gt-line 2.5 at,used,1700.0,domestic,sedan,automatic,gasoline,2.5,white,red,5,4,fwd,0,hà nội,6.792344427470809
+cadillac,escalade,esv platinum,used,110000.0,imported,suv,automatic,gasoline,6.2,black,cream,7,5,awd,11,hà nội,7.8632667240095735
+hyundai,accent,1.4 at đặc biệt,used,0.0,domestic,sedan,automatic,gasoline,1.4,white,multicolor,5,4,fwd,2,đắk lắk,6.030685260261263
+hyundai,tucson,1.6 at turbo htrac đặc biệt,used,19000.0,domestic,crossover,automatic,gasoline,1.6,black,black,5,5,awd,1,hà nội,6.763884908562435
+toyota,fortuner,2.7v 4x4 at,used,77000.0,domestic,suv,automatic,gasoline,2.7,silver_gray,cream,7,5,4wd,15,hồ chí minh,5.762051382780177
+ford,everest,titanium 2.0l 4x4 at,used,80000.0,imported,suv,automatic,diesel,2.0,black,black,7,5,4wd,7,hà nội,6.566672429803241
+mercedes benz,s class,s450l,used,69000.0,domestic,sedan,automatic,gasoline,3.0,white,cream,5,4,rfd,6,hà nội,7.600902459542082
+kia,seltos,luxury 1.5 at,new,0.0,domestic,crossover,automatic,gasoline,1.5,white,black,5,5,fwd,0,hồ chí minh,6.391917113392602
+bentley,continental,gtc,used,52000.0,imported,convertible/cabriolet,automatic,gasoline,6.0,white,cream,4,2,awd,19,hồ chí minh,7.600902459542082
+ford,ranger,wildtrak 3.0l 4x4 at,new,0.0,domestic,bán tải / pickup,automatic,diesel,3.0,orange,black,5,4,4wd,0,hà nội,6.814542897259958
+toyota,fortuner,2.4g 4x2 mt,used,105000.0,domestic,suv,số tay,diesel,2.4,white,brown,7,5,rfd,6,hà nội,6.502790045915623
+hyundai,tucson,2.0 at đặc biệt,new,0.0,domestic,crossover,automatic,gasoline,2.0,white,other,5,5,fwd,0,hà nội,6.551080335043404
+mercedes benz,glc,200,used,36000.0,domestic,suv,automatic,gasoline,2.0,white,black,5,5,rfd,4,hà nội,7.089243155027514
+toyota,camry,2.0g,used,32297.0,imported,sedan,automatic,gasoline,2.0,white,black,5,4,fwd,5,hồ chí minh,6.660575149839686
+ford,ranger,wildtrak 2.0l 4x4 at,used,130000.0,imported,bán tải / pickup,automatic,diesel,2.0,white,black,5,4,4wd,6,hà nội,6.338594078203183
+mitsubishi,pajero,3.0,used,100000.0,imported,suv,số tay,gasoline,3.0,silver_gray,black,5,5,4wd,17,hà nội,5.170483995038151
+mercedes benz,glc,300 4matic,used,82000.0,domestic,suv,automatic,gasoline,2.0,white,brown,5,5,awd,8,hà nội,6.752270376141742
+mercedes benz,c class,c200 avantgarde plus,used,40000.0,domestic,sedan,automatic,gasoline,1.5,black,black,5,4,rfd,4,hà nội,7.07326971745971
+toyota,avanza,premio 1.5 at,new,0.0,domestic,suv,automatic,gasoline,1.5,silver,black,7,5,fwd,0,hồ chí minh,6.2324480165505225
+toyota,fortuner,2.7v 4x2 at,used,170000.0,domestic,suv,automatic,gasoline,2.7,silver,cream,7,5,rfd,13,hà nội,5.87493073085203
+hyundai,tucson,2.0 at đặc biệt,used,70000.0,domestic,crossover,automatic,gasoline,2.0,red,black,5,5,fwd,5,hà nội,6.46302945692067
+landrover,range rover,sv lwb 4.4 v8 p615,new,0.0,imported,suv,automatic,hybrid,4.4,white,cream,5,5,awd,1,hà nội,9.913487387114461
+mitsubishi,xforce,premium,used,63000.0,imported,suv,automatic,gasoline,1.5,yellow,black,5,5,fwd,2,hồ chí minh,6.285998094508865
+porsche,cayenne,3.0 v6,used,11000.0,imported,suv,automatic,gasoline,3.0,gray,red,5,5,awd,3,hà nội,8.513185170018698
+bmw,3 series,320i m sport,used,38000.0,domestic,sedan,automatic,gasoline,2.0,white,black,5,4,rfd,3,hồ chí minh,7.170119543449628
+lexus,gx,470,used,100000.0,imported,suv,automatic,gasoline,4.7,silver,black,7,5,awd,17,hà nội,6.7912214627261855
+ford,ranger,wildtrak 2.0l 4x4 at,used,150000.0,imported,bán tải / pickup,automatic,diesel,2.0,black,yellow,5,4,4wd,6,hà nội,6.3473892096560105
+ford,ranger,wildtrak 2.2l 4x2 at,used,44000.0,imported,bán tải / pickup,automatic,diesel,2.2,white,gray,5,4,rfd,11,an giang,6.111467339502679
+ford,ranger,stormtrak 2.0l 4x4 at,used,18000.0,imported,bán tải / pickup,automatic,diesel,2.0,white,other,5,4,4wd,1,hồ chí minh,6.846943139585379
+toyota,vios,g 1.5 cvt,new,0.0,domestic,sedan,automatic,gasoline,1.5,white,black,5,4,fwd,0,hồ chí minh,6.16541785423142
+chrysler,300c,2.7 v6,used,150000.0,imported,sedan,automatic,gasoline,2.7,yellow,multicolor,5,4,rfd,16,hà nội,5.673323267171493
+hyundai,stargazer,x cao cấp 1.5 at,used,25000.0,imported,van/minivan,automatic,gasoline,1.5,white,black,7,5,fwd,2,hải phòng,6.173786103901937
+lexus,lx,570,used,64000.0,imported,suv,automatic,gasoline,5.7,white,brown,7,5,awd,13,hà nội,7.783224016336037
+mercedes benz,s class,s450 4matic maybach,used,40000.0,imported,sedan,automatic,gasoline,3.0,white,brown,4,4,awd,7,hà nội,8.18004072349016
+vinfast,vf7,eco,used,45000.0,domestic,suv,automatic,electric,0.0,white,black,5,5,fwd,0,thái bình,6.343880434126331
+mercedes benz,s class,s450 4matic maybach,used,150000.0,imported,sedan,automatic,gasoline,3.0,black,brown,4,4,awd,9,hà nội,8.002694162283937
+mercedes benz,glc,300 4matic,used,45000.0,domestic,suv,automatic,gasoline,2.0,black,brown,5,5,awd,4,hà nội,7.299797366758161
+bmw,7 series,730li,used,54000.0,imported,sedan,automatic,gasoline,2.0,black,cream,5,4,rfd,6,hà nội,7.542213463193403
+audi,q5,2.0 at,used,92000.0,imported,suv,automatic,gasoline,2.0,black,brown,5,5,awd,9,hà nội,6.659293919683638
+audi,q5,sline 45 tfsi quattro,new,0.0,imported,suv,automatic,hybrid,2.0,gray,brown,5,5,awd,0,hồ chí minh,7.955074273262696
+kia,k3,gt 1.6 at turbo,used,10000.0,domestic,sedan,automatic,gasoline,1.6,gray,black,5,4,fwd,1,hà nội,6.423246963533519
+lexus,rx,350,used,85000.0,imported,suv,automatic,gasoline,3.5,white,black,5,5,awd,8,hà nội,7.649692623711514
+mitsubishi,triton,4x2 at mivec,used,90000.0,imported,bán tải / pickup,automatic,diesel,2.4,white,multicolor,5,4,rfd,5,hà nội,6.089044875446846
+mitsubishi,outlander,2.0 cvt premium,used,80000.0,domestic,suv,automatic,gasoline,2.0,white,black,7,5,fwd,7,hà nội,6.246106765481563
+mercedes benz,s class,s500l,used,0.0,domestic,sedan,automatic,gasoline,4.7,black,brown,5,4,rfd,11,hà nội,6.898714534329988
+mercedes benz,glc,250 4matic,used,22000.0,domestic,suv,automatic,gasoline,2.0,white,cream,5,5,awd,7,hà nội,6.7464121285733745
+bmw,5 series,530i m sport,new,0.0,imported,sedan,automatic,gasoline,2.0,white,black,5,4,rfd,4,hà nội,7.638198244285779
+toyota,fortuner,2.7v 4x2 at,used,99000.0,imported,suv,automatic,gasoline,2.7,brown,black,7,5,rfd,8,hà nội,6.478509642208569
+ford,ranger,xls 2.0l 4x2 at,used,60000.0,domestic,bán tải / pickup,automatic,diesel,2.0,red,multicolor,5,4,rfd,3,đồng nai,6.39024066706535
+toyota,innova,cross hev 2.0 cvt,used,36000.0,imported,crossover,automatic,hybrid,2.0,white,multicolor,7,5,fwd,1,hà nội,6.802394763324311
+mercedes benz,glc,200 4matic,used,20000.0,domestic,suv,automatic,hybrid,2.0,black,brown,5,5,awd,2,hà nội,7.461065514354283
+mercedes benz,glc,300 4matic,used,96000.0,domestic,suv,automatic,gasoline,2.0,white,black,5,5,awd,8,hà nội,6.802394763324311
+toyota,fortuner,2.5g,used,160000.0,domestic,suv,số tay,diesel,2.5,silver,cream,7,5,rfd,13,hà giang,5.910796644040527
+hyundai,palisade,prestige 2.2 at htrac,used,47000.0,domestic,suv,automatic,diesel,2.2,black,red,6,5,awd,3,long an,7.026426808699636
+mercedes benz,s class,s450l luxury,used,55000.0,domestic,sedan,automatic,gasoline,3.0,black,cream,5,4,rfd,6,hà nội,7.67368812926773
+mazda,3,1.5l luxury,used,70000.0,domestic,sedan,automatic,gasoline,1.5,blue,black,5,4,fwd,7,hà nội,5.968707559985366
+landrover,range rover,autobiography lwb 5.0 scv8,used,120000.0,imported,suv,automatic,gasoline,5.0,black,brown,4,5,awd,12,hà nội,7.649692623711514
+mercedes benz,glc,300 4matic,used,40000.0,domestic,suv,automatic,gasoline,2.0,blue,cream,5,5,awd,5,hồ chí minh,7.24422751560335
+kia,forte,sx 1.6 at,used,0.0,domestic,sedan,automatic,gasoline,1.6,yellow,black,5,4,fwd,16,hồ chí minh,5.342334251964811
+mercedes benz,c class,c200 avantgarde,used,27477.0,domestic,sedan,automatic,gasoline,1.5,white,brown,5,4,rfd,4,hà nội,7.003065458786462
+ford,ecosport,titanium 1.0 at,used,62000.0,domestic,suv,automatic,gasoline,1.0,white,black,5,5,fwd,5,đồng nai,5.958424693029782
+bmw,x7,xdrive40i m sport,used,25000.0,imported,suv,automatic,hybrid,3.0,white,brown,7,5,awd,1,hà nội,8.492900498847193
+lexus,lx,570 super sport,used,75000.0,imported,suv,automatic,gasoline,5.7,black,red,7,5,awd,8,hà nội,8.699681400989514
+vinfast,vf8,plus awd,used,66000.0,domestic,suv,automatic,electric,0.0,gray,black,5,5,awd,3,hà nội,6.3818160174060985
+suzuki,ertiga,hybrid 1.5 mt,used,130000.0,imported,suv,số tay,hybrid,1.5,black,multicolor,7,5,fwd,4,hà nội,5.771441123130016
+vinfast,limo green,at,new,0.0,domestic,suv,automatic,electric,0.0,white,black,7,5,fwd,0,hà nội,6.363028103540465
+vinfast,vf6,plus,used,400.0,domestic,suv,automatic,electric,0.0,white,brown,5,5,fwd,0,hà nội,6.363028103540465
+hyundai,santafe,2.2l 4wd,used,110000.0,domestic,suv,automatic,diesel,2.2,yellow,cream,7,5,4wd,9,hà nội,6.338594078203183
+mg,5,luxury 1. at,used,30000.0,imported,sedan,automatic,gasoline,1.5,yellow,black,5,4,fwd,4,hà nội,5.910796644040527
+mercedes benz,c class,c250 exclusive,used,50000.0,domestic,sedan,automatic,gasoline,2.0,white,black,5,4,rfd,9,hà nội,6.364750756851911
+toyota,hilux,2.4l 4x2 at,used,27000.0,imported,bán tải / pickup,automatic,diesel,2.4,red,black,5,4,rfd,1,nghệ an,6.455198563340122
+bmw,z4,sdrive20i m sport,new,0.0,imported,convertible/cabriolet,automatic,gasoline,2.0,white,brown,2,2,rfd,2,hà nội,7.908754738783246
+mini,cooper,s 3 door,new,0.0,imported,hatchback,automatic,gasoline,2.0,yellow,other,4,3,fwd,0,hà nội,7.649692623711514
+vinfast,vf8,plus awd,new,0.0,domestic,suv,automatic,electric,0.0,black,black,5,5,awd,0,hà nội,6.658011045870748
+honda,civic,1.8 at,used,289458.0,domestic,sedan,automatic,gasoline,1.8,black,cream,5,4,fwd,18,gia lai,5.298317366548036
+toyota,land cruiser,vx 4.6 v8,used,15.0,imported,suv,automatic,gasoline,4.6,black,cream,8,5,awd,10,hà nội,7.944846711001996
+kia,sorento,gat,used,90000.0,domestic,suv,automatic,gasoline,2.4,white,brown,7,5,fwd,8,hồ chí minh,6.030685260261263
+vinfast,vf9,plus 7s,used,50000.0,domestic,suv,automatic,electric,0.0,blue,black,7,5,awd,2,hà nội,6.946013991099227
+mitsubishi,xpander,1.5 mt,used,0.0,imported,suv,số tay,gasoline,1.5,silver,black,7,5,fwd,5,đắk lắk,5.902633333401366
+hyundai,santafe,calligraphy 2.5l turbo htrac,used,18000.0,domestic,suv,automatic,gasoline,2.5,white,black,6,5,awd,2,hà nội,7.02197642307216
+vinfast,vf6,eco,new,0.0,domestic,suv,automatic,electric,0.0,white,gray,5,5,fwd,0,hà nội,6.293419278846481
+hyundai,accent,1.4 at đặc biệt,used,50000.0,domestic,sedan,automatic,gasoline,1.4,white,cream,5,4,fwd,4,hồ chí minh,5.991464547107982
+hyundai,elantra,1.6 at đặc biệt,used,42000.0,domestic,sedan,automatic,gasoline,1.6,black,black,5,4,fwd,2,hà nội,6.320768294250582
+toyota,vios,g 1.5 cvt,used,93193.0,domestic,sedan,automatic,gasoline,1.5,white,black,5,4,fwd,3,hồ chí minh,6.042632833682381
+mercedes benz,s class,s450l,used,45000.0,domestic,sedan,automatic,gasoline,3.0,white,brown,5,4,rfd,7,hồ chí minh,7.495541943884256
+hyundai,venue,1.0 t-gdi đặc biệt,used,16000.0,domestic,suv,automatic,gasoline,1.0,red,black,5,5,fwd,2,phú thọ,6.152732694704104
+hyundai,santafe,slx 2.0 at,used,0.0,imported,suv,automatic,diesel,2.0,silver,silver_gray,7,5,fwd,17,thái nguyên,5.62040086571715
+ford,ranger,wildtrak 3.2l 4x4 at,used,110668.0,imported,bán tải / pickup,automatic,diesel,3.2,orange,black,5,4,4wd,10,thái nguyên,6.089044875446846
+ford,ranger,xls 2.0l 4x2 at,used,30000.0,domestic,bán tải / pickup,automatic,diesel,2.0,orange,black,5,4,rfd,3,đắk lắk,6.3473892096560105
+geely,ex2,max,new,0.0,imported,hatchback,automatic,electric,0.0,blue,silver_gray,5,4,rfd,0,hà nội,6.206575926724928
+hyundai,santafe,2.2l,used,74000.0,domestic,suv,automatic,diesel,2.2,white,black,7,5,fwd,5,hồ chí minh,6.551080335043404
+toyota,camry,2.5q,used,36000.0,imported,sedan,automatic,gasoline,2.5,brown,black,5,4,fwd,5,đồng nai,6.792344427470809
+hyundai,tucson,2.0 ath,used,95689.0,domestic,crossover,automatic,gasoline,2.0,yellow,cream,5,5,fwd,7,hà nội,6.320768294250582
+kia,carens,1.5g luxury,new,0.0,domestic,suv,automatic,gasoline,1.5,white,black,7,5,fwd,0,hà nội,6.396929655216146
+mercedes benz,c class,c300 amg,used,100000.0,domestic,sedan,automatic,gasoline,2.0,red,black,5,4,rfd,7,hà nội,6.621405651764134
+lexus,rx,500h f sport performance,used,12000.0,imported,suv,automatic,hybrid,2.4,white,black,5,5,awd,2,hồ chí minh,8.429672593886743
+hyundai,custin,đặc biệt 1.5t,used,27000.0,domestic,van/minivan,automatic,gasoline,1.5,black,black,7,5,fwd,3,hà nội,6.606650186198215
+chevrolet,aveo,ltz 1.4 at,used,50000.0,domestic,sedan,automatic,gasoline,1.4,white,white,5,4,fwd,8,đắk lắk,5.375278407684165
+kia,morning,mt,used,0.0,domestic,hatchback,số tay,gasoline,1.25,white,multicolor,5,5,fwd,6,thừa thiên huế,5.278114659230517
+ford,everest,titanium 2.0l 4x2 at,used,0.0,imported,suv,automatic,diesel,2.0,black,other,7,5,rfd,1,hà nội,7.048386408721883
+lexus,rx,350,used,114000.0,imported,suv,automatic,gasoline,3.5,black,brown,5,5,awd,7,hà nội,7.85979918056211
+kia,cerato,1.6 at,used,80000.0,domestic,sedan,automatic,gasoline,1.6,white,cream,5,4,fwd,10,đồng nai,5.796057750765372
+mercedes benz,s class,s450l luxury,used,45000.0,domestic,sedan,automatic,gasoline,3.0,white,cream,5,4,rfd,7,hà nội,7.7702232041587855
+vinfast,vf8,plus awd,used,48000.0,domestic,suv,automatic,electric,0.0,blue,brown,5,5,awd,3,long an,6.672032945461067
+mazda,bt50,luxury 2.2l 4x2 at,used,98800.0,imported,bán tải / pickup,automatic,diesel,2.2,blue,black,5,4,rfd,7,hải phòng,5.945420608606575
+vinfast,vf7,plus awd,used,15000.0,domestic,suv,automatic,electric,0.0,white,black,5,5,awd,1,hà nội,6.61472560020376
+ford,ranger,xls 2.2l 4x2 mt,used,200000.0,imported,bán tải / pickup,số tay,diesel,2.2,beige,multicolor,5,4,rfd,11,hà nội,5.62040086571715
+daewoo,gentra,sx 1.5 mt,used,0.0,domestic,sedan,số tay,gasoline,1.5,silver,multicolor,5,4,fwd,15,đồng nai,4.3694478524670215
+mazda,3,s 1.6 at,used,0.0,domestic,sedan,automatic,gasoline,1.6,yellow,black,5,4,fwd,13,ninh bình,5.545177444479562
+bmw,4 series,430i convertible m sport,used,10000.0,imported,convertible/cabriolet,automatic,gasoline,2.0,white,brown,4,2,rfd,5,hà nội,7.687080155783135
+vinfast,vf8,plus awd,new,0.0,domestic,suv,automatic,electric,0.0,black,brown,5,5,awd,0,hà nội,6.842683282238422
+vinfast,vf2,eco,new,0.0,domestic,hatchback,automatic,electric,0.0,white,black,4,3,rfd,0,hà nội,5.017279836814924
+hyundai,santafe,2.2l,used,79500.0,domestic,suv,automatic,diesel,2.2,black,black,7,5,fwd,5,hồ chí minh,6.669498089857879
+porsche,718,cayman t 2.0 at,used,6888.0,imported,coupe,automatic,gasoline,2.0,white,black,2,2,rfd,3,hồ chí minh,8.268731832117737
+hyundai,creta,tiêu chuẩn 1.5 at,used,50000.0,imported,suv,automatic,gasoline,1.5,red,black,5,5,fwd,4,hà nội,6.144185634125646
+vinfast,vf8,eco awd,used,52000.0,domestic,suv,automatic,electric,0.0,black,black,5,5,awd,3,phú thọ,6.431331081933479
+porsche,macan,2.0,used,45000.0,imported,suv,automatic,gasoline,2.0,gray,red,5,5,awd,3,hồ chí minh,7.88344635413774
+vinfast,vf8,plus,new,0.0,domestic,suv,automatic,electric,0.0,white,black,5,5,fwd,0,hà nội,6.658011045870748
+toyota,innova,2.0e,used,10000.0,domestic,crossover,số tay,gasoline,2.0,silver,brown,8,5,rfd,9,hà nội,5.655991810819852
+toyota,corolla cross,1.8v,used,6000.0,imported,suv,automatic,gasoline,1.8,white,red,5,5,fwd,2,đắk lắk,6.647688373563329
+mercedes benz,e class,e200,used,98000.0,domestic,sedan,automatic,gasoline,2.0,black,black,5,4,rfd,12,hồ chí minh,6.042632833682381
+mitsubishi,destinator,premium,new,0.0,imported,suv,automatic,gasoline,1.5,red,black,7,5,fwd,0,hà nội,6.523562306149512
+toyota,hilux,pro 2.8l 4x2 at,new,0.0,imported,bán tải / pickup,automatic,diesel,2.8,white,black,5,4,rfd,0,đồng nai,6.516193076042964
+ford,ranger,raptor 3.0l 4x4 at,new,0.0,imported,bán tải / pickup,automatic,gasoline,3.0,white,black,5,4,4wd,0,hồ chí minh,7.195937226475569
+mitsubishi,pajero sport,3.0g 4x4 at premium,used,19000.0,imported,suv,automatic,gasoline,3.0,black,black,7,5,4wd,2,hà nội,6.927557906278317
+toyota,avanza,premio 1.5 at,new,0.0,domestic,suv,automatic,gasoline,1.5,silver,black,7,5,fwd,0,hồ chí minh,6.2324480165505225
+ford,ranger,wildtrak 2.0l 4x4 at,used,83000.0,imported,bán tải / pickup,automatic,diesel,2.0,copper,black,5,4,4wd,7,hà nội,6.186208623900494
+mitsubishi,xpander,1.5 at,new,0.0,domestic,suv,automatic,gasoline,1.5,white,black,7,5,fwd,0,hồ chí minh,6.175867270105761
+lexus,rx,350,used,130000.0,imported,suv,automatic,gasoline,3.5,white,black,5,5,awd,11,hà nội,7.400009517162692
+hyundai,santafe,tiêu chuẩn 2.2l,used,80000.0,domestic,suv,automatic,diesel,2.2,white,brown,7,5,fwd,3,hà nội,6.769641976852503
+kia,cerato,2.0 at,used,110000.0,domestic,sedan,automatic,gasoline,2.0,blue,multicolor,5,4,fwd,8,bắc ninh,5.860786223465865
+toyota,yaris cross,1.5 d-cvt,new,0.0,imported,suv,automatic,gasoline,1.5,orange,black,5,5,fwd,0,hà nội,6.410174881966167
+vinfast,vf5,plus,new,0.0,domestic,suv,automatic,electric,0.0,red,black,5,5,fwd,0,hà nội,6.093569770045136
+hyundai,accent,1.4 at,used,46000.0,domestic,sedan,automatic,gasoline,1.4,red,multicolor,5,4,fwd,4,gia lai,5.955837369464831
+mercedes benz,s class,s450 4matic luxury,new,0.0,imported,sedan,automatic,gasoline,3.0,red,black,5,4,awd,3,nghệ an,8.294049640102028
+mercedes benz,glc,200,used,70000.0,domestic,suv,automatic,gasoline,2.0,red,cream,5,5,rfd,6,hà nội,6.907755278982137
+toyota,yaris cross,1.5 d-cvt,new,0.0,imported,suv,automatic,gasoline,1.5,blue,silver_gray,5,5,fwd,0,vĩnh phúc,6.411818267709897
+byd,atto 2,at,new,0.0,imported,suv,automatic,electric,0.0,blue,white,5,5,fwd,0,hà nội,6.507277712385012
+ford,mustang,mach-e premium awd,used,5200.0,imported,suv,automatic,electric,0.0,red,black,5,5,awd,1,hồ chí minh,7.234177179749849
+toyota,land cruiser,3.5 v6,used,40000.0,imported,suv,automatic,gasoline,3.4,black,cream,7,5,awd,2,hà nội,8.517193191416238
+hyundai,tucson,2.0 at crdi đặc biệt,used,40000.0,domestic,crossover,automatic,diesel,2.0,black,black,5,5,fwd,3,hà nội,6.684611727667927
+bmw,7 series,735i m sport,used,8000.0,imported,sedan,automatic,hybrid,3.0,white,red,5,4,rfd,2,hồ chí minh,8.237479288613633
+vinfast,vf8,eco awd,used,40000.0,domestic,suv,automatic,electric,0.0,red,black,5,5,awd,3,hà nội,6.398594934535208
+toyota,fortuner,2.4l 4x2 at,used,39000.0,domestic,suv,automatic,diesel,2.4,black,black,7,5,rfd,1,hà nội,6.85751406254539
+porsche,cayenne,3.0 v6,used,7000.0,imported,suv,automatic,gasoline,3.0,gray,red,5,5,awd,3,hồ chí minh,8.513185170018698
+mercedes benz,c class,c300 amg,used,28000.0,domestic,sedan,automatic,gasoline,2.0,black,brown,5,4,rfd,5,hà nội,7.003065458786462
+vinfast,vf mpv 7,at,used,0.0,domestic,van/minivan,automatic,electric,0.0,red,black,7,5,fwd,0,hà nội,6.398594934535208
+vinfast,lux a 2.0,tiêu chuẩn,used,50000.0,domestic,sedan,automatic,gasoline,2.0,black,brown,5,4,rfd,4,hà nội,6.214608098422191
+ford,everest,titanium 2.0l 4x4 at,used,65000.0,imported,suv,automatic,diesel,2.0,white,black,7,5,4wd,7,hà nội,6.61472560020376
+bmw,5 series,535i gt,used,120000.0,imported,sedan,automatic,gasoline,3.0,brown,cream,5,4,rfd,16,hồ chí minh,6.152732694704104
+hyundai,santafe,slx,used,80000.0,imported,suv,automatic,diesel,2.0,black,silver_gray,7,5,fwd,15,hà nội,5.831882477283517
+hyundai,sonata,2.0 at,used,86000.0,imported,sedan,automatic,gasoline,2.0,black,brown,5,4,fwd,11,hà nội,5.883322388488279
+lexus,lx,600 vip,new,0.0,imported,suv,automatic,gasoline,3.4,white,brown,4,5,awd,0,hà nội,9.179984251961283
+vinfast,limo green,at,new,0.0,domestic,suv,automatic,electric,0.0,white,silver,7,5,fwd,0,hà nội,6.3473892096560105
+mazda,3,1.5l luxury,used,7000.0,domestic,sedan,automatic,gasoline,1.5,white,black,5,4,fwd,0,hà nội,6.423246963533519
+toyota,veloz,cross top 1.5 cvt,new,0.0,domestic,suv,automatic,gasoline,1.5,black,black,7,5,fwd,0,hồ chí minh,6.329720905522696
+mercedes benz,s class,s300l,used,170000.0,imported,sedan,automatic,gasoline,3.0,black,black,5,4,rfd,17,hà nội,5.8888779583328805
+toyota,vios,e cvt,used,0.0,domestic,sedan,automatic,gasoline,1.5,red,black,5,4,fwd,2,hồ chí minh,6.042632833682381
+vinfast,vf8,plus awd,used,19000.0,domestic,suv,automatic,electric,0.0,white,brown,5,5,awd,1,hà nội,6.716594773520978
+vinfast,vf9,eco,new,0.0,domestic,suv,automatic,electric,0.0,black,brown,7,5,awd,0,hà nội,7.074116816197362
+ford,ranger,wildtrak 2.0l 4x4 at,new,0.0,domestic,bán tải / pickup,automatic,diesel,2.0,yellow,black,5,4,4wd,0,bắc ninh,6.894670039433482
+ford,territory,titanium x 1.5 at,used,6000.0,domestic,suv,automatic,gasoline,1.5,black,black,5,5,fwd,0,hà nội,6.70808408385307
+mercedes benz,c class,c300 amg,used,35000.0,imported,sedan,automatic,gasoline,2.0,white,brown,5,4,rfd,4,hà nội,7.266128779556451
+mercedes benz,gl,500 4matic,used,0.0,imported,suv,automatic,gasoline,4.7,gray,cream,7,5,awd,12,hà nội,6.684611727667927
+mazda,cx3,1.5 at,used,24774.0,imported,crossover,automatic,gasoline,1.5,red,black,5,5,fwd,1,đắk lắk,6.154858094016418
+kia,soul,2.0 at,used,100000.0,imported,suv,automatic,gasoline,2.0,brown,black,5,5,fwd,12,hà nội,5.8664680569332965
+vinfast,vf8,eco,new,0.0,domestic,suv,automatic,electric,0.0,blue,silver_gray,5,5,fwd,0,hà nội,6.728628613084702
+toyota,fortuner,2.7v 4x2 at,used,155000.0,imported,suv,automatic,gasoline,2.7,brown,black,7,5,rfd,7,hồ chí minh,6.447305862541213
+bmw,x3,xdrive20i m sport,new,0.0,domestic,suv,automatic,hybrid,2.0,red,brown,5,5,awd,0,hồ chí minh,7.783224016336037
+ford,everest,titanium 2.0l 4x2 at,used,80000.0,imported,suv,automatic,diesel,2.0,black,black,7,5,rfd,7,hà nội,6.628041376179533
+ford,ranger,xls 2.0l 4x2 at,new,0.0,domestic,bán tải / pickup,automatic,diesel,2.0,black,gray,5,4,rfd,0,hà nội,6.439350371100098
+ford,ranger,xls 2.0l 4x2 at,used,50000.0,domestic,bán tải / pickup,automatic,diesel,2.0,white,black,5,4,rfd,2,hà nội,6.3818160174060985
+mini,cooper,s 5 door,used,37000.0,imported,hatchback,automatic,gasoline,2.0,blue,multicolor,5,5,fwd,3,hà nội,7.200424892944957
+byd,m6,standard,new,0.0,imported,van/minivan,automatic,electric,0.0,white,brown,7,5,fwd,0,hà nội,6.616065185132817
+mercedes benz,c class,c200 avantgarde plus,used,14300.0,domestic,sedan,automatic,gasoline,1.5,black,brown,5,4,rfd,3,hà nội,7.170119543449628
+mazda,cx5,signature premium 2.5 at 2wd,used,56000.0,domestic,suv,automatic,gasoline,2.5,white,black,5,5,fwd,5,hà nội,6.492239835020471
+mercedes benz,glc,300 4matic,used,52000.0,domestic,suv,automatic,gasoline,2.0,red,cream,5,5,awd,8,thái nguyên,6.82001636467413
+vinfast,vf3,eco,used,0.0,domestic,hatchback,automatic,electric,0.0,pink,multicolor,4,3,rfd,0,hà nội,5.552959584921617
+vinfast,limo green,at,new,0.0,domestic,suv,automatic,electric,0.0,white,black,7,5,fwd,0,hà nội,6.439350371100098
+lexus,lx,570,used,256000.0,imported,suv,automatic,gasoline,5.7,black,gray,7,5,awd,18,hà nội,7.154615356913663
+mitsubishi,attrage,1.2 cvt,used,90000.0,imported,sedan,automatic,gasoline,1.2,white,black,5,4,fwd,8,hà nội,5.420534999272286
+ford,everest,titanium plus 2.0l 4x4 at,used,38490.0,imported,suv,automatic,diesel,2.0,white,black,7,5,4wd,4,đắk lắk,7.017506142941256
+mercedes benz,gls,480 4matic maybach,used,19000.0,imported,suv,automatic,gasoline,3.0,white,brown,4,5,awd,4,hồ chí minh,8.759197750371365
+ford,ranger,xls 2.2l 4x2 at,used,63000.0,imported,bán tải / pickup,automatic,diesel,2.2,white,black,5,4,rfd,7,hà nội,6.131226489483141
+volvo,xc40,ultra b5 awd,new,0.0,imported,suv,automatic,gasoline,2.0,white,black,5,5,awd,1,hà nội,7.507141079727608
+bmw,3 series,330i m sport,used,35000.0,domestic,sedan,automatic,gasoline,2.0,blue,black,5,4,rfd,3,hải phòng,7.237059026124737
+honda,crv,l,used,60000.0,domestic,suv,automatic,gasoline,1.5,white,black,7,5,fwd,5,hà nội,6.673297967767654
+honda,crv,l,used,69000.0,domestic,suv,automatic,gasoline,1.5,gray,black,7,5,fwd,4,bình dương,6.580639137284949
+hyundai,tucson,2.0 at crdi,used,90000.0,domestic,crossover,automatic,diesel,2.0,white,cream,5,5,fwd,7,nam định,6.293419278846481
+kia,morning,gt-line,used,60000.0,domestic,hatchback,automatic,gasoline,1.25,white,black,5,5,fwd,4,bắc ninh,5.786897381366708
+honda,crv,l,used,75000.0,domestic,suv,automatic,gasoline,1.5,red,black,7,5,fwd,6,hà nội,6.587550014824796
+toyota,hilux,pro 2.8l 4x2 at,new,0.0,imported,bán tải / pickup,automatic,diesel,2.8,white,black,5,4,rfd,0,hà nội,6.517671272912275
+honda,city,rs 1.5 at,used,58000.0,domestic,sedan,automatic,gasoline,1.5,blue,black,5,4,fwd,4,bình dương,6.0844994130751715
+vinfast,limo green,at,used,15000.0,domestic,suv,automatic,electric,0.0,silver,black,7,5,fwd,1,hà nội,6.361302477572996
+hyundai,custin,đặc biệt 1.5t,new,0.0,domestic,van/minivan,automatic,gasoline,1.5,white,black,7,5,fwd,0,cần thơ,6.79794041297493
+mitsubishi,outlander,2.0 cvt premium,used,78000.0,domestic,suv,automatic,gasoline,2.0,red,gray,7,5,fwd,6,lâm đồng,6.309918278226516
+landrover,range rover,autobiography 5.0 scv8,used,100000.0,imported,suv,automatic,gasoline,5.0,black,brown,4,5,awd,13,hà nội,7.522400231387125
+hyundai,santafe,calligraphy 2.5l turbo htrac,used,30000.0,domestic,suv,automatic,gasoline,2.5,white,gray,6,5,awd,2,hà nội,7.003065458786462
+audi,q5,sline 45 tfsi quattro,used,60000.0,imported,suv,automatic,gasoline,2.0,white,black,5,5,awd,3,hà nội,7.43307534889858
+mitsubishi,xpander,cross 1.5 at,used,0.0,imported,suv,automatic,gasoline,1.5,white,black,7,5,fwd,4,đắk lắk,6.18826412308259
+ford,ranger,raptor 2.0l 4x4 at,used,102000.0,imported,bán tải / pickup,automatic,diesel,2.0,blue,black,5,4,4wd,4,hà nội,6.645090969505644
+mazda,3,luxury,used,0.0,domestic,sedan,automatic,gasoline,1.5,red,black,5,4,fwd,6,hà nội,6.030685260261263
+kia,sedona,platinum g,used,11000.0,domestic,van/minivan,automatic,gasoline,3.3,white,cream,7,5,fwd,8,hồ chí minh,6.3473892096560105
+bmw,x1,sdrive18i,used,57456.0,imported,suv,automatic,gasoline,1.5,white,black,5,5,rfd,5,hà nội,6.792344427470809
+nissan,navara,el 2.5at 2wd,used,100000.0,imported,bán tải / pickup,automatic,diesel,2.5,silver_gray,cream,5,4,rfd,10,nghệ an,5.846438775057725
+honda,crv,g,used,0.0,imported,suv,automatic,gasoline,1.5,black,black,7,5,fwd,7,hải phòng,6.461468176353717
+kia,sportage,signature 2.0g,used,16000.0,domestic,crossover,automatic,gasoline,2.0,white,brown,5,5,fwd,2,hà nội,6.740519359606223
+lexus,is,250,used,0.0,imported,sedan,automatic,gasoline,2.5,white,cream,5,4,rfd,16,hồ chí minh,6.78105762593618
+toyota,fortuner,2.5g,used,0.0,domestic,suv,số tay,diesel,2.5,gray,multicolor,7,5,rfd,13,cần thơ,5.993961427306569
+lexus,lx,600 urban,used,0.0,imported,suv,automatic,gasoline,3.4,black,brown,7,5,awd,0,hà nội,9.058470422638056
+ford,ranger,xls 2.2l 4x2 at,used,15000.0,domestic,bán tải / pickup,automatic,diesel,2.2,gray,black,5,4,rfd,4,hồ chí minh,6.320768294250582
+kia,seltos,premium 1.4 at,used,62000.0,domestic,crossover,automatic,gasoline,1.4,white,cream,5,5,fwd,3,hà nội,6.3473892096560105
+mercedes benz,glk class,250 amg 4matic,used,81500.0,domestic,suv,automatic,gasoline,2.0,blue,brown,5,5,awd,13,hồ chí minh,6.186208623900494
+ford,ranger,xls 2.2l 4x2 mt,used,116000.0,imported,bán tải / pickup,số tay,diesel,2.2,beige,black,5,4,rfd,11,đắk lắk,5.8888779583328805
+toyota,camry,2.0q,used,0.0,imported,sedan,automatic,gasoline,2.0,black,silver_gray,5,4,fwd,4,nam định,6.824373670043086
+toyota,camry,le 2.5,used,160000.0,imported,sedan,automatic,gasoline,2.5,black,cream,5,4,fwd,16,hà nội,6.018593214496234
+mercedes benz,c class,c250 exclusive,used,50000.0,domestic,sedan,automatic,gasoline,2.0,blue,black,5,4,rfd,9,hà nội,6.364750756851911
+landrover,range rover velar,r-dynamic se 2.0,used,30000.0,imported,suv,automatic,gasoline,2.0,black,black,5,5,awd,4,hà nội,8.055475141757274
+daewoo,gentra,sx 1.5 mt,used,200000.0,domestic,sedan,số tay,gasoline,1.5,silver,cream,5,4,fwd,17,đà nẵng,4.23410650459726
+toyota,land cruiser,vx.r 3.5 v6 hev,new,0.0,imported,suv,automatic,hybrid,3.4,black,black,7,5,awd,0,hà nội,8.45765547870004
+vinfast,vf8,plus,new,0.0,domestic,suv,automatic,electric,0.0,white,black,5,5,fwd,0,hà nội,6.61472560020376
+honda,crv,l,used,53400.0,domestic,suv,automatic,gasoline,1.5,red,black,7,5,fwd,6,đắk lắk,6.594413459749778
+mazda,3,1.5 at,used,75000.0,domestic,sedan,automatic,gasoline,1.5,red,black,5,4,fwd,8,hà nội,5.91350300563827
+toyota,hilux,2.8l 4x4 at,used,110000.0,imported,bán tải / pickup,automatic,diesel,2.8,white,black,5,4,4wd,5,sơn la,6.673297967767654
+mg,zs,standard 1.5 at 2wd,used,12000.0,imported,crossover,automatic,gasoline,1.5,red,black,5,5,fwd,1,hà nội,5.991464547107982
+mg,g50,1.5 at lux 8s,used,32000.0,imported,van/minivan,automatic,gasoline,1.5,white,black,8,5,fwd,1,hồ chí minh,6.272877006546167
+mitsubishi,triton,glx 2wd at,used,38000.0,imported,bán tải / pickup,automatic,diesel,2.4,silver,multicolor,5,4,rfd,1,hồ chí minh,6.3561076606958915
+toyota,land cruiser,gx 4.5,used,0.0,domestic,suv,số tay,gasoline,4.5,gray,gray,8,5,4wd,20,hồ chí minh,6.329720905522696
+jeep,wrangler,rubicon 2.0 4x4 at,new,0.0,imported,suv,automatic,gasoline,2.0,white,black,5,5,4wd,0,hồ chí minh,8.160518247477505
+mercedes benz,glc,300 4matic,used,64000.0,domestic,suv,automatic,gasoline,2.0,black,black,5,5,awd,4,hồ chí minh,7.299797366758161
+daewoo,gentra,sx 1.5 mt,used,0.0,domestic,sedan,số tay,gasoline,1.5,silver,multicolor,5,4,fwd,18,đắk lắk,4.564348191467836
+hyundai,tucson,2.0 at,used,60000.0,domestic,crossover,automatic,gasoline,2.0,white,cream,5,5,fwd,8,tây ninh,6.293419278846481
+mercedes benz,glc,300 4matic,used,7900.0,domestic,suv,automatic,hybrid,2.0,white,brown,5,5,awd,1,hà nội,7.7406644019172415
+mg,zs,standard 1.5 at 2wd,used,48500.0,imported,crossover,automatic,gasoline,1.5,white,black,5,5,fwd,2,hồ chí minh,5.902633333401366
+mercedes benz,s class,s450l luxury,used,80000.0,domestic,sedan,automatic,gasoline,3.0,black,brown,5,4,rfd,7,hà nội,7.495541943884256
+lexus,rx,350 awd,used,120000.0,imported,suv,automatic,gasoline,3.5,white,black,5,5,awd,11,hà nội,7.402451520818244
+toyota,vios,e 1.5 mt,new,0.0,domestic,sedan,số tay,gasoline,1.5,white,black,5,4,fwd,0,hồ chí minh,6.023447592961033
+mercedes benz,c class,c200 avantgarde plus,used,14000.0,domestic,sedan,automatic,gasoline,1.5,black,brown,5,4,rfd,3,hà nội,7.24422751560335
+infiniti,qx80,80 5.6 awd,used,100000.0,imported,suv,automatic,gasoline,5.6,purple,cream,7,5,awd,11,hồ chí minh,7.24422751560335
+toyota,yaris cross,1.5 d-cvt,used,34200.0,imported,suv,automatic,gasoline,1.5,white,black,5,5,fwd,2,bắc giang,6.363028103540465
+mitsubishi,xpander,1.5 at,used,76000.0,imported,suv,automatic,gasoline,1.5,silver,cream,7,5,fwd,7,bình dương,5.8289456176102075
+kia,carnival,luxury 2.2d,used,170000.0,domestic,van/minivan,automatic,diesel,2.2,black,yellow,8,5,fwd,4,hà nội,6.621405651764134
+subaru,forester,2.0i-s,used,56500.0,imported,suv,automatic,gasoline,2.0,blue,black,5,5,awd,7,hồ chí minh,6.373319789577012
+kia,sedona,3.3l gath,used,0.0,domestic,van/minivan,automatic,gasoline,3.3,white,cream,7,5,fwd,10,trà vinh,6.066108090103747
+mg,zs,standard 1.5 at 2wd,used,30000.0,imported,crossover,automatic,gasoline,1.5,white,black,5,5,fwd,2,hà nội,5.902633333401366
+hyundai,accent,1.4 at đặc biệt,used,41000.0,domestic,sedan,automatic,gasoline,1.4,beige,cream,5,4,fwd,4,hà nội,5.981414211254481
+mitsubishi,xforce,glx,new,0.0,imported,suv,automatic,gasoline,1.5,red,black,5,5,fwd,0,hà nội,6.255750041753367
+volvo,xc60,ultra b6 awd,used,15000.0,imported,suv,automatic,gasoline,2.0,yellow,brown,5,5,awd,1,hà nội,7.576097340623111
+ford,everest,titanium 2.0l 4x2 at,used,45000.0,imported,suv,automatic,diesel,2.0,black,black,7,5,rfd,2,quảng ninh,7.030857476116121
+toyota,corolla altis,1.8g at,used,100000.0,domestic,sedan,automatic,gasoline,1.8,silver_gray,cream,5,4,fwd,16,hà nội,5.655991810819852
+mercedes benz,e class,e180,used,38.0,domestic,sedan,automatic,gasoline,1.5,black,brown,5,4,rfd,3,hà nội,7.419979923661835
+mazda,3,1.5l deluxe,used,0.0,domestic,sedan,automatic,gasoline,1.5,red,multicolor,5,4,fwd,5,đắk lắk,6.0844994130751715
+bmw,3 series,330i m sport,used,31000.0,domestic,sedan,automatic,gasoline,2.0,black,black,5,4,rfd,3,hồ chí minh,7.215239978730097
+lexus,lx,600 urban,new,0.0,imported,suv,automatic,gasoline,3.4,black,brown,7,5,awd,0,hồ chí minh,9.058470422638056
+hyundai,solati,2.5 mt,used,20000.0,domestic,van/minivan,số tay,diesel,2.5,silver,blue,16,4,rfd,0,thái bình,6.84587987526405
+mitsubishi,xforce,ultimate,used,19000.0,imported,suv,automatic,gasoline,1.5,white,black,5,5,fwd,1,đà nẵng,6.380122536899765
+mazda,cx5,premium exclusive 2.0 at,used,30000.0,domestic,suv,automatic,gasoline,2.0,blue,brown,5,5,fwd,3,hà nội,6.608000625296087
+ford,ranger,wildtrak 3.2l 4x4 at,used,129360.0,imported,bán tải / pickup,automatic,diesel,3.2,orange,black,5,4,4wd,11,hà nội,5.8888779583328805
+ford,territory,trend 1.5 at,new,0.0,domestic,suv,automatic,gasoline,1.5,black,black,5,5,fwd,0,hồ chí minh,6.492239835020471
+mercedes benz,e class,e300 amg,used,60000.0,domestic,sedan,automatic,gasoline,2.0,red,black,5,4,rfd,6,hồ chí minh,7.038783541388542
+toyota,innova,venturer 2.0 at,used,40711.0,domestic,crossover,automatic,gasoline,2.0,white,brown,8,5,rfd,4,hồ chí minh,6.493753839851686
+mercedes benz,c class,c200,used,80000.0,domestic,sedan,automatic,gasoline,2.0,white,cream,5,4,rfd,9,hà nội,6.274762021241939
+mitsubishi,xforce,glx,new,0.0,imported,suv,automatic,gasoline,1.5,white,black,5,5,fwd,0,hồ chí minh,6.278521424165844
+toyota,sienna,limited 3.5,used,124470.0,imported,van/minivan,automatic,gasoline,3.5,yellow,brown,7,5,fwd,11,hồ chí minh,7.170119543449628
+vinfast,vf8,plus,new,0.0,domestic,suv,automatic,electric,0.0,red,black,5,5,fwd,0,hồ chí minh,6.663132695990803
+toyota,vios,g 1.5 cvt,used,18000.0,domestic,sedan,automatic,gasoline,1.5,yellow,black,5,4,fwd,2,bắc giang,6.159095388491933
+kia,sorento,signature 2.5g at awd,used,13000.0,domestic,suv,automatic,gasoline,2.5,white,cream,7,5,awd,1,thái bình,7.090076835776092
+toyota,corolla cross,1.8v,used,42000.0,imported,suv,automatic,gasoline,1.8,red,brown,5,5,fwd,3,hải dương,6.522092798170152
+vinfast,vf9,plus 6s,used,41000.0,domestic,suv,automatic,electric,0.0,gray,silver_gray,6,5,awd,1,hà nội,7.003065458786462
+mini,countryman,s all4,new,0.0,imported,suv,automatic,gasoline,2.0,blue,other,5,5,awd,0,hà nội,7.700747794511798
+toyota,vios,e 1.5 mt,used,50000.0,domestic,sedan,số tay,gasoline,1.5,beige,black,5,4,fwd,4,hà nội,5.771441123130016
+kia,k3,deluxe 1.6 mt,used,35000.0,domestic,sedan,số tay,gasoline,1.6,black,black,5,4,fwd,4,đà nẵng,5.955837369464831
+toyota,innova,2.0v,used,80000.0,domestic,crossover,automatic,gasoline,2.0,silver,cream,7,5,rfd,14,bình dương,5.583496308781699
+mazda,3,1.5 at,used,120000.0,domestic,sedan,automatic,gasoline,1.5,white,black,5,4,fwd,10,bình dương,5.817111159963204
+mazda,6,premium 2.0 at,used,67000.0,domestic,sedan,automatic,gasoline,2.0,white,black,5,4,fwd,7,hồ chí minh,5.940171252720432
+mitsubishi,outlander,2.4 cvt premium,used,57000.0,domestic,suv,automatic,gasoline,2.4,red,black,7,5,4wd,8,an giang,6.3473892096560105
+toyota,veloz,cross top 1.5 cvt,used,70000.0,imported,suv,automatic,gasoline,1.5,red,black,7,5,fwd,4,hồ chí minh,6.16541785423142
+mazda,bt50,luxury 1.9l 4x2 at,used,68000.0,imported,bán tải / pickup,automatic,diesel,1.9,white,multicolor,5,4,rfd,5,hà nội,6.144185634125646
+vinfast,vf7,plus awd,used,29000.0,domestic,suv,automatic,electric,0.0,white,black,5,5,awd,1,đà nẵng,6.530877627725885
+jeep,wrangler,rubicon 2.0 4x4 at,new,0.0,imported,suv,automatic,gasoline,2.0,gray,black,5,5,4wd,0,hồ chí minh,8.160518247477505
+hyundai,accent,1.4 ath,used,120000.0,domestic,sedan,automatic,gasoline,1.4,red,cream,5,4,fwd,8,hà nội,5.755742213586912
+vinfast,vf9,eco,new,0.0,domestic,suv,automatic,electric,0.0,white,black,7,5,awd,0,hồ chí minh,7.126087273299125
+vinfast,vf3,plus,used,26000.0,domestic,hatchback,automatic,electric,0.0,yellow,multicolor,4,3,rfd,1,hà nội,5.43372200355424
+kia,carnival,signature 2.2d,used,28000.0,domestic,van/minivan,automatic,diesel,2.2,white,cream,7,5,fwd,2,quảng ninh,7.186144304522325
+mazda,3,1.5l sport luxury,used,35000.0,domestic,hatchback,automatic,gasoline,1.5,black,black,5,5,fwd,6,hồ chí minh,6.186208623900494
+toyota,camry,2.5q,used,70000.0,imported,sedan,automatic,gasoline,2.5,black,cream,5,4,fwd,4,hà nội,6.966967138613983
+mitsubishi,triton,athlete 4x2 at,used,78000.0,imported,bán tải / pickup,automatic,diesel,2.4,black,orange,5,4,rfd,4,hà nội,6.311734809152915
+toyota,fortuner,2.7v 4x2 at,used,50000.0,imported,suv,automatic,gasoline,2.7,white,brown,7,5,rfd,7,hà nội,6.566672429803241
+toyota,prado,lc250 2.4l,used,25000.0,imported,suv,automatic,gasoline,2.4,black,black,7,5,4wd,1,hà nội,8.082093278178382
+mercedes benz,glc,200,used,80000.0,domestic,suv,automatic,gasoline,2.0,brown,cream,5,5,rfd,6,hà nội,6.957497370876951
+vinfast,limo green,at,used,500.0,domestic,suv,automatic,electric,0.0,silver,black,7,5,fwd,1,hà nội,6.29156913955832
+lexus,rx,350 luxury,used,36000.0,imported,suv,automatic,gasoline,2.4,white,brown,5,5,awd,3,hà nội,8.143226750367445
+mazda,2,1.5 at,used,48000.0,imported,sedan,automatic,gasoline,1.5,gray,black,5,4,fwd,4,bình phước,5.786897381366708
+lexus,lm,350,used,50000.0,imported,van/minivan,automatic,gasoline,3.5,white,cream,4,5,fwd,5,hà nội,8.366370301681654
+hyundai,santafe,2.0l,used,0.0,imported,suv,automatic,diesel,2.0,silver,black,7,5,fwd,17,bình định,5.583496308781699
+hyundai,getz,1.1 mt,used,180000.0,imported,hatchback,số tay,gasoline,1.1,blue,black,5,5,fwd,16,hưng yên,4.663439094112067
+toyota,camry,2.4g,used,0.0,domestic,sedan,automatic,gasoline,2.4,black,other,5,4,fwd,18,hồ chí minh,5.598421958998375
+mazda,cx5,2.0 at,used,108989.0,domestic,suv,automatic,gasoline,2.0,blue,black,5,5,fwd,8,hà nội,6.194405391104672
+toyota,hilux,trailhunter 2.8l 4x4 at,used,5157.0,imported,bán tải / pickup,automatic,diesel,2.8,white,black,5,4,4wd,0,đắk lắk,6.873163834212518
+bmw,x1,sdrive18i,used,60000.0,imported,suv,automatic,gasoline,1.5,blue,black,5,5,rfd,8,hồ chí minh,6.447305862541213
+mercedes benz,s class,s450 4matic,used,34000.0,imported,sedan,automatic,gasoline,3.0,black,cream,5,4,awd,4,hà nội,8.070906088787819
+volkswagen,new beetle,2.5 at,used,106000.0,imported,convertible/cabriolet,automatic,gasoline,2.5,blue,cream,4,2,fwd,20,hồ chí minh,6.040254711277414
+hyundai,i10,1.2 at,used,43000.0,domestic,hatchback,automatic,gasoline,1.2,white,black,5,5,fwd,3,hà nội,5.87493073085203
+toyota,land cruiser,fj 2.7l at 4wd,new,0.0,imported,suv,automatic,gasoline,2.7,black,black,5,5,4wd,0,hồ chí minh,7.063903961472068
+vinfast,vf8,eco awd,used,60000.0,domestic,suv,automatic,electric,0.0,black,black,5,5,awd,3,hà nội,6.398594934535208
+lexus,rx,350h luxury,new,0.0,imported,suv,automatic,hybrid,2.5,white,brown,5,5,awd,0,hà nội,8.328692583545568
+porsche,macan,s,used,61000.0,imported,suv,automatic,gasoline,3.0,yellow,cream,5,5,awd,7,hồ chí minh,7.539027055823995
+hyundai,accent,1.4 mt base,used,0.0,domestic,sedan,số tay,gasoline,1.4,silver,multicolor,5,4,fwd,6,bình dương,5.459585514144159
+vinfast,vf3,plus,used,34000.0,domestic,hatchback,automatic,electric,0.0,blue,multicolor,4,3,rfd,1,phú thọ,5.429345628954441
+lexus,lx,570,used,125000.0,imported,suv,automatic,gasoline,5.7,black,cream,7,5,awd,12,hồ chí minh,7.816416983691801
+mercedes benz,c class,c200 avantgarde,new,0.0,domestic,sedan,automatic,gasoline,1.5,black,black,5,4,rfd,1,cần thơ,7.244941546337007
+mercedes benz,c class,c200,used,60000.0,domestic,sedan,automatic,gasoline,2.0,white,black,5,4,rfd,10,hà nội,6.1224928095143865
+bmw,7 series,735i pure excellence,used,40000.0,imported,sedan,automatic,hybrid,3.0,black,cream,5,4,rfd,3,hà nội,8.240385115516334
+toyota,innova,2.0e,used,95638.0,domestic,crossover,số tay,gasoline,2.0,silver_gray,brown,8,5,rfd,9,hà nội,5.817111159963204
+lexus,es,250,used,23000.0,imported,sedan,automatic,gasoline,2.5,white,brown,5,4,fwd,3,hà nội,7.67368812926773
+ford,ranger,stormtrak 2.0l 4x4 at,used,24000.0,imported,bán tải / pickup,automatic,diesel,2.0,white,black,5,4,4wd,1,hồ chí minh,6.862757913051401
+audi,a5,sline 2.0 tfsi,new,0.0,imported,sedan,automatic,gasoline,2.0,white,black,5,4,fwd,1,hồ chí minh,7.6255950721324535
+vinfast,vf mpv 7,at,new,0.0,domestic,van/minivan,automatic,electric,0.0,white,black,7,5,fwd,0,thanh hóa,6.523562306149512
+hyundai,i10,grand 1.2 at,used,60000.0,domestic,hatchback,automatic,gasoline,1.2,orange,multicolor,5,5,fwd,8,đắk lắk,5.598421958998375
+mercedes benz,glc,300 4matic,used,44000.0,domestic,suv,automatic,gasoline,2.0,black,brown,5,5,awd,3,hồ chí minh,7.3777589082278725
+toyota,land cruiser,3.5 v6,used,100000.0,imported,suv,automatic,gasoline,3.4,white,cream,7,5,awd,5,hà nội,8.25608813381491
+toyota,innova,2.0e,used,171000.0,domestic,crossover,số tay,gasoline,2.0,silver_gray,brown,8,5,rfd,7,hà nội,5.840641657373398
+mercedes benz,s class,s450 4matic maybach,new,0.0,imported,sedan,automatic,gasoline,3.0,black,brown,4,4,awd,0,hồ chí minh,8.837681215593197
+honda,crv,l awd,used,7000.0,domestic,suv,automatic,gasoline,1.5,blue,multicolor,7,5,awd,2,hà nội,7.063903961472068
+bmw,7 series,740i pure excellence,used,4500.0,imported,sedan,automatic,hybrid,3.0,black,brown,5,4,rfd,3,hà nội,8.366602832783736
+toyota,corolla cross,1.8v,used,32500.0,imported,suv,automatic,gasoline,1.8,red,brown,5,5,fwd,4,hồ chí minh,6.440946540632921
+kia,carnival,signature 2.2d,used,50000.0,domestic,van/minivan,automatic,diesel,2.2,black,brown,7,5,fwd,3,hồ chí minh,6.957497370876951
+toyota,vios,e cvt,used,57000.0,domestic,sedan,automatic,gasoline,1.5,beige,black,5,4,fwd,3,bình dương,5.902633333401366
+ford,ranger,raptor 3.0l 4x4 at,used,6300.0,imported,bán tải / pickup,automatic,gasoline,3.0,orange,black,5,4,4wd,0,đắk lắk,7.170888478512505
+kia,rondo,gath,used,0.0,domestic,suv,automatic,gasoline,2.0,white,multicolor,7,5,fwd,10,lâm đồng,5.703782474656201
+vinfast,vf mpv 7,at,new,0.0,domestic,van/minivan,automatic,electric,0.0,black,black,7,5,fwd,0,hồ chí minh,6.522092798170152
+ford,transit,tiêu chuẩn,used,89000.0,domestic,van/minivan,số tay,diesel,2.2,silver,gray,16,4,rfd,3,hồ chí minh,6.329720905522696
+toyota,camry,2.5hv,used,86000.0,imported,sedan,automatic,hybrid,2.5,black,black,5,4,fwd,4,hồ chí minh,6.984716320118266
+kia,sonet,luxury 1.5 at,used,59000.0,domestic,crossover,automatic,gasoline,1.5,red,black,5,5,fwd,3,gia lai,6.144185634125646
+mercedes benz,glc,300 4matic,used,26000.0,domestic,suv,automatic,hybrid,2.0,white,black,5,5,awd,2,hà nội,7.596392304064196
+hyundai,accent,1.4 at,used,80000.0,domestic,sedan,automatic,gasoline,1.4,white,multicolor,5,4,fwd,4,bình dương,5.91350300563827
+bmw,4 series,430i convertible m sport,new,0.0,imported,convertible/cabriolet,automatic,gasoline,2.0,blue,brown,4,2,rfd,1,hà nội,8.070906088787819
+mazda,cx5,premium exclusive 2.0 at,new,0.0,domestic,suv,automatic,gasoline,2.0,blue,brown,5,5,fwd,0,thanh hóa,6.684611727667927
+ford,ranger,xls 2.2l 4x2 at,used,0.0,imported,bán tải / pickup,automatic,diesel,2.2,silver_gray,multicolor,5,4,rfd,9,lào cai,5.916202062607435
+kia,sportage,signature 1.6 turbo hev,new,0.0,domestic,crossover,automatic,hybrid,1.6,white,black,5,5,fwd,0,thái nguyên,6.937314081223682
+peugeot,3008,al,used,27000.0,domestic,crossover,automatic,gasoline,1.6,white,black,5,5,fwd,4,hà nội,6.470799503782602
+mercedes benz,s class,s450 4matic maybach,used,60000.0,imported,sedan,automatic,gasoline,3.0,brown,cream,4,4,awd,7,hà nội,8.15478757276852
+toyota,vios,e cvt,new,0.0,domestic,sedan,automatic,gasoline,1.5,red,silver_gray,5,4,fwd,0,hà nội,6.0844994130751715
+mercedes benz,glc,300 4matic,new,0.0,domestic,suv,automatic,hybrid,2.0,white,multicolor,5,5,awd,1,hà nội,7.67368812926773
+ford,ranger,xls 2.2l 4x2 at,used,90000.0,imported,bán tải / pickup,automatic,diesel,2.2,beige,black,5,4,rfd,5,đồng nai,6.144185634125646
+kia,morning,luxury,used,22000.0,domestic,hatchback,automatic,gasoline,1.25,white,cream,5,5,fwd,3,phú thọ,5.846438775057725
+hyundai,grand starex,van 2.5 at,used,160000.0,imported,van/minivan,automatic,diesel,2.5,white,gray,3,5,rfd,12,hà nội,5.929589143389895
+vinfast,vf6,plus,new,0.0,domestic,suv,automatic,electric,0.0,gray,black,5,5,fwd,0,hà nội,6.437751649736401
+honda,crv,2.4 at,used,120000.0,domestic,suv,automatic,gasoline,2.4,silver,black,5,5,fwd,16,hà nội,5.4638318050256105
+vinfast,fadil,1.4 at,used,58000.0,domestic,hatchback,automatic,gasoline,1.4,red,black,5,5,fwd,6,đồng nai,5.5053315359323625
+toyota,corolla altis,1.8v,used,19000.0,imported,sedan,automatic,gasoline,1.8,blue,black,5,4,fwd,4,long an,6.396929655216146
+ford,territory,titanium 1.5 at,new,0.0,domestic,suv,automatic,gasoline,1.5,white,black,5,5,fwd,0,hồ chí minh,6.620073206530356
+mercedes benz,s class,s350,used,0.0,imported,sedan,automatic,gasoline,3.5,black,brown,5,4,rfd,18,hà nội,5.968707559985366
+lexus,nx,300,used,77042.0,imported,suv,automatic,gasoline,2.0,white,red,5,5,awd,7,hà nội,7.365812837209472
+toyota,camry,2.4g,used,116000.0,domestic,sedan,automatic,gasoline,2.4,black,cream,5,4,fwd,14,hồ chí minh,5.817111159963204
+ford,ranger,xls 2.0l 4x2 at,used,0.0,domestic,bán tải / pickup,automatic,diesel,2.0,white,multicolor,5,4,rfd,2,hồ chí minh,6.415096959171596
+honda,hrv,rs,used,68000.0,imported,crossover,automatic,gasoline,1.5,white,black,5,5,fwd,4,hà nội,6.505784060128229
+mazda,cx5,luxury 2.0 at,used,14000.0,domestic,suv,automatic,gasoline,2.0,white,black,5,5,fwd,1,hà nội,6.587550014824796
+mercedes benz,g class,g63 amg,used,140000.0,imported,suv,automatic,gasoline,5.5,gray,multicolor,5,5,awd,12,hà nội,8.289288323000317
+toyota,land cruiser,vx 4.6 v8,used,90000.0,imported,suv,automatic,gasoline,4.6,black,cream,8,5,awd,10,hà nội,8.003028666384733
+isuzu,qkr,qlr77fe5 thùng bạt,used,3000.0,domestic,truck,số tay,diesel,3.0,blue,silver_gray,3,2,rfd,1,bắc ninh,5.755742213586912
+suzuki,swift,glx 1.2 at,used,80000.0,imported,hatchback,automatic,gasoline,1.2,white,black,5,5,fwd,7,hà nội,5.87493073085203
+ford,ranger,wildtrak 2.0l 4x4 at,used,120000.0,imported,bán tải / pickup,automatic,diesel,2.0,white,black,5,4,4wd,7,hà nội,6.26530121273771
+toyota,camry,2.5 hev top,new,0.0,imported,sedan,automatic,hybrid,2.5,black,black,5,4,fwd,0,khánh hòa,7.334981878871814
+mercedes benz,glc,200 4matic,used,15.0,domestic,suv,automatic,hybrid,2.0,white,brown,5,5,awd,1,hải phòng,7.628517626575055
+ford,everest,titanium plus 2.0l 4x4 at,used,28000.0,imported,suv,automatic,diesel,2.0,gray,brown,7,5,4wd,3,bình định,6.957497370876951
+kia,sorento,luxury 2.2 at,used,60000.0,domestic,suv,automatic,diesel,2.2,black,gray,7,5,fwd,6,hà nội,6.501289670540389
+vinfast,vf3,eco,new,0.0,domestic,hatchback,automatic,electric,0.0,white,black,4,3,rfd,0,hải phòng,5.572154032177765
+peugeot,2008,gt line 1.2 at,used,57000.0,domestic,crossover,automatic,gasoline,1.2,black,black,5,5,fwd,4,hồ chí minh,6.152732694704104
+landrover,range rover,vogue 4.4 sdv8,used,88000.0,imported,suv,automatic,diesel,4.4,silver_gray,black,5,5,awd,11,hà nội,7.645397699428633
+bmw,3 series,320i m sport,used,49000.0,domestic,sedan,automatic,gasoline,2.0,white,black,5,4,rfd,4,hồ chí minh,7.038783541388542
+kia,sedona,2.2 dat luxury,used,130330.0,domestic,van/minivan,automatic,diesel,2.2,blue,cream,7,5,fwd,6,hà nội,6.39024066706535
+honda,crv,l awd,new,0.0,domestic,suv,automatic,gasoline,1.5,red,black,7,5,awd,0,hà nội,7.0909098220799835
+ford,territory,trend 1.5 at,new,0.0,domestic,suv,automatic,gasoline,1.5,white,black,5,5,fwd,0,hà nội,6.476972362889683
+kia,seltos,deluxe 1.4 at,used,90000.0,domestic,crossover,automatic,gasoline,1.4,yellow,black,5,5,fwd,5,lào cai,6.129050210060545
+ford,everest,ambiente 2.2l 4x4 mt,used,0.0,imported,suv,số tay,diesel,2.2,gray,silver_gray,7,5,4wd,8,hà nội,6.075346031088684
+ford,territory,trend 1.5 at,new,0.0,domestic,suv,automatic,gasoline,1.5,white,black,5,5,fwd,0,hà nội,6.492239835020471
+mazda,cx5,luxury 2.0 at,used,30000.0,domestic,suv,automatic,gasoline,2.0,red,black,5,5,fwd,2,hải dương,6.486160788944089
+hyundai,i10,1.2 at,new,0.0,domestic,hatchback,automatic,gasoline,1.2,white,black,5,5,fwd,0,hải phòng,6.013715156042802
+geely,ex2,max,new,0.0,imported,hatchback,automatic,electric,0.0,cream,cream,5,4,rfd,0,hà nội,6.206575926724928
+bmw,3 series,320i m sport,used,48280.0,domestic,sedan,automatic,gasoline,2.0,white,black,5,4,rfd,4,hồ chí minh,7.035268599281097
+vinfast,vf9,eco,new,0.0,domestic,suv,automatic,electric,0.0,black,black,7,5,awd,0,hồ chí minh,7.135687347028144
+mitsubishi,xpander,premium 1.5 at,used,1440.0,imported,suv,automatic,gasoline,1.5,silver,black,7,5,fwd,0,hồ chí minh,6.343880434126331
+toyota,land cruiser,vx 4.6 v8,used,150000.0,imported,suv,automatic,gasoline,4.6,black,black,8,5,awd,11,hà nội,7.544861068658458
+mitsubishi,xpander,1.5 at,used,0.0,imported,suv,automatic,gasoline,1.5,white,cream,7,5,fwd,4,hải phòng,6.037870919922137
+hyundai,santafe,premium 2.2l htrac,used,0.0,domestic,suv,automatic,diesel,2.2,white,brown,7,5,awd,6,hà nội,6.654152520183219
+toyota,yaris cross,1.5 d-cvt,used,8900.0,imported,suv,automatic,gasoline,1.5,orange,black,5,5,fwd,1,vĩnh phúc,6.3818160174060985
+toyota,yaris cross,1.5 d-cvt,used,7600.0,imported,suv,automatic,gasoline,1.5,white,black,5,5,fwd,1,bắc giang,6.406879986069314
+toyota,veloz,cross top 1.5 cvt,used,28259.0,imported,suv,automatic,gasoline,1.5,red,black,7,5,fwd,4,đắk lắk,6.154858094016418
+hyundai,verna,1.4 mt,used,250000.0,imported,sedan,số tay,gasoline,1.4,white,cream,5,4,fwd,18,hà nội,4.23410650459726
+peugeot,3008,1.6 at,used,89000.0,domestic,crossover,automatic,gasoline,1.6,black,black,5,5,fwd,8,hà nội,6.192362489474872
+mitsubishi,lancer,gala glx 1.6at,used,70000.0,domestic,sedan,automatic,gasoline,1.6,black,gray,5,4,fwd,22,hà nội,5.1298987149230735
+hyundai,santafe,premium 2.2l htrac,used,80000.0,domestic,suv,automatic,diesel,2.2,black,black,7,5,awd,7,quảng ninh,6.580639137284949
+kia,cerato,1.6 at luxury,used,85000.0,domestic,sedan,automatic,gasoline,1.6,red,cream,5,4,fwd,6,tây ninh,5.968707559985366
+mercedes benz,glc,300 4matic,new,0.0,domestic,suv,automatic,hybrid,2.0,white,black,5,5,awd,1,hà nội,7.951559331155252
+kia,carnival,signature 2.2d,used,30000.0,domestic,van/minivan,automatic,diesel,2.2,black,brown,7,5,fwd,2,hồ chí minh,7.1631723908466425
+vinfast,vf6,eco,used,20000.0,domestic,suv,automatic,electric,0.0,white,black,5,5,fwd,1,hà nội,6.293419278846481
+bentley,continental,gt,used,0.0,imported,coupe,automatic,gasoline,6.0,brown,cream,4,2,awd,22,hồ chí minh,7.53955882930103
+vinfast,vf6,eco,new,0.0,domestic,suv,automatic,electric,0.0,gray,black,5,5,fwd,0,hà nội,6.255750041753367
+mercedes benz,gls,480 4matic maybach,used,12000.0,imported,suv,automatic,gasoline,3.0,white,brown,4,5,awd,3,hồ chí minh,8.748463629942055
+mercedes benz,glc,300 4matic,used,50000.0,domestic,suv,automatic,gasoline,2.0,black,brown,5,5,awd,4,hà nội,7.293017679772782
+vinfast,vf6,eco,used,18000.0,domestic,suv,automatic,electric,0.0,white,black,5,5,fwd,1,hà nội,6.253828811575473
+lexus,rx,350l,used,74077.0,imported,suv,automatic,gasoline,3.5,white,brown,7,5,awd,6,hà nội,7.955425088912672
+hyundai,santafe,premium 2.4l htrac,used,0.0,domestic,suv,automatic,gasoline,2.4,blue,brown,7,5,awd,7,hồ chí minh,6.492239835020471
+hyundai,stargazer,x cao cấp 1.5 at,used,19000.0,imported,van/minivan,automatic,gasoline,1.5,gray,black,7,5,fwd,1,hà nội,6.206575926724928
+vinfast,lux sa 2.0,base 2.0 at,used,0.0,domestic,suv,automatic,gasoline,2.0,red,brown,7,5,rfd,7,đắk lắk,6.126869184114185
+ford,everest,titanium 2.0l 4x4 at,used,57000.0,imported,suv,automatic,diesel,2.0,white,black,7,5,4wd,5,hà nội,6.734591659972948
+kia,k3,premium 1.6 at,used,66000.0,domestic,sedan,automatic,gasoline,1.6,white,black,5,4,fwd,2,hà nội,6.253828811575473
+mercedes benz,s class,s450l luxury,used,68000.0,domestic,sedan,automatic,gasoline,3.0,black,cream,5,4,rfd,6,hà nội,7.644919344958857
+vinfast,vf3,plus,new,0.0,domestic,hatchback,automatic,electric,0.0,pink,black,4,3,rfd,0,hà nội,5.308267697401205
+mercedes benz,c class,c200 avantgarde,new,0.0,domestic,sedan,automatic,gasoline,1.5,white,brown,5,4,rfd,1,hà nội,7.24422751560335
+landrover,range rover,vogue 3.0,used,50000.0,imported,suv,automatic,gasoline,3.0,black,cream,5,5,awd,12,hà nội,7.544861068658458
+mazda,6,2.5 at,used,54000.0,domestic,sedan,automatic,gasoline,2.5,white,black,5,4,fwd,10,hà nội,5.916202062607435
+kia,morning,si at,used,90000.0,domestic,hatchback,automatic,gasoline,1.25,white,silver_gray,5,5,fwd,10,hà nội,5.420534999272286
+hyundai,elantra,2.0 at,used,130.0,domestic,sedan,automatic,gasoline,2.0,black,cream,5,4,fwd,6,bình thuận,5.981414211254481
+mercedes benz,c class,c200 exclusive,used,66000.0,domestic,sedan,automatic,gasoline,2.0,black,cream,5,4,rfd,6,hà nội,6.673297967767654
+lexus,rx,350h premium,new,0.0,imported,suv,automatic,hybrid,2.5,black,brown,5,5,awd,0,hà nội,8.11701408773731
+mazda,cx 60,3.3 turbo hev awd,new,0.0,imported,suv,automatic,hybrid,3.3,blue,brown,5,5,awd,0,hà nội,7.438383530044307
+toyota,yaris cross,hev 1.5 cvt,new,0.0,imported,suv,automatic,hybrid,1.5,black,black,5,5,fwd,0,vĩnh phúc,6.598509028614515
+bmw,5 series,520i,used,150000.0,imported,sedan,automatic,gasoline,2.0,blue,brown,5,4,rfd,14,hà nội,5.942799375126701
+ford,territory,titanium x 1.5 at,used,17000.0,domestic,suv,automatic,gasoline,1.5,white,multicolor,5,5,fwd,2,hà nội,6.576469569048224
+hyundai,santafe,cao cấp 2.5l htrac,used,70000.0,domestic,suv,automatic,gasoline,2.5,white,brown,7,5,awd,5,hà nội,6.763884908562435
+toyota,corolla altis,1.8g at,used,56000.0,domestic,sedan,automatic,gasoline,1.8,brown,black,5,4,fwd,6,hà nội,6.206575926724928
+nissan,navara,vl a-ivi 2.5 at 4wd,used,100000.0,imported,bán tải / pickup,automatic,diesel,2.5,white,black,5,4,4wd,6,hà nội,6.206575926724928
+vinfast,vf8,plus awd,used,50000.0,domestic,suv,automatic,electric,0.0,white,cream,5,5,awd,2,phú thọ,6.679599185844383
+toyota,veloz,cross 1.5 cvt,used,40000.0,domestic,suv,automatic,gasoline,1.5,white,multicolor,7,5,fwd,1,gia lai,6.226536669287466
+toyota,land cruiser,vx 4.6 v8,used,190000.0,imported,suv,automatic,gasoline,4.6,black,cream,8,5,awd,11,hà nội,7.841492924460013
+toyota,camry,2.0e,used,100000.0,domestic,sedan,automatic,gasoline,2.0,black,cream,5,4,fwd,9,nam định,6.144185634125646
+mazda,cx5,2.0 deluxe,used,50000.0,domestic,suv,automatic,gasoline,2.0,red,black,5,5,fwd,6,hà nội,6.293419278846481
+mazda,3,2.0 at,used,70000.0,domestic,sedan,automatic,gasoline,2.0,brown,black,5,4,fwd,10,hà nội,5.786897381366708
+landrover,defender,110 x p400 3.0 at,used,9788.0,imported,suv,automatic,gasoline,3.0,black,multicolor,4,5,4wd,3,hà nội,8.764053269347762
+honda,crv,e:hev rs,used,20000.0,imported,suv,automatic,hybrid,2.0,white,black,5,5,fwd,2,hà nội,7.074116816197362
+byd,sealion 6,premium,new,0.0,imported,crossover,automatic,hybrid,1.5,white,brown,5,5,fwd,0,hà nội,6.7912214627261855
+toyota,innova,2.0g,used,0.0,domestic,crossover,automatic,gasoline,2.0,silver,brown,8,5,rfd,6,hà nội,6.226536669287466
+byd,han,ev,used,21000.0,imported,sedan,automatic,electric,0.0,gray,brown,5,4,awd,2,hồ chí minh,7.05617528410041
+mazda,cx3,premium 1.5 at,used,3700.0,imported,crossover,automatic,gasoline,1.5,red,black,5,5,fwd,4,hưng yên,6.311734809152915
+toyota,fortuner,2.4g 4x2 mt,used,96000.0,imported,suv,số tay,diesel,2.4,silver,brown,7,5,rfd,8,đắk lắk,6.493753839851686
+toyota,land cruiser,fj 2.7l at 4wd,new,0.0,imported,suv,automatic,gasoline,2.7,white,black,5,5,4wd,0,hà nội,7.089243155027514
+chrysler,300c,2.7 v6,used,70000.0,imported,sedan,automatic,gasoline,2.7,multicolor,black,5,4,rfd,18,bình dương,6.077642243349034
+hyundai,porter,h150 thùng lửng,new,0.0,domestic,truck,số tay,diesel,2.5,blue,silver_gray,3,2,rfd,0,ninh bình,6.021023349349527
+volkswagen,teramont,2.0 at,used,47700.0,imported,suv,automatic,gasoline,2.0,red,black,7,5,awd,5,hồ chí minh,7.090076835776092
+ford,everest,ambiente 2.0 4x2 at,used,0.0,imported,suv,automatic,diesel,2.0,blue,brown,7,5,rfd,8,bình phước,6.501289670540389
+honda,accord,2.4 at,used,0.0,imported,sedan,automatic,gasoline,2.4,brown,other,5,4,fwd,19,hồ chí minh,5.673323267171493
+ford,everest,ambiente 2.0 4x2 at,used,120000.0,imported,suv,automatic,diesel,2.0,red,black,7,5,rfd,7,hà nội,6.364750756851911
+mazda,cx5,premium 2.0 at,used,60000.0,domestic,suv,automatic,gasoline,2.0,red,black,5,5,fwd,3,hà nội,6.579251212010101
+lexus,lx,570,used,70000.0,imported,suv,automatic,gasoline,5.7,black,red,7,5,awd,8,hà nội,8.585038738311304
+toyota,vios,1.5g,used,160000.0,domestic,sedan,automatic,gasoline,1.5,silver,black,5,4,fwd,10,hà nội,5.648974238161206
+mazda,cx5,luxury 2.0 at,used,30000.0,domestic,suv,automatic,gasoline,2.0,red,black,5,5,fwd,3,hà nội,6.516193076042964
+vinfast,limo green,at,used,40000.0,domestic,suv,automatic,electric,0.0,white,black,7,5,fwd,0,long an,6.396929655216146
+toyota,veloz,cross 1.5 cvt,used,70200.0,domestic,suv,automatic,gasoline,1.5,black,gray,7,5,fwd,3,hà nội,6.100318952020064
+bmw,x7,xdrive40i,used,11000.0,imported,suv,automatic,gasoline,3.0,blue,brown,7,5,awd,2,hồ chí minh,8.294299608857235
+toyota,avanza,1.3 mt,used,0.0,imported,crossover,số tay,gasoline,1.3,white,multicolor,7,5,rfd,5,cần thơ,6.100318952020064
+mercedes benz,c class,c250 exclusive,used,0.0,domestic,sedan,automatic,gasoline,2.0,white,black,5,4,rfd,8,hà nội,6.530877627725885
+toyota,innova,2.0e,used,122000.0,domestic,crossover,số tay,gasoline,2.0,yellow,multicolor,8,5,rfd,11,hồ chí minh,5.5053315359323625
+peugeot,2008,gt line 1.2 at,used,60000.0,domestic,crossover,automatic,gasoline,1.2,white,black,5,5,fwd,4,quảng ninh,6.26530121273771
+hyundai,accent,1.5 at,used,60000.0,domestic,sedan,automatic,gasoline,1.5,white,black,5,4,fwd,2,đắk lắk,6.030685260261263
+kia,sedona,2.2 dat luxury,used,76000.0,domestic,van/minivan,automatic,diesel,2.2,white,cream,7,5,fwd,7,hà nội,6.439350371100098
+bmw,3 series,320i,used,69000.0,imported,sedan,automatic,gasoline,2.0,gray,black,5,4,rfd,10,hồ chí minh,6.180016653652572
+hyundai,tucson,2.0 at đặc biệt,used,20000.0,domestic,crossover,automatic,gasoline,2.0,black,black,5,5,fwd,3,hà nội,6.573680166960646
+mercedes benz,glc,200 4matic,used,40000.0,domestic,suv,automatic,hybrid,2.0,white,brown,5,5,awd,2,hà nội,7.40184157874383
+mazda,3,s 1.6 at,used,100000.0,domestic,sedan,automatic,gasoline,1.6,white,cream,5,4,fwd,12,hà nội,5.69035945432406
+mercedes benz,e class,e300 amg,used,58000.0,imported,sedan,automatic,gasoline,2.0,white,brown,5,4,rfd,9,hồ chí minh,6.907755278982137
+mazda,3,1.5 at,used,0.0,domestic,hatchback,automatic,gasoline,1.5,white,black,5,5,fwd,10,hồ chí minh,5.755742213586912
+toyota,camry,2.5q,used,65000.0,imported,sedan,automatic,gasoline,2.5,white,brown,5,4,fwd,7,hà nội,6.654152520183219
+mercedes benz,c class,c300 amg,new,0.0,domestic,sedan,automatic,gasoline,2.0,white,black,5,4,rfd,0,hà nội,7.560080465021827
+honda,crv,l,used,51000.0,imported,suv,automatic,gasoline,1.5,white,black,7,5,fwd,7,hồ chí minh,6.573680166960646
+vinfast,vf mpv 7,at,used,20.0,domestic,van/minivan,automatic,electric,0.0,black,black,7,5,fwd,0,hà nội,6.461468176353717
+mercedes benz,glc,200 4matic,used,62000.0,domestic,suv,automatic,gasoline,2.0,white,cream,5,5,awd,5,hà nội,7.154615356913663
+lexus,es,350h premium,new,0.0,imported,sedan,automatic,hybrid,2.5,gray,black,5,4,fwd,0,hà nội,7.75833346749091
+honda,crv,l,used,0.0,domestic,suv,automatic,gasoline,1.5,black,other,7,5,fwd,6,hà nội,6.594413459749778
+vinfast,limo green,at,used,5000.0,domestic,suv,automatic,electric,0.0,silver,cream,7,5,fwd,1,hà nội,6.363028103540465
+toyota,alphard,hev 2.5 at,new,0.0,imported,van/minivan,automatic,hybrid,2.5,black,brown,7,5,fwd,0,hà nội,8.392989587956931
+honda,crv,l,used,54000.0,domestic,suv,automatic,gasoline,1.5,red,black,7,5,fwd,4,bà rịa vũng tàu,6.654152520183219
+hyundai,tucson,n line 1.6 at turbo htrac,new,0.0,domestic,crossover,automatic,gasoline,1.6,white,black,5,5,awd,0,hà nội,6.79794041297493
+toyota,veloz,cross top 1.5 cvt,new,0.0,domestic,suv,automatic,gasoline,1.5,red,black,7,5,fwd,0,hồ chí minh,6.29156913955832
+bmw,3 series,330i m sport,new,0.0,domestic,sedan,automatic,gasoline,2.0,silver,black,5,4,rfd,2,hà nội,7.499423290592229
+honda,crv,e:hev rs,new,0.0,domestic,suv,automatic,hybrid,2.0,black,other,5,5,fwd,0,hà nội,7.074116816197362
+toyota,vios,e cvt,new,0.0,domestic,sedan,automatic,gasoline,1.5,white,black,5,4,fwd,0,hồ chí minh,6.056784013228625
+honda,crv,e:hev rs,used,30000.0,imported,suv,automatic,hybrid,2.0,blue,black,5,5,fwd,2,đắk lắk,7.030857476116121
+kia,sorento,signature 2.5 at awd,used,60000.0,domestic,suv,automatic,gasoline,2.5,white,cream,6,5,awd,4,hà nội,6.740519359606223
+ford,everest,titanium 2.0l 4x2 at,used,14.0,imported,suv,automatic,diesel,2.0,yellow,black,7,5,rfd,8,hà nội,6.461468176353717
+toyota,innova,cross 2.0v cvt,used,29600.0,imported,crossover,automatic,gasoline,2.0,copper,multicolor,8,5,fwd,1,hồ chí minh,6.621405651764134
+mitsubishi,xpander,1.5 at,used,79000.0,imported,suv,automatic,gasoline,1.5,white,multicolor,7,5,fwd,3,hà nội,5.991464547107982
+toyota,yaris cross,1.5 d-cvt,new,0.0,imported,suv,automatic,gasoline,1.5,black,other,5,5,fwd,0,hải dương,6.398594934535208
+ford,ranger,xls 2.2l 4x2 at,used,80000.0,domestic,bán tải / pickup,automatic,diesel,2.2,red,black,5,4,rfd,5,gia lai,6.16541785423142
+vinfast,vf8,plus awd,used,53327.0,domestic,suv,automatic,electric,0.0,white,black,5,5,awd,3,hà nội,6.320768294250582
+toyota,fortuner,2.5g,used,300000.0,domestic,suv,số tay,diesel,2.5,silver,black,7,5,rfd,11,đắk lắk,5.929589143389895
+hyundai,accent,1.4 ath,used,90000.0,domestic,sedan,automatic,gasoline,1.4,white,cream,5,4,fwd,8,đà nẵng,5.799092654460526
+mercedes benz,glc,200 4matic,used,46000.0,domestic,suv,automatic,gasoline,2.0,black,cream,5,5,awd,5,hà nội,7.035268599281097
+mazda,cx5,2.0 at,used,130000.0,domestic,suv,automatic,gasoline,2.0,white,black,5,5,fwd,11,hà nội,5.929589143389895
+hyundai,accent,1.4 at,used,77000.0,domestic,sedan,automatic,gasoline,1.4,black,black,5,4,fwd,3,đắk lắk,5.942799375126701
+byd,han,ev,used,22000.0,imported,sedan,automatic,electric,0.0,gray,brown,5,4,awd,1,hồ chí minh,7.05617528410041
+mazda,2,1.5 at,used,25000.0,domestic,sedan,automatic,gasoline,1.5,white,black,5,4,fwd,10,hà nội,5.703782474656201
+mercedes benz,gls,450 4matic,new,0.0,imported,suv,automatic,gasoline,3.0,black,cream,7,5,awd,1,hà nội,8.646465527120377
+mercedes benz,c class,c200 avantgarde,new,0.0,domestic,sedan,automatic,gasoline,1.5,black,brown,5,4,rfd,0,hà nội,7.1929342212158
+mercedes benz,e class,e300 amg,used,90000.0,domestic,sedan,automatic,gasoline,2.0,black,black,5,4,rfd,7,hồ chí minh,6.876264611890766
+landrover,range rover,autobiography lwb 5.0 scv8,used,0.0,imported,suv,automatic,gasoline,5.0,gray,brown,4,5,awd,12,hà nội,7.692113339595466
+nissan,terra,v 2.5 at 4wd,used,80000.0,imported,suv,automatic,gasoline,2.5,black,black,7,5,4wd,7,hà nội,6.373319789577012
+toyota,land cruiser,3.5 v6,used,24000.0,imported,suv,automatic,gasoline,3.4,black,black,7,5,awd,1,hà nội,8.486940148245216
+thaco,towner,990 thùng kín,used,0.0,domestic,truck,số tay,gasoline,1.4,blue,silver_gray,2,2,rfd,6,cần thơ,4.564348191467836
+toyota,hilux,2.4l 4x4 mt,used,47000.0,imported,bán tải / pickup,số tay,diesel,2.4,black,black,5,4,4wd,1,hà nội,6.501289670540389
+toyota,land cruiser,3.5 v6,new,0.0,imported,suv,automatic,gasoline,3.4,black,black,7,5,awd,0,hà nội,8.4252971767117
+audi,tt,2.0 tfsi,used,25000.0,imported,coupe,automatic,gasoline,2.0,blue,black,4,2,fwd,9,hồ chí minh,6.974478911025045
+toyota,veloz,cross top 1.5 cvt,used,6000.0,domestic,suv,automatic,gasoline,1.5,white,black,7,5,fwd,0,hà nội,6.396929655216146
+ford,ranger,xls 2.0l 4x2 at,used,64000.0,domestic,bán tải / pickup,automatic,diesel,2.0,brown,black,5,4,rfd,3,hà nội,6.320768294250582
+ford,escape,xls 2.3l 4x2 at,used,117000.0,domestic,suv,automatic,gasoline,2.3,black,other,5,5,fwd,16,hà nội,5.303304908059076
+hyundai,santafe,cao cấp 2.2l htrac,used,64000.0,domestic,suv,automatic,diesel,2.2,white,brown,7,5,awd,2,hà nội,6.984716320118266
+ford,transit,premium+,new,0.0,domestic,van/minivan,số tay,diesel,2.3,white,cream,18,4,rfd,0,hồ chí minh,6.90975328164481
+mercedes benz,eqs,500 4matic,used,9000.0,imported,suv,automatic,electric,0.0,black,cream,5,5,awd,3,hồ chí minh,8.30671904320269
+bmw,z4,sdrive20i m sport,used,2000.0,imported,convertible/cabriolet,automatic,gasoline,2.0,black,red,2,2,rfd,2,hồ chí minh,7.824046010856292
+toyota,camry,le 2.4,used,120000.0,imported,sedan,automatic,gasoline,2.4,black,silver_gray,5,4,fwd,19,phú thọ,5.860786223465865
+mazda,cx5,premium 2.0 at,used,3000.0,domestic,suv,automatic,gasoline,2.0,red,black,5,5,fwd,0,hà nội,6.666956792429207
+honda,crv,e:hev rs,used,46000.0,imported,suv,automatic,hybrid,2.0,black,black,5,5,fwd,2,hà nội,6.984716320118266
+mitsubishi,pajero sport,2.4d 4x2 at,used,61000.0,imported,suv,automatic,diesel,2.4,white,black,7,5,rfd,5,hà nội,6.641182169740591
+toyota,vios,e 1.5 mt,used,90.0,domestic,sedan,số tay,gasoline,1.5,beige,black,5,4,fwd,5,thanh hóa,5.707110264748875
+jaecoo,j7,phev 1.5t at,new,0.0,imported,suv,automatic,hybrid,1.5,white,other,5,5,fwd,1,hà nội,6.745236349484363
+rolls royce,phantom,6.7 v12,used,0.0,imported,sedan,automatic,gasoline,6.7,blue,cream,4,4,awd,20,hà nội,8.94910546953925
+nissan,x trail,2.0 2wd premium,used,80000.0,domestic,suv,automatic,gasoline,2.0,white,black,7,5,fwd,9,hà nội,5.91350300563827
+mercedes benz,e class,e300 amg,used,15000.0,domestic,sedan,automatic,gasoline,2.0,black,brown,5,4,rfd,3,hà nội,7.523481312573497
+mitsubishi,xpander,cross 1.5 at,used,0.0,imported,suv,automatic,gasoline,1.5,orange,multicolor,7,5,fwd,6,thanh hóa,5.968707559985366
+ford,everest,2.5l 4x2 at,used,186000.0,domestic,suv,automatic,diesel,2.5,pink,silver_gray,7,5,rfd,17,bình dương,5.375278407684165
+ford,everest,platinum+ 2.3l 4x4 at,new,0.0,imported,suv,automatic,gasoline,2.3,black,black,7,5,4wd,0,hồ chí minh,7.371489295214277
+hyundai,elantra,1.6 mt,used,0.0,domestic,sedan,số tay,gasoline,1.6,white,multicolor,5,4,fwd,8,thừa thiên huế,5.583496308781699
+mercedes benz,glc,300 4matic,used,128000.0,domestic,suv,automatic,gasoline,2.0,other,other,5,5,awd,8,hà nội,6.721425700790643
+mercedes benz,gls,480 4matic maybach,used,19000.0,imported,suv,automatic,gasoline,3.0,black,brown,4,5,awd,4,hà nội,8.732304571033183
+ford,territory,titanium 1.5 at,used,7800.0,domestic,suv,automatic,gasoline,1.5,black,black,5,5,fwd,0,hồ chí minh,6.692083742506628
+mercedes benz,gls,450 4matic,used,48000.0,imported,suv,automatic,gasoline,3.0,white,red,4,5,awd,6,hà nội,8.06117135969092
+toyota,hilux,pro 2.8l 4x2 at,new,0.0,imported,bán tải / pickup,automatic,diesel,2.8,black,black,5,4,rfd,0,hà nội,6.502790045915623
+toyota,innova,cross 2.0g cvt,new,0.0,imported,crossover,automatic,gasoline,2.0,black,multicolor,8,5,fwd,0,hồ chí minh,6.530877627725885
+ford,ranger,xl 4x4 mt,used,0.0,domestic,bán tải / pickup,số tay,diesel,2.5,black,black,5,4,4wd,17,lâm đồng,5.14166355650266
+vinfast,fadil,1.4 at plus,used,53000.0,domestic,hatchback,automatic,gasoline,1.4,blue,black,5,5,fwd,6,hà nội,5.572154032177765
+mercedes benz,glc,200 4matic,used,95000.0,domestic,suv,automatic,gasoline,2.0,white,black,5,5,awd,6,hà nội,6.984716320118266
+vinfast,limo green,at,used,67000.0,domestic,suv,automatic,electric,0.0,white,gray,7,5,fwd,1,hà nội,6.3818160174060985
+nissan,navara,le 2.5mt 4wd,used,0.0,imported,bán tải / pickup,số tay,diesel,2.5,white,black,5,4,4wd,13,sơn la,5.43372200355424
+mercedes benz,c class,c200 exclusive,used,96000.0,domestic,sedan,automatic,gasoline,1.5,white,other,5,4,rfd,7,hà nội,6.621405651764134
+vinfast,vf5,plus,used,2000.0,domestic,suv,automatic,electric,0.0,gray,black,5,5,fwd,1,hà nội,5.955837369464831
+vinfast,vf6,eco,new,0.0,domestic,suv,automatic,electric,0.0,black,black,5,5,fwd,0,hà nội,6.324358962381311
+ford,ranger,limited 2.0l 4x4 at,used,103000.0,domestic,bán tải / pickup,automatic,diesel,2.0,blue,black,5,4,4wd,4,hồ chí minh,6.364750756851911
+ford,ranger,wildtrak 2.0l 4x4 at,new,0.0,domestic,bán tải / pickup,automatic,diesel,2.0,white,black,5,4,4wd,0,hà nội,6.806829360392176
+toyota,innova,j,used,0.0,domestic,crossover,số tay,gasoline,2.0,silver,cream,8,5,rfd,19,hà nội,4.564348191467836
+porsche,macan,2.0,used,44000.0,imported,suv,automatic,gasoline,2.0,white,cream,5,5,awd,9,hồ chí minh,7.3777589082278725
+toyota,alphard,luxury executive lounge,used,30000.0,imported,van/minivan,automatic,gasoline,3.5,black,black,7,5,fwd,4,hà nội,7.937731775260109
+mercedes benz,c class,c200 avantgarde plus,used,47999.0,domestic,sedan,automatic,gasoline,1.5,black,black,5,4,rfd,4,hà nội,7.078341579557671
+kia,sedona,2.2 dat luxury,used,71000.0,domestic,van/minivan,automatic,diesel,2.2,brown,multicolor,7,5,fwd,5,hồ chí minh,6.504288173536645
+mercedes benz,s class,s450 4matic luxury,used,19000.0,imported,sedan,automatic,gasoline,3.0,white,brown,5,4,awd,3,hồ chí minh,8.366602832783736
+toyota,innova,e 2.0 mt,used,54000.0,domestic,crossover,số tay,gasoline,2.0,gray,brown,8,5,rfd,4,đắk lắk,6.329720905522696
+honda,city,1.5 at,used,149.0,domestic,sedan,automatic,gasoline,1.5,silver,black,5,4,fwd,12,bình dương,5.455321115357702
+hyundai,santafe,2.2l 4wd,used,160000.0,domestic,suv,automatic,diesel,2.2,black,black,7,5,4wd,11,hà nội,6.1224928095143865
+toyota,wigo,g 1.2 at,used,11000.0,imported,hatchback,automatic,gasoline,1.2,red,black,5,5,fwd,2,đồng nai,5.929589143389895
+kia,carnival,royal 2.2d,used,50000.0,domestic,van/minivan,automatic,diesel,2.2,black,cream,4,5,fwd,4,hà nội,7.396948602621014
+kia,cerato,1.6 at,used,62000.0,domestic,sedan,automatic,gasoline,1.6,white,cream,5,4,fwd,8,bình dương,5.883322388488279
+honda,hrv,g,new,0.0,imported,crossover,automatic,gasoline,1.5,black,black,5,5,fwd,0,hà nội,6.453624998892692
+vinfast,lux a 2.0,nâng cao,used,80000.0,domestic,sedan,automatic,gasoline,2.0,white,black,5,4,rfd,4,hà nội,6.26530121273771
+ford,everest,titanium 2.0l 4x2 at,used,15000.0,imported,suv,automatic,diesel,2.0,black,black,7,5,rfd,1,hà nội,7.106606137727303
+mercedes benz,glc,200,used,72000.0,domestic,suv,automatic,gasoline,2.0,black,black,5,5,rfd,4,hồ chí minh,7.05617528410041
+mercedes benz,gls,600 4matic maybach,used,27000.0,imported,suv,automatic,gasoline,4.0,black,brown,4,5,awd,4,hồ chí minh,8.974744612722734
+toyota,prado,vx 2.7l,used,80000.0,imported,suv,automatic,gasoline,2.7,white,black,7,5,awd,7,hà nội,7.43307534889858
+porsche,macan,2.0,used,70000.0,imported,suv,automatic,gasoline,2.0,black,cream,5,5,awd,9,hà nội,7.3777589082278725
+vinfast,vf8,plus awd,used,64000.0,domestic,suv,automatic,electric,0.0,gray,cream,5,5,awd,3,phú thọ,6.508769136971682
+ford,territory,titanium 1.5 at,used,40000.0,domestic,suv,automatic,gasoline,1.5,black,multicolor,5,5,fwd,3,hà nội,6.490723534502507
+honda,civic,rs 1.5 at,used,36000.0,imported,sedan,automatic,gasoline,1.5,red,black,5,4,fwd,3,bà rịa vũng tàu,6.594413459749778
+mercedes benz,s class,s450 4matic luxury,used,11111.0,imported,sedan,automatic,gasoline,3.0,black,brown,5,4,awd,4,hồ chí minh,8.154500175151941
+toyota,innova,cross 2.0 cvt,used,24000.0,imported,crossover,automatic,gasoline,2.0,blue,brown,8,5,fwd,2,hồ chí minh,6.591673732008658
+mazda,cx5,premium 2.0 at,used,40000.0,domestic,suv,automatic,gasoline,2.0,blue,black,5,5,fwd,3,hải phòng,6.598509028614515
+mitsubishi,triton,athlete 4wd at,new,0.0,imported,bán tải / pickup,automatic,diesel,2.4,black,black,5,4,4wd,0,hồ chí minh,6.726233402358747
+toyota,innova,2.0e,used,100000.0,domestic,crossover,số tay,gasoline,2.0,silver,brown,8,5,rfd,7,hà nội,5.981414211254481
+toyota,alphard,luxury executive lounge,used,60000.0,imported,van/minivan,automatic,gasoline,3.5,black,black,7,5,fwd,5,hà nội,8.0519780789023
+porsche,macan,2.0,used,35000.0,imported,suv,automatic,gasoline,2.0,black,cream,5,5,awd,5,hà nội,7.762596048540069
+bmw,3 series,320i,used,90000.0,imported,sedan,automatic,gasoline,2.0,white,cream,5,4,rfd,8,hà nội,6.396929655216146
+toyota,camry,2.0e,used,250000.0,domestic,sedan,automatic,gasoline,2.0,black,cream,5,4,fwd,10,vĩnh phúc,6.042632833682381
+mg,5,standard 1. at,used,31000.0,imported,sedan,automatic,gasoline,1.5,white,black,5,4,fwd,2,hưng yên,5.955837369464831
+hyundai,grand starex,2.5 mt,used,160000.0,imported,van/minivan,số tay,diesel,2.5,silver,cream,9,5,rfd,9,hà nội,6.206575926724928
+mini,convertible,cooper s,used,30000.0,imported,convertible/cabriolet,automatic,gasoline,2.0,blue,black,4,2,fwd,7,hà nội,7.236339342754344
+lexus,es,250,used,109369.0,imported,sedan,automatic,gasoline,2.5,white,brown,5,4,fwd,11,hà nội,6.928537818164665
+ford,ranger,xls 2.0l 4x2 at,new,0.0,domestic,bán tải / pickup,automatic,diesel,2.0,white,black,5,4,rfd,0,hà nội,6.439350371100098
+lexus,es,300h,used,26000.0,imported,sedan,automatic,hybrid,2.5,white,brown,5,4,fwd,4,hà nội,7.897296472595885
+ford,territory,platinum 1.5 at,new,0.0,domestic,suv,automatic,gasoline,1.5,red,gray,5,5,fwd,0,hồ chí minh,6.75343791859778
+ford,ranger,xls 2.0l 4x2 at,used,2700.0,domestic,bán tải / pickup,automatic,diesel,2.0,white,multicolor,5,4,rfd,1,hồ chí minh,6.505784060128229
+hyundai,creta,cao cấp 1.5 at,used,44000.0,domestic,suv,automatic,gasoline,1.5,red,black,5,5,fwd,2,phú thọ,6.406879986069314
+mazda,bt50,2.2l 4x4 mt,used,0.0,imported,bán tải / pickup,số tay,diesel,2.2,gray,black,5,4,4wd,9,đồng nai,5.771441123130016
+omoda,c5,luxury 1.5 at,new,0.0,imported,suv,automatic,gasoline,1.5,red,black,5,5,fwd,0,hà nội,6.29156913955832
+hyundai,tucson,2.0 at crdi đặc biệt,used,75000.0,domestic,crossover,automatic,diesel,2.0,black,cream,5,5,fwd,5,hưng yên,6.470799503782602
+mitsubishi,triton,athlete 4x4 at,used,86000.0,imported,bán tải / pickup,automatic,diesel,2.4,black,multicolor,5,4,4wd,4,hà nội,6.455198563340122
+ford,ranger,xls 2.0l 4x2 at,used,80000.0,domestic,bán tải / pickup,automatic,diesel,2.0,white,black,5,4,rfd,2,hà nội,6.373319789577012
+mitsubishi,attrage,1.2 mt,used,33000.0,imported,sedan,số tay,gasoline,1.2,white,black,5,4,fwd,2,bình dương,5.5254529391317835
+mercedes benz,glc,300 4matic,used,39.0,domestic,suv,automatic,hybrid,2.0,black,multicolor,5,5,awd,1,hà nội,7.783224016336037
+ford,ecosport,titanium 1.5l at,used,90000.0,domestic,suv,automatic,gasoline,1.5,blue,silver_gray,5,5,fwd,9,hà nội,5.6131281063880705
+subaru,brz,premium 2.4 at,used,13000.0,imported,coupe,automatic,gasoline,2.4,blue,black,2,2,rfd,4,hà nội,7.24422751560335
+mercedes benz,glc,300 coupe 4matic,used,124800.0,imported,suv,automatic,gasoline,2.0,red,cream,5,5,awd,7,hà nội,7.048386408721883
+kia,k3,premium 2.0 at,used,78000.0,domestic,sedan,automatic,gasoline,2.0,gray,multicolor,5,4,fwd,4,hà nội,6.206575926724928
+toyota,prado,vx 2.7l,used,120000.0,imported,suv,automatic,gasoline,2.7,white,cream,7,5,awd,9,hà nội,7.365180126021013
+kia,sonet,premium 1.5 at,used,46000.0,domestic,crossover,automatic,gasoline,1.5,red,black,5,5,fwd,4,hà nội,6.133398042996649
+toyota,innova,g,used,128000.0,domestic,crossover,số tay,gasoline,2.0,silver,cream,8,5,rfd,15,hồ chí minh,5.293304824724492
+nissan,x trail,2.0 2wd premium,used,80000.0,domestic,suv,automatic,gasoline,2.0,white,black,7,5,fwd,9,hà nội,5.968707559985366
+mercedes benz,c class,c300 amg,used,14000.0,domestic,sedan,automatic,gasoline,2.0,blue,silver_gray,5,4,rfd,4,hồ chí minh,7.24422751560335
+ford,everest,titanium 2.0l 4x2 at,used,80000.0,imported,suv,automatic,diesel,2.0,red,black,7,5,rfd,5,hà nội,6.628041376179533
+hyundai,stargazer,cao cấp 1.5 at,new,0.0,imported,van/minivan,automatic,gasoline,1.5,white,black,7,5,fwd,0,hà nội,6.361302477572996
+mercedes benz,c class,c200 exclusive,used,50000.0,domestic,sedan,automatic,gasoline,2.0,white,cream,5,4,rfd,5,hà nội,6.907755278982137
+vinfast,vf8,plus awd,used,12000.0,domestic,suv,automatic,electric,0.0,white,brown,5,5,awd,0,hà nội,6.790097235513905
+mitsubishi,xpander,1.5 at,used,60000.0,imported,suv,automatic,gasoline,1.5,white,cream,7,5,fwd,7,hà nội,5.937536205082426
+peugeot,3008,gt,new,0.0,domestic,crossover,automatic,gasoline,1.6,white,black,5,5,fwd,0,hồ chí minh,7.237059026124737
+mercedes benz,glc,300 4matic,new,0.0,domestic,suv,automatic,hybrid,2.0,black,multicolor,5,5,awd,0,hà nội,7.696212639346407
+toyota,innova,2.0g,used,69000.0,domestic,crossover,automatic,gasoline,2.0,white,brown,8,5,rfd,7,hồ chí minh,6.253828811575473
+hyundai,kona,tiêu chuẩn 2.0 at,used,0.0,domestic,suv,automatic,gasoline,2.0,white,black,5,5,fwd,6,cần thơ,6.013715156042802
+audi,q5,2.0 at,used,0.0,imported,suv,automatic,gasoline,2.0,white,brown,5,5,awd,10,hồ chí minh,6.345636360828596
+mitsubishi,triton,athlete 4wd at,used,13000.0,imported,bán tải / pickup,automatic,diesel,2.4,black,orange,5,4,4wd,1,hà nội,6.679599185844383
+hyundai,i10,grand 1.2 at,used,88000.0,domestic,sedan,automatic,gasoline,1.2,red,multicolor,5,4,fwd,6,hà nội,5.6240175061873385
+hyundai,tucson,1.6 at turbo htrac đặc biệt,used,33000.0,domestic,crossover,automatic,gasoline,1.6,red,black,5,5,awd,1,hải phòng,6.744059186311348
+landrover,range rover,autobiography 3.0,used,72000.0,imported,suv,automatic,gasoline,3.0,white,cream,5,5,awd,11,hà nội,7.844240718141811
+mercedes benz,e class,e200 exclusive,used,40.0,domestic,sedan,automatic,gasoline,2.0,white,black,5,4,rfd,4,nghệ an,7.549609165154532
+hyundai,custin,cao cấp 2.0t,used,28000.0,domestic,van/minivan,automatic,gasoline,2.0,white,black,7,5,fwd,3,hà nội,6.641182169740591
+ford,explorer,limited 2.3l ecoboost,used,89000.0,imported,suv,automatic,gasoline,2.3,black,cream,7,5,awd,9,an giang,6.698268054115413
+toyota,raize,g 1.0 cvt,used,30000.0,imported,suv,automatic,gasoline,1.0,red,black,5,5,fwd,1,hồ chí minh,6.131226489483141
+lexus,rx,300,used,60000.0,imported,suv,automatic,gasoline,2.0,yellow,brown,5,5,awd,5,hà nội,7.8160138391590275
+ford,ranger,xls 2.0l 4x2 at,used,12000.0,domestic,bán tải / pickup,automatic,diesel,2.0,white,black,5,4,rfd,1,đồng nai,6.439350371100098
+toyota,innova,2.0e,used,98000.0,domestic,crossover,số tay,gasoline,2.0,silver,brown,8,5,rfd,10,hà nội,5.659482215759621
+bmw,3 series,330i m sport,used,36000.0,domestic,sedan,automatic,gasoline,2.0,black,black,5,4,rfd,2,hồ chí minh,7.237059026124737
+ssangyong,rexton,rx4 2.0 at,used,123756.0,imported,suv,automatic,diesel,2.0,black,silver_gray,7,5,awd,15,thái nguyên,5.556828061699537
+toyota,land cruiser,4.6 v8,used,60000.0,imported,suv,automatic,gasoline,4.6,white,brown,8,5,awd,6,hà nội,8.197263371414335
+kia,sonet,premium 1.5 at,used,20000.0,domestic,crossover,automatic,gasoline,1.5,white,black,5,5,fwd,2,hà nội,6.311734809152915
+kia,sportage,signature 1.6 turbo hev,new,0.0,domestic,crossover,automatic,hybrid,1.6,white,black,5,5,fwd,0,hà nội,6.937314081223682
+kia,forte,sli 1.6 at,used,0.0,imported,sedan,automatic,gasoline,1.6,blue,black,5,4,fwd,17,hà nội,5.14166355650266
+mini,cooper,s 3 door,used,11000.0,imported,hatchback,automatic,gasoline,2.0,gray,black,4,3,fwd,4,hà nội,7.24422751560335
+toyota,vios,e cvt,used,1000.0,domestic,sedan,automatic,gasoline,1.5,black,black,5,4,fwd,1,hồ chí minh,6.129050210060545
+volkswagen,teramont,president 2.0 at,new,0.0,imported,suv,automatic,gasoline,2.0,black,multicolor,6,5,awd,1,hà nội,7.819636302367592
+mercedes benz,e class,e180,used,42000.0,domestic,sedan,automatic,gasoline,1.5,black,brown,5,4,rfd,4,hồ chí minh,7.07326971745971
+ford,ranger,raptor 2.0l 4x4 at,used,0.0,imported,bán tải / pickup,automatic,diesel,2.0,gray,black,5,4,4wd,7,hà nội,6.566672429803241
+mazda,3,1.5l luxury,used,72000.0,domestic,sedan,automatic,gasoline,1.5,white,black,5,4,fwd,4,lâm đồng,6.144185634125646
+hyundai,tucson,1.6 at turbo,used,96000.0,domestic,crossover,automatic,gasoline,1.6,white,black,5,5,fwd,7,hồ chí minh,6.26530121273771
+jaecoo,j5,ev,new,0.0,domestic,suv,automatic,electric,0.0,gray,other,5,5,rfd,0,hà nội,6.413458957167357
+mitsubishi,xpander,premium 1.5 at,new,0.0,imported,suv,automatic,gasoline,1.5,white,black,7,5,fwd,0,hà nội,6.298949246855942
+honda,crv,e:hev rs,new,0.0,domestic,suv,automatic,hybrid,2.0,gray,black,5,5,fwd,0,hà nội,7.074116816197362
+toyota,prado,vx 2.7l,used,60000.0,imported,suv,automatic,gasoline,2.7,white,cream,7,5,awd,4,hà nội,7.779048644925556
+hyundai,accent,cao cấp 1.5 at,used,10000.0,domestic,sedan,automatic,gasoline,1.5,white,black,5,4,fwd,0,hồ chí minh,6.2324480165505225
+mazda,bt50,2.2l 4x2 at,used,150000.0,imported,bán tải / pickup,automatic,diesel,2.2,yellow,black,5,4,rfd,11,quảng bình,5.655991810819852
+hyundai,santafe,2.4l 4wd,used,110000.0,domestic,suv,automatic,gasoline,2.4,white,cream,7,5,4wd,8,hà nội,6.320768294250582
+ford,everest,titanium 2.0l 4x4 at,used,0.0,imported,suv,automatic,diesel,2.0,white,black,7,5,4wd,7,bình dương,6.507277712385012
+kia,soluto,1.4 mt deluxe,used,0.0,domestic,sedan,số tay,gasoline,1.4,white,multicolor,5,4,fwd,4,bình dương,5.53338948872752
+mercedes benz,gls,450 4matic,used,35000.0,imported,suv,automatic,gasoline,3.0,black,black,7,5,awd,5,hà nội,8.157657015196472
+vinfast,vf7,plus,new,0.0,domestic,suv,automatic,electric,0.0,white,other,5,5,fwd,0,hồ chí minh,6.694562058521095
+mazda,3,1.5l luxury,used,38000.0,domestic,sedan,automatic,gasoline,1.5,white,black,5,4,fwd,3,hà nội,6.259581464064923
+toyota,prado,vx 2.7l,used,74000.0,imported,suv,automatic,gasoline,2.7,white,black,7,5,awd,7,hà nội,7.533158807455563
+kia,sorento,signature 2.5 at awd,used,40000.0,domestic,suv,automatic,gasoline,2.5,white,cream,7,5,awd,4,hà nội,6.7650389767805414
+porsche,cayenne,platinum edition,used,25000.0,imported,suv,automatic,gasoline,3.0,white,cream,5,5,awd,4,hà nội,8.294049640102028
+ford,territory,platinum 1.5 at,new,0.0,domestic,suv,automatic,gasoline,1.5,white,cream,5,5,fwd,0,hồ chí minh,6.821107472256465
+mercedes benz,glc,200 4matic,used,7089.0,domestic,suv,automatic,hybrid,2.0,white,brown,5,5,awd,1,hà nội,7.495541943884256
+vinfast,vf3,plus,new,0.0,domestic,hatchback,automatic,electric,0.0,red,black,4,3,rfd,0,hà nội,5.602118820879701
+honda,crv,l,used,96000.0,imported,suv,automatic,gasoline,1.5,red,black,7,5,fwd,8,đắk lắk,6.508769136971682
+mercedes benz,s class,s450 4matic luxury,used,515.0,imported,sedan,automatic,gasoline,3.0,black,brown,5,4,awd,1,hà nội,8.384804003370492
+toyota,corolla cross,1.8v,used,40000.0,imported,suv,automatic,gasoline,1.8,blue,black,5,5,fwd,4,hà nội,6.423246963533519
+nissan,navara,vl 2.3 at 4wd cao cấp,used,72598.0,imported,bán tải / pickup,automatic,diesel,2.3,white,black,5,4,4wd,4,đắk lắk,6.39024066706535
+toyota,fortuner,2.4g 4x2 at,used,67586.0,domestic,suv,automatic,diesel,2.4,white,black,7,5,rfd,6,hồ chí minh,6.628041376179533
+mitsubishi,xpander,1.5 at,new,0.0,domestic,suv,automatic,gasoline,1.5,white,black,7,5,fwd,0,hà nội,6.154858094016418
+mercedes benz,c class,c200 avantgarde,used,0.0,domestic,sedan,automatic,gasoline,1.5,white,brown,5,4,rfd,1,hồ chí minh,7.151485463904735
+mitsubishi,xforce,ultimate,used,9000.0,imported,suv,automatic,gasoline,1.5,black,black,5,5,fwd,1,hà nội,6.429719478039138
+mitsubishi,pajero sport,2.4d 4x2 at,used,68000.0,imported,suv,automatic,diesel,2.4,white,black,7,5,rfd,5,hà nội,6.61472560020376
+toyota,fortuner,2.7v 4x2 at,used,110000.0,imported,suv,automatic,gasoline,2.7,black,brown,7,5,rfd,9,hà nội,6.415096959171596
+suzuki,carry,pro,used,85000.0,imported,truck,số tay,gasoline,1.6,silver,silver_gray,2,2,rfd,11,hồ chí minh,5.049856007249537
+kia,carnival,premium 2.2d 8s,used,47000.0,domestic,van/minivan,automatic,diesel,2.2,white,cream,8,5,fwd,2,đà nẵng,7.030857476116121
+ford,ranger,xls 2.2l 4x2 at,used,62000.0,imported,bán tải / pickup,automatic,diesel,2.2,beige,silver_gray,5,4,rfd,7,hồ chí minh,6.19644412779452
+mercedes benz,eqs,580 4matic,used,22000.0,imported,sedan,automatic,electric,0.0,white,black,5,4,awd,4,hà nội,8.03947991910045
+toyota,vios,1.5g,used,0.0,domestic,sedan,automatic,gasoline,1.5,white,cream,5,4,fwd,7,cần thơ,5.755742213586912
+ford,everest,sport 2.0l 4x2 at,new,0.0,imported,suv,automatic,diesel,2.0,white,black,7,5,rfd,0,hà nội,6.952728644624869
+vinfast,vf8,plus,new,0.0,domestic,suv,automatic,electric,0.0,red,black,5,5,fwd,0,hà nội,6.6895992691789665
+vinfast,limo green,at,new,0.0,domestic,suv,automatic,electric,0.0,silver,other,7,5,fwd,0,hà nội,6.437751649736401
+mercedes benz,glc,200,used,39000.0,domestic,suv,automatic,gasoline,2.0,blue,cream,5,5,rfd,5,hà nội,7.003065458786462
+bmw,x1,sdrive18i,used,64000.0,imported,suv,automatic,gasoline,1.5,brown,black,5,5,rfd,8,bình dương,6.523562306149512
+toyota,vios,g 1.5 cvt,used,4000.0,domestic,sedan,automatic,gasoline,1.5,black,black,5,4,fwd,1,hồ chí minh,6.1779441140506
+hyundai,accent,1.4 mt,used,50000.0,domestic,sedan,số tay,gasoline,1.4,red,multicolor,5,4,fwd,3,nghệ an,5.755742213586912
+honda,odyssey,3.5 at,used,0.0,imported,van/minivan,automatic,gasoline,3.5,blue,brown,7,5,fwd,19,hồ chí minh,5.476463551931511
+bmw,3 series,330i m sport,new,0.0,domestic,sedan,automatic,gasoline,2.0,gray,brown,5,4,rfd,1,hồ chí minh,7.501082124259871
+toyota,fortuner,2.4g 4x2 at,used,105000.0,domestic,suv,automatic,diesel,2.4,black,black,7,5,rfd,5,hà nội,6.659293919683638
+mercedes benz,glc,300 4matic,used,29000.0,domestic,suv,automatic,gasoline,2.0,white,black,5,5,awd,3,hà nội,7.595889917718538
+vinfast,vf3,plus,new,0.0,domestic,hatchback,automatic,electric,0.0,white,other,4,3,rfd,0,phú thọ,5.602118820879701
+toyota,wigo,1.2 at,used,60800.0,imported,hatchback,automatic,gasoline,1.2,white,multicolor,5,5,fwd,6,bình dương,5.62040086571715
